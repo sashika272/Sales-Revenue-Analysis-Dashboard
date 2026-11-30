@@ -1,0 +1,62 @@
+/*
+SALES & REVENUE ANALYSIS — DAX MEASURES
+Model table name: Sales
+Create a dedicated Date table using the DAX below, mark it as the Date table,
+and relate Date[Date] (1) -> Sales[OrderDate] (*).
+*/
+
+Date =
+ADDCOLUMNS (
+    CALENDAR ( MIN ( Sales[OrderDate] ), MAX ( Sales[OrderDate] ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM" ),
+    "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Quarter", "Q" & FORMAT ( [Date], "Q" )
+)
+
+Total Revenue = SUM ( Sales[Revenue] )
+
+Total Sales = SUM ( Sales[GrossSales] )
+
+Total Profit = SUM ( Sales[Profit] )
+
+Total Orders = DISTINCTCOUNT ( Sales[OrderID] )
+
+Units Sold = SUM ( Sales[Quantity] )
+
+Average Order Value = DIVIDE ( [Total Revenue], [Total Orders], 0 )
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Revenue], 0 )
+
+Discount Amount = [Total Sales] - [Total Revenue]
+
+Discount % = DIVIDE ( [Discount Amount], [Total Sales], 0 )
+
+COGS = SUM ( Sales[COGS] )
+
+Revenue Previous Month =
+CALCULATE ( [Total Revenue], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Revenue MoM Change =
+[Total Revenue] - [Revenue Previous Month]
+
+Revenue MoM % =
+DIVIDE ( [Revenue MoM Change], [Revenue Previous Month], 0 )
+
+Revenue Previous Year =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Total Revenue] - [Revenue Previous Year], [Revenue Previous Year], 0 )
+
+Rank Product by Revenue =
+RANKX ( ALL ( Sales[Product] ), [Total Revenue], , DESC, DENSE )
+
+Top 5 Product Flag =
+IF ( [Rank Product by Revenue] <= 5, 1, 0 )
+
+/* Optional dynamic titles */
+Selected Region Title =
+"Sales Performance — " &
+COALESCE ( SELECTEDVALUE ( Sales[Region] ), "All Regions" )

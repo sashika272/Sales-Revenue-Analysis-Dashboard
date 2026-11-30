@@ -1,0 +1,53 @@
+{
+  "name": "Executive Navy & Teal",
+  "dataColors": [
+    "#167D9A",
+    "#20A486",
+    "#F4A261",
+    "#5B6C9E",
+    "#E76F51",
+    "#8AB17D",
+    "#9B8AC4",
+    "#D6A84F"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#172B4D",
+  "tableAccent": "#167D9A",
+  "visualStyles": {
+    "*": {
+      "*": [
+        {
+          "fontFamily": "Aptos",
+          "title": [
+            {
+              "show": true,
+              "fontSize": 12,
+              "fontFace": "Aptos",
+              "color": {
+                "solid": {
+                  "color": "#172B4D"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "page": {
+      "*": [
+        {
+          "background": [
+            {
+              "color": {
+                "solid": {
+                  "color": "#F4F7FB"
+                }
+              },
+              "transparency": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

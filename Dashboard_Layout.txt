@@ -1,0 +1,27 @@
+SALES & REVENUE ANALYSIS — REPORT WIREFRAME
+Canvas: 16:9 | 1280 x 720 | Theme: Executive Navy & Teal
+
+GLOBAL HEADER (height ~72 px)
+[SALES & REVENUE ANALYSIS]                                      [Refresh date]
+
+FILTER STRIP (height ~56 px)
+[Order Date ▼] [Region ▼] [Category ▼] [Sales Channel ▼] [Customer Segment ▼]
+
+KPI ROW (height ~110 px)
+[Total Revenue] [Total Sales] [Total Profit] [Total Orders] [Units Sold] [Profit Margin %]
+
+MAIN ANALYSIS (height ~300 px)
+[Revenue Trend — line chart, 65% width] [Revenue by Category — donut, 35% width]
+
+LOWER ANALYSIS (height ~180 px)
+[Top 10 Products by Revenue — horizontal bar, 50%]
+[Revenue by Region — column chart, 50%]
+
+PAGE NAVIGATION
+Executive Overview | Product Performance | Regional & Channel | Order Details
+
+DESIGN RULES
+- Navy header (#17365D), teal revenue (#167D9A), green profit (#20A486), orange discounts (#F4A261).
+- White cards, subtle borders, 8–12 px corner radius, consistent spacing.
+- Use ₹ currency, K/L units where appropriate, and one decimal for percentages.
+- Keep gridlines faint; remove unnecessary visual borders and legends.

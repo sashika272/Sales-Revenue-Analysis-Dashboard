@@ -1,0 +1,1201 @@
+OrderID,OrderDate,ShipDate,Product,Category,Region,City,SalesChannel,CustomerSegment,Salesperson,Quantity,UnitPrice,DiscountPct,UnitSellingPrice,GrossSales,Revenue,UnitCost,COGS,Profit
+ORD-00772,2024-01-01,2024-01-06,Desk Lamp,Furniture,East,Kolkata,Online,Corporate,Rohan,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00446,2024-01-01,2024-01-06,Wireless Headphones,Electronics,North,Jaipur,Online,Corporate,Aarav,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-00165,2024-01-01,2024-01-07,Air Fryer,Home & Kitchen,East,Guwahati,Online,Consumer,Sana,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-00393,2024-01-02,2024-01-08,Office Chair,Furniture,North,Chandigarh,Retail Store,Corporate,Ishaan,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-01105,2024-01-02,2024-01-08,Smartphone X,Electronics,South,Chennai,Distributor,Consumer,Rohan,4,52000,0.05,49400.0,208000,197600.0,38000,152000,45600.0
+ORD-00468,2024-01-02,2024-01-03,Travel Backpack,Fashion,Central,Nagpur,Distributor,Corporate,Kabir,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00058,2024-01-02,2024-01-07,Standing Desk,Furniture,West,Mumbai,Distributor,Small Business,Kabir,6,28000,0.2,22400.0,168000,134400.0,18000,108000,26400.0
+ORD-00326,2024-01-03,2024-01-05,Smartphone X,Electronics,North,Jaipur,Retail Store,Consumer,Kabir,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00962,2024-01-03,2024-01-04,Running Shoes,Fashion,South,Chennai,Online,Consumer,Meera,2,4200,0.1,3780.0,8400,7560.0,1900,3800,3760.0
+ORD-00457,2024-01-03,2024-01-05,Running Shoes,Fashion,South,Bengaluru,Online,Corporate,Diya,2,4200,0.2,3360.0,8400,6720.0,1900,3800,2920.0
+ORD-01163,2024-01-05,2024-01-08,Desk Lamp,Furniture,West,Pune,Online,Consumer,Sana,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00157,2024-01-05,2024-01-06,Laptop Pro 14,Electronics,South,Bengaluru,Distributor,Corporate,Sana,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00839,2024-01-05,2024-01-11,Smartphone X,Electronics,East,Guwahati,Online,Small Business,Meera,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00274,2024-01-07,2024-01-12,Smartphone X,Electronics,North,Jaipur,Distributor,Consumer,Meera,3,52000,0.1,46800.0,156000,140400.0,38000,114000,26400.0
+ORD-00193,2024-01-07,2024-01-10,Office Chair,Furniture,East,Kolkata,Distributor,Consumer,Rohan,3,12500,0.15,10625.0,37500,31875.0,7600,22800,9075.0
+ORD-00441,2024-01-08,2024-01-13,Smartphone X,Electronics,Central,Indore,Distributor,Consumer,Meera,6,52000,0.0,52000.0,312000,312000.0,38000,228000,84000.0
+ORD-00425,2024-01-10,2024-01-12,Cotton T-Shirt,Fashion,East,Kolkata,Retail Store,Small Business,Kabir,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00982,2024-01-11,2024-01-17,Smartphone X,Electronics,South,Bengaluru,Online,Small Business,Sana,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00459,2024-01-12,2024-01-19,Laptop Pro 14,Electronics,East,Bhubaneswar,Distributor,Small Business,Aarav,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00306,2024-01-12,2024-01-19,Standing Desk,Furniture,North,Jaipur,Retail Store,Corporate,Diya,2,28000,0.15,23800.0,56000,47600.0,18000,36000,11600.0
+ORD-00114,2024-01-12,2024-01-15,Coffee Maker,Home & Kitchen,Central,Nagpur,Online,Consumer,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00807,2024-01-13,2024-01-20,Office Chair,Furniture,South,Hyderabad,Distributor,Corporate,Ananya,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-01106,2024-01-13,2024-01-19,Standing Desk,Furniture,East,Guwahati,Retail Store,Corporate,Ishaan,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-00403,2024-01-14,2024-01-21,Desk Lamp,Furniture,South,Bengaluru,Online,Corporate,Diya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00788,2024-01-14,2024-01-19,Wireless Headphones,Electronics,West,Pune,Online,Small Business,Aarav,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00421,2024-01-14,2024-01-16,Smartphone X,Electronics,South,Bengaluru,Retail Store,Consumer,Aarav,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00195,2024-01-15,2024-01-19,Laptop Pro 14,Electronics,North,Chandigarh,Online,Corporate,Ananya,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-00109,2024-01-16,2024-01-17,Coffee Maker,Home & Kitchen,West,Pune,Online,Corporate,Kabir,1,5600,0.1,5040.0,5600,5040.0,3100,3100,1940.0
+ORD-00647,2024-01-16,2024-01-21,Running Shoes,Fashion,East,Bhubaneswar,Distributor,Corporate,Ananya,6,4200,0.05,3990.0,25200,23940.0,1900,11400,12540.0
+ORD-00305,2024-01-17,2024-01-24,Travel Backpack,Fashion,Central,Indore,Online,Consumer,Ishaan,5,2800,0.05,2660.0,14000,13300.0,1200,6000,7300.0
+ORD-01043,2024-01-19,2024-01-22,Smartphone X,Electronics,North,Jaipur,Distributor,Corporate,Sana,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00337,2024-01-20,2024-01-22,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Consumer,Diya,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-00002,2024-01-21,2024-01-24,Office Chair,Furniture,South,Hyderabad,Online,Small Business,Diya,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00462,2024-01-21,2024-01-28,Office Chair,Furniture,North,Jaipur,Retail Store,Consumer,Meera,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00374,2024-01-21,2024-01-25,Standing Desk,Furniture,West,Mumbai,Online,Corporate,Sana,5,28000,0.15,23800.0,140000,119000.0,18000,90000,29000.0
+ORD-00964,2024-01-21,2024-01-28,Office Chair,Furniture,South,Bengaluru,Online,Consumer,Diya,3,12500,0.1,11250.0,37500,33750.0,7600,22800,10950.0
+ORD-00927,2024-01-22,2024-01-25,Air Fryer,Home & Kitchen,South,Bengaluru,Retail Store,Corporate,Aarav,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00106,2024-01-23,2024-01-27,Water Bottle,Home & Kitchen,South,Hyderabad,Online,Consumer,Rohan,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-00573,2024-01-23,2024-01-30,Cotton T-Shirt,Fashion,North,Chandigarh,Online,Small Business,Ishaan,3,900,0.15,765.0,2700,2295.0,350,1050,1245.0
+ORD-00786,2024-01-23,2024-01-27,Cotton T-Shirt,Fashion,Central,Indore,Online,Corporate,Sana,4,900,0.05,855.0,3600,3420.0,350,1400,2020.0
+ORD-00227,2024-01-23,2024-01-24,Air Fryer,Home & Kitchen,South,Hyderabad,Distributor,Small Business,Aarav,2,8900,0.05,8455.0,17800,16910.0,5200,10400,6510.0
+ORD-00302,2024-01-25,2024-01-30,Cotton T-Shirt,Fashion,Central,Indore,Distributor,Corporate,Meera,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00198,2024-01-25,2024-01-30,Coffee Maker,Home & Kitchen,South,Bengaluru,Distributor,Consumer,Meera,3,5600,0.1,5040.0,16800,15120.0,3100,9300,5820.0
+ORD-00517,2024-01-25,2024-01-30,Cotton T-Shirt,Fashion,East,Guwahati,Online,Corporate,Sana,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00834,2024-01-26,2024-01-29,Travel Backpack,Fashion,North,Delhi,Online,Small Business,Aarav,4,2800,0.0,2800.0,11200,11200.0,1200,4800,6400.0
+ORD-00071,2024-01-27,2024-01-31,Running Shoes,Fashion,South,Chennai,Retail Store,Corporate,Aarav,4,4200,0.05,3990.0,16800,15960.0,1900,7600,8360.0
+ORD-00380,2024-01-27,2024-01-30,Wireless Headphones,Electronics,West,Ahmedabad,Retail Store,Small Business,Kabir,4,6500,0.1,5850.0,26000,23400.0,3200,12800,10600.0
+ORD-00289,2024-01-27,2024-01-29,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Ananya,5,8900,0.15,7565.0,44500,37825.0,5200,26000,11825.0
+ORD-01122,2024-01-28,2024-01-31,Standing Desk,Furniture,Central,Nagpur,Distributor,Corporate,Ishaan,4,28000,0.15,23800.0,112000,95200.0,18000,72000,23200.0
+ORD-00294,2024-01-29,2024-02-02,Standing Desk,Furniture,Central,Indore,Distributor,Corporate,Ishaan,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00247,2024-01-29,2024-02-01,Water Bottle,Home & Kitchen,East,Kolkata,Distributor,Consumer,Ananya,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-00916,2024-02-02,2024-02-05,Coffee Maker,Home & Kitchen,South,Hyderabad,Online,Corporate,Meera,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00287,2024-02-03,2024-02-05,Office Chair,Furniture,West,Pune,Distributor,Small Business,Ishaan,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-00409,2024-02-04,2024-02-11,Wireless Headphones,Electronics,South,Chennai,Distributor,Consumer,Rohan,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00115,2024-02-04,2024-02-09,Smartphone X,Electronics,West,Mumbai,Online,Corporate,Rohan,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00085,2024-02-05,2024-02-11,Desk Lamp,Furniture,West,Mumbai,Distributor,Corporate,Ananya,4,2400,0.1,2160.0,9600,8640.0,1100,4400,4240.0
+ORD-00059,2024-02-06,2024-02-07,Cotton T-Shirt,Fashion,East,Kolkata,Online,Corporate,Diya,5,900,0.0,900.0,4500,4500.0,350,1750,2750.0
+ORD-00885,2024-02-07,2024-02-08,Coffee Maker,Home & Kitchen,Central,Bhopal,Online,Small Business,Aarav,3,5600,0.1,5040.0,16800,15120.0,3100,9300,5820.0
+ORD-00345,2024-02-07,2024-02-09,Travel Backpack,Fashion,West,Ahmedabad,Online,Corporate,Kabir,1,2800,0.1,2520.0,2800,2520.0,1200,1200,1320.0
+ORD-00322,2024-02-08,2024-02-09,Standing Desk,Furniture,North,Chandigarh,Online,Corporate,Meera,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00196,2024-02-08,2024-02-10,Desk Lamp,Furniture,West,Mumbai,Online,Small Business,Rohan,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00371,2024-02-08,2024-02-11,Office Chair,Furniture,South,Chennai,Online,Corporate,Rohan,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-00470,2024-02-08,2024-02-09,Cotton T-Shirt,Fashion,Central,Nagpur,Distributor,Corporate,Kabir,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-01018,2024-02-09,2024-02-15,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Consumer,Sana,3,78000,0.15,66300.0,234000,198900.0,56000,168000,30900.0
+ORD-00349,2024-02-09,2024-02-15,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Corporate,Kabir,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00878,2024-02-09,2024-02-14,Running Shoes,Fashion,South,Hyderabad,Retail Store,Corporate,Ananya,1,4200,0.1,3780.0,4200,3780.0,1900,1900,1880.0
+ORD-00643,2024-02-09,2024-02-16,Cotton T-Shirt,Fashion,South,Chennai,Distributor,Small Business,Meera,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00868,2024-02-10,2024-02-11,Smartphone X,Electronics,West,Ahmedabad,Distributor,Consumer,Rohan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00225,2024-02-11,2024-02-18,Air Fryer,Home & Kitchen,East,Guwahati,Distributor,Corporate,Aarav,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00624,2024-02-12,2024-02-13,Water Bottle,Home & Kitchen,North,Jaipur,Online,Small Business,Ishaan,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00856,2024-02-13,2024-02-18,Wireless Headphones,Electronics,East,Guwahati,Online,Consumer,Ananya,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00814,2024-02-13,2024-02-18,Desk Lamp,Furniture,West,Mumbai,Distributor,Small Business,Meera,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00358,2024-02-15,2024-02-22,Standing Desk,Furniture,South,Chennai,Retail Store,Small Business,Meera,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00946,2024-02-16,2024-02-22,Wireless Headphones,Electronics,East,Kolkata,Distributor,Corporate,Rohan,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00238,2024-02-16,2024-02-19,Air Fryer,Home & Kitchen,North,Chandigarh,Distributor,Corporate,Diya,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00103,2024-02-16,2024-02-20,Travel Backpack,Fashion,West,Ahmedabad,Online,Corporate,Sana,1,2800,0.15,2380.0,2800,2380.0,1200,1200,1180.0
+ORD-01196,2024-02-17,2024-02-20,Office Chair,Furniture,West,Ahmedabad,Distributor,Small Business,Diya,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-01009,2024-02-17,2024-02-19,Travel Backpack,Fashion,East,Bhubaneswar,Online,Small Business,Rohan,1,2800,0.1,2520.0,2800,2520.0,1200,1200,1320.0
+ORD-00846,2024-02-19,2024-02-25,Cotton T-Shirt,Fashion,South,Hyderabad,Online,Consumer,Rohan,4,900,0.0,900.0,3600,3600.0,350,1400,2200.0
+ORD-00088,2024-02-20,2024-02-25,Travel Backpack,Fashion,South,Chennai,Retail Store,Small Business,Rohan,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-00464,2024-02-20,2024-02-26,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Corporate,Kabir,1,900,0.15,765.0,900,765.0,350,350,415.0
+ORD-00968,2024-02-21,2024-02-27,Air Fryer,Home & Kitchen,South,Chennai,Distributor,Consumer,Aarav,4,8900,0.15,7565.0,35600,30260.0,5200,20800,9460.0
+ORD-01199,2024-02-23,2024-02-26,Coffee Maker,Home & Kitchen,East,Bhubaneswar,Retail Store,Corporate,Kabir,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00336,2024-02-23,2024-02-26,Water Bottle,Home & Kitchen,West,Pune,Retail Store,Consumer,Ananya,6,750,0.15,637.5,4500,3825.0,220,1320,2505.0
+ORD-00169,2024-02-23,2024-02-26,Running Shoes,Fashion,West,Pune,Distributor,Corporate,Aarav,6,4200,0.0,4200.0,25200,25200.0,1900,11400,13800.0
+ORD-00940,2024-02-23,2024-02-28,Water Bottle,Home & Kitchen,North,Delhi,Distributor,Consumer,Rohan,2,750,0.15,637.5,1500,1275.0,220,440,835.0
+ORD-00524,2024-02-25,2024-02-26,Desk Lamp,Furniture,West,Mumbai,Online,Consumer,Kabir,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-01070,2024-02-25,2024-03-01,Air Fryer,Home & Kitchen,East,Bhubaneswar,Online,Small Business,Kabir,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00586,2024-02-26,2024-03-04,Wireless Headphones,Electronics,South,Chennai,Distributor,Small Business,Rohan,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00769,2024-02-26,2024-02-28,Air Fryer,Home & Kitchen,East,Bhubaneswar,Distributor,Consumer,Diya,4,8900,0.2,7120.0,35600,28480.0,5200,20800,7680.0
+ORD-00096,2024-02-27,2024-03-03,Cotton T-Shirt,Fashion,West,Ahmedabad,Distributor,Consumer,Rohan,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00948,2024-03-01,2024-03-02,Smartphone X,Electronics,West,Pune,Online,Small Business,Ananya,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-01023,2024-03-01,2024-03-05,Travel Backpack,Fashion,South,Hyderabad,Distributor,Consumer,Rohan,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-00682,2024-03-02,2024-03-05,Running Shoes,Fashion,Central,Nagpur,Retail Store,Consumer,Aarav,4,4200,0.0,4200.0,16800,16800.0,1900,7600,9200.0
+ORD-00386,2024-03-04,2024-03-06,Smartphone X,Electronics,West,Ahmedabad,Distributor,Corporate,Ananya,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00753,2024-03-04,2024-03-10,Office Chair,Furniture,North,Jaipur,Distributor,Consumer,Diya,3,12500,0.05,11875.0,37500,35625.0,7600,22800,12825.0
+ORD-00022,2024-03-05,2024-03-06,Office Chair,Furniture,South,Hyderabad,Retail Store,Consumer,Aarav,1,12500,0.05,11875.0,12500,11875.0,7600,7600,4275.0
+ORD-00534,2024-03-05,2024-03-10,Desk Lamp,Furniture,Central,Indore,Retail Store,Consumer,Rohan,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00635,2024-03-06,2024-03-10,Cotton T-Shirt,Fashion,Central,Nagpur,Distributor,Consumer,Diya,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00511,2024-03-07,2024-03-08,Desk Lamp,Furniture,West,Pune,Retail Store,Small Business,Ishaan,4,2400,0.0,2400.0,9600,9600.0,1100,4400,5200.0
+ORD-00297,2024-03-09,2024-03-16,Office Chair,Furniture,East,Bhubaneswar,Online,Consumer,Ishaan,2,12500,0.0,12500.0,25000,25000.0,7600,15200,9800.0
+ORD-00947,2024-03-09,2024-03-12,Office Chair,Furniture,South,Hyderabad,Online,Corporate,Aarav,1,12500,0.15,10625.0,12500,10625.0,7600,7600,3025.0
+ORD-00178,2024-03-09,2024-03-14,Water Bottle,Home & Kitchen,East,Guwahati,Distributor,Corporate,Rohan,6,750,0.05,712.5,4500,4275.0,220,1320,2955.0
+ORD-00489,2024-03-10,2024-03-11,Smartphone X,Electronics,East,Kolkata,Online,Small Business,Ishaan,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00582,2024-03-10,2024-03-14,Smartphone X,Electronics,West,Mumbai,Distributor,Small Business,Ishaan,4,52000,0.2,41600.0,208000,166400.0,38000,152000,14400.0
+ORD-01142,2024-03-10,2024-03-17,Cotton T-Shirt,Fashion,Central,Bhopal,Retail Store,Small Business,Ishaan,5,900,0.0,900.0,4500,4500.0,350,1750,2750.0
+ORD-01090,2024-03-12,2024-03-18,Laptop Pro 14,Electronics,Central,Nagpur,Retail Store,Small Business,Ananya,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-01094,2024-03-12,2024-03-15,Travel Backpack,Fashion,North,Delhi,Retail Store,Corporate,Rohan,2,2800,0.1,2520.0,5600,5040.0,1200,2400,2640.0
+ORD-00953,2024-03-13,2024-03-20,Desk Lamp,Furniture,North,Chandigarh,Online,Corporate,Meera,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00398,2024-03-13,2024-03-15,Air Fryer,Home & Kitchen,East,Guwahati,Retail Store,Consumer,Meera,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00675,2024-03-13,2024-03-17,Cotton T-Shirt,Fashion,North,Delhi,Retail Store,Consumer,Ananya,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-01132,2024-03-13,2024-03-15,Cotton T-Shirt,Fashion,North,Jaipur,Online,Corporate,Ishaan,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00187,2024-03-13,2024-03-19,Running Shoes,Fashion,South,Bengaluru,Online,Consumer,Ananya,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-00938,2024-03-13,2024-03-19,Travel Backpack,Fashion,North,Jaipur,Retail Store,Corporate,Ishaan,4,2800,0.0,2800.0,11200,11200.0,1200,4800,6400.0
+ORD-00604,2024-03-14,2024-03-16,Smartphone X,Electronics,East,Kolkata,Distributor,Corporate,Diya,5,52000,0.1,46800.0,260000,234000.0,38000,190000,44000.0
+ORD-00208,2024-03-15,2024-03-16,Air Fryer,Home & Kitchen,North,Jaipur,Distributor,Consumer,Kabir,4,8900,0.1,8010.0,35600,32040.0,5200,20800,11240.0
+ORD-00741,2024-03-17,2024-03-18,Desk Lamp,Furniture,South,Chennai,Retail Store,Corporate,Ishaan,3,2400,0.0,2400.0,7200,7200.0,1100,3300,3900.0
+ORD-00224,2024-03-18,2024-03-23,Office Chair,Furniture,West,Pune,Online,Corporate,Diya,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-00934,2024-03-19,2024-03-24,Wireless Headphones,Electronics,West,Ahmedabad,Online,Small Business,Aarav,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-00761,2024-03-22,2024-03-29,Standing Desk,Furniture,North,Delhi,Retail Store,Consumer,Meera,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-01191,2024-03-23,2024-03-27,Coffee Maker,Home & Kitchen,West,Ahmedabad,Online,Small Business,Kabir,5,5600,0.05,5320.0,28000,26600.0,3100,15500,11100.0
+ORD-00673,2024-03-23,2024-03-26,Cotton T-Shirt,Fashion,West,Pune,Distributor,Corporate,Diya,6,900,0.15,765.0,5400,4590.0,350,2100,2490.0
+ORD-00258,2024-03-24,2024-03-30,Coffee Maker,Home & Kitchen,Central,Bhopal,Online,Consumer,Ishaan,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00401,2024-03-24,2024-03-30,Cotton T-Shirt,Fashion,East,Guwahati,Distributor,Corporate,Kabir,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00874,2024-03-24,2024-03-29,Cotton T-Shirt,Fashion,North,Delhi,Distributor,Corporate,Diya,2,900,0.0,900.0,1800,1800.0,350,700,1100.0
+ORD-00628,2024-03-26,2024-04-01,Wireless Headphones,Electronics,South,Chennai,Distributor,Consumer,Ishaan,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-00311,2024-03-26,2024-03-31,Desk Lamp,Furniture,South,Chennai,Retail Store,Consumer,Ananya,5,2400,0.0,2400.0,12000,12000.0,1100,5500,6500.0
+ORD-01073,2024-03-26,2024-04-01,Running Shoes,Fashion,South,Hyderabad,Online,Corporate,Kabir,5,4200,0.1,3780.0,21000,18900.0,1900,9500,9400.0
+ORD-00102,2024-03-26,2024-03-31,Water Bottle,Home & Kitchen,West,Pune,Retail Store,Consumer,Kabir,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-01137,2024-03-27,2024-04-02,Running Shoes,Fashion,Central,Bhopal,Distributor,Small Business,Rohan,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-00547,2024-03-27,2024-03-30,Travel Backpack,Fashion,South,Bengaluru,Retail Store,Consumer,Ishaan,3,2800,0.0,2800.0,8400,8400.0,1200,3600,4800.0
+ORD-00546,2024-03-27,2024-03-28,Coffee Maker,Home & Kitchen,West,Pune,Online,Corporate,Ishaan,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00390,2024-03-28,2024-04-03,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Small Business,Meera,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00961,2024-03-28,2024-04-04,Cotton T-Shirt,Fashion,East,Guwahati,Distributor,Small Business,Sana,5,900,0.0,900.0,4500,4500.0,350,1750,2750.0
+ORD-00896,2024-03-28,2024-04-04,Coffee Maker,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00571,2024-03-28,2024-04-02,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Consumer,Aarav,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-01081,2024-03-29,2024-03-30,Smartphone X,Electronics,South,Chennai,Online,Consumer,Aarav,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00678,2024-03-29,2024-03-30,Water Bottle,Home & Kitchen,North,Chandigarh,Distributor,Consumer,Rohan,4,750,0.0,750.0,3000,3000.0,220,880,2120.0
+ORD-00340,2024-03-29,2024-03-31,Smartphone X,Electronics,North,Delhi,Distributor,Corporate,Ananya,3,52000,0.05,49400.0,156000,148200.0,38000,114000,34200.0
+ORD-00848,2024-03-30,2024-04-04,Laptop Pro 14,Electronics,Central,Nagpur,Online,Consumer,Aarav,2,78000,0.0,78000.0,156000,156000.0,56000,112000,44000.0
+ORD-00213,2024-03-30,2024-04-05,Wireless Headphones,Electronics,West,Mumbai,Online,Consumer,Rohan,4,6500,0.0,6500.0,26000,26000.0,3200,12800,13200.0
+ORD-00087,2024-04-01,2024-04-08,Air Fryer,Home & Kitchen,West,Pune,Retail Store,Small Business,Kabir,2,8900,0.05,8455.0,17800,16910.0,5200,10400,6510.0
+ORD-01013,2024-04-01,2024-04-06,Desk Lamp,Furniture,West,Ahmedabad,Retail Store,Consumer,Diya,1,2400,0.15,2040.0,2400,2040.0,1100,1100,940.0
+ORD-00183,2024-04-02,2024-04-05,Smartphone X,Electronics,West,Ahmedabad,Retail Store,Corporate,Ananya,6,52000,0.1,46800.0,312000,280800.0,38000,228000,52800.0
+ORD-01053,2024-04-02,2024-04-04,Smartphone X,Electronics,East,Guwahati,Retail Store,Small Business,Ishaan,5,52000,0.0,52000.0,260000,260000.0,38000,190000,70000.0
+ORD-00239,2024-04-04,2024-04-06,Wireless Headphones,Electronics,East,Guwahati,Online,Consumer,Ishaan,3,6500,0.05,6175.0,19500,18525.0,3200,9600,8925.0
+ORD-00167,2024-04-04,2024-04-06,Air Fryer,Home & Kitchen,West,Mumbai,Retail Store,Corporate,Rohan,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-01076,2024-04-05,2024-04-07,Smartphone X,Electronics,East,Guwahati,Distributor,Small Business,Ishaan,1,52000,0.05,49400.0,52000,49400.0,38000,38000,11400.0
+ORD-00794,2024-04-05,2024-04-07,Travel Backpack,Fashion,Central,Indore,Distributor,Consumer,Aarav,3,2800,0.15,2380.0,8400,7140.0,1200,3600,3540.0
+ORD-00121,2024-04-05,2024-04-10,Coffee Maker,Home & Kitchen,South,Bengaluru,Distributor,Corporate,Ananya,2,5600,0.15,4760.0,11200,9520.0,3100,6200,3320.0
+ORD-00636,2024-04-06,2024-04-13,Cotton T-Shirt,Fashion,North,Delhi,Online,Consumer,Aarav,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00542,2024-04-06,2024-04-10,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Consumer,Kabir,4,2400,0.0,2400.0,9600,9600.0,1100,4400,5200.0
+ORD-01112,2024-04-07,2024-04-11,Laptop Pro 14,Electronics,South,Chennai,Online,Small Business,Ananya,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-00627,2024-04-07,2024-04-14,Running Shoes,Fashion,East,Bhubaneswar,Retail Store,Corporate,Meera,4,4200,0.05,3990.0,16800,15960.0,1900,7600,8360.0
+ORD-00296,2024-04-07,2024-04-13,Travel Backpack,Fashion,East,Kolkata,Retail Store,Corporate,Ishaan,2,2800,0.2,2240.0,5600,4480.0,1200,2400,2080.0
+ORD-00316,2024-04-07,2024-04-09,Office Chair,Furniture,West,Ahmedabad,Distributor,Corporate,Diya,5,12500,0.05,11875.0,62500,59375.0,7600,38000,21375.0
+ORD-00525,2024-04-08,2024-04-14,Office Chair,Furniture,Central,Nagpur,Distributor,Small Business,Meera,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00060,2024-04-08,2024-04-12,Wireless Headphones,Electronics,Central,Bhopal,Distributor,Corporate,Ishaan,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-00903,2024-04-09,2024-04-11,Wireless Headphones,Electronics,South,Bengaluru,Distributor,Small Business,Kabir,4,6500,0.1,5850.0,26000,23400.0,3200,12800,10600.0
+ORD-00809,2024-04-09,2024-04-11,Water Bottle,Home & Kitchen,North,Chandigarh,Distributor,Corporate,Rohan,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-00804,2024-04-10,2024-04-11,Standing Desk,Furniture,West,Pune,Retail Store,Corporate,Ishaan,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00389,2024-04-11,2024-04-14,Running Shoes,Fashion,Central,Indore,Distributor,Small Business,Aarav,5,4200,0.1,3780.0,21000,18900.0,1900,9500,9400.0
+ORD-00649,2024-04-11,2024-04-14,Laptop Pro 14,Electronics,East,Guwahati,Online,Consumer,Kabir,6,78000,0.1,70200.0,468000,421200.0,56000,336000,85200.0
+ORD-00456,2024-04-11,2024-04-17,Travel Backpack,Fashion,West,Pune,Distributor,Small Business,Ishaan,1,2800,0.1,2520.0,2800,2520.0,1200,1200,1320.0
+ORD-00001,2024-04-12,2024-04-17,Air Fryer,Home & Kitchen,North,Delhi,Distributor,Corporate,Meera,4,8900,0.0,8900.0,35600,35600.0,5200,20800,14800.0
+ORD-00172,2024-04-12,2024-04-18,Running Shoes,Fashion,North,Delhi,Distributor,Corporate,Sana,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-01032,2024-04-13,2024-04-16,Laptop Pro 14,Electronics,East,Kolkata,Online,Corporate,Aarav,3,78000,0.0,78000.0,234000,234000.0,56000,168000,66000.0
+ORD-00750,2024-04-13,2024-04-16,Standing Desk,Furniture,East,Bhubaneswar,Distributor,Small Business,Ananya,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-01135,2024-04-14,2024-04-16,Travel Backpack,Fashion,Central,Bhopal,Online,Small Business,Ananya,3,2800,0.05,2660.0,8400,7980.0,1200,3600,4380.0
+ORD-01125,2024-04-14,2024-04-17,Office Chair,Furniture,North,Delhi,Online,Corporate,Diya,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-00714,2024-04-14,2024-04-19,Cotton T-Shirt,Fashion,Central,Indore,Online,Corporate,Ananya,3,900,0.15,765.0,2700,2295.0,350,1050,1245.0
+ORD-01080,2024-04-15,2024-04-21,Running Shoes,Fashion,East,Bhubaneswar,Distributor,Small Business,Kabir,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-00176,2024-04-15,2024-04-19,Travel Backpack,Fashion,North,Jaipur,Retail Store,Consumer,Meera,4,2800,0.15,2380.0,11200,9520.0,1200,4800,4720.0
+ORD-00429,2024-04-16,2024-04-21,Office Chair,Furniture,Central,Bhopal,Distributor,Corporate,Ananya,3,12500,0.1,11250.0,37500,33750.0,7600,22800,10950.0
+ORD-00303,2024-04-17,2024-04-19,Travel Backpack,Fashion,South,Bengaluru,Retail Store,Consumer,Ananya,3,2800,0.0,2800.0,8400,8400.0,1200,3600,4800.0
+ORD-01150,2024-04-17,2024-04-20,Cotton T-Shirt,Fashion,North,Chandigarh,Online,Consumer,Kabir,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00285,2024-04-18,2024-04-24,Travel Backpack,Fashion,South,Chennai,Retail Store,Consumer,Ananya,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00742,2024-04-18,2024-04-23,Desk Lamp,Furniture,North,Delhi,Retail Store,Corporate,Meera,6,2400,0.1,2160.0,14400,12960.0,1100,6600,6360.0
+ORD-00872,2024-04-18,2024-04-25,Office Chair,Furniture,North,Chandigarh,Retail Store,Consumer,Aarav,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-01102,2024-04-18,2024-04-21,Wireless Headphones,Electronics,West,Ahmedabad,Retail Store,Consumer,Rohan,5,6500,0.1,5850.0,32500,29250.0,3200,16000,13250.0
+ORD-00180,2024-04-20,2024-04-27,Running Shoes,Fashion,South,Hyderabad,Distributor,Small Business,Ishaan,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-01078,2024-04-21,2024-04-22,Wireless Headphones,Electronics,Central,Nagpur,Distributor,Consumer,Ishaan,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-01054,2024-04-21,2024-04-28,Cotton T-Shirt,Fashion,North,Delhi,Online,Small Business,Ananya,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00295,2024-04-22,2024-04-28,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Rohan,3,8900,0.1,8010.0,26700,24030.0,5200,15600,8430.0
+ORD-00913,2024-04-22,2024-04-27,Running Shoes,Fashion,Central,Nagpur,Distributor,Corporate,Aarav,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-01047,2024-04-22,2024-04-28,Standing Desk,Furniture,North,Chandigarh,Distributor,Corporate,Ishaan,2,28000,0.15,23800.0,56000,47600.0,18000,36000,11600.0
+ORD-00264,2024-04-22,2024-04-29,Laptop Pro 14,Electronics,South,Bengaluru,Online,Consumer,Kabir,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00282,2024-04-24,2024-04-26,Laptop Pro 14,Electronics,East,Bhubaneswar,Online,Small Business,Diya,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-00981,2024-04-24,2024-04-28,Air Fryer,Home & Kitchen,Central,Indore,Retail Store,Consumer,Diya,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-01120,2024-04-24,2024-05-01,Coffee Maker,Home & Kitchen,North,Delhi,Distributor,Small Business,Diya,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00077,2024-04-25,2024-05-02,Cotton T-Shirt,Fashion,South,Chennai,Retail Store,Corporate,Kabir,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00865,2024-04-25,2024-04-27,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Consumer,Aarav,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00144,2024-04-26,2024-05-01,Standing Desk,Furniture,North,Jaipur,Distributor,Consumer,Kabir,6,28000,0.0,28000.0,168000,168000.0,18000,108000,60000.0
+ORD-00463,2024-04-26,2024-04-29,Running Shoes,Fashion,South,Hyderabad,Retail Store,Corporate,Rohan,5,4200,0.0,4200.0,21000,21000.0,1900,9500,11500.0
+ORD-00099,2024-04-27,2024-05-02,Laptop Pro 14,Electronics,Central,Bhopal,Online,Corporate,Ishaan,3,78000,0.1,70200.0,234000,210600.0,56000,168000,42600.0
+ORD-00727,2024-04-27,2024-05-04,Office Chair,Furniture,South,Hyderabad,Online,Consumer,Rohan,3,12500,0.1,11250.0,37500,33750.0,7600,22800,10950.0
+ORD-00596,2024-04-27,2024-05-01,Air Fryer,Home & Kitchen,Central,Indore,Retail Store,Small Business,Rohan,3,8900,0.05,8455.0,26700,25365.0,5200,15600,9765.0
+ORD-00278,2024-04-28,2024-05-04,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Small Business,Ananya,1,5600,0.1,5040.0,5600,5040.0,3100,3100,1940.0
+ORD-00365,2024-04-29,2024-05-06,Cotton T-Shirt,Fashion,Central,Indore,Distributor,Corporate,Sana,1,900,0.15,765.0,900,765.0,350,350,415.0
+ORD-01006,2024-05-01,2024-05-07,Travel Backpack,Fashion,West,Mumbai,Distributor,Consumer,Ananya,2,2800,0.15,2380.0,5600,4760.0,1200,2400,2360.0
+ORD-00778,2024-05-02,2024-05-03,Cotton T-Shirt,Fashion,North,Delhi,Retail Store,Small Business,Ananya,4,900,0.1,810.0,3600,3240.0,350,1400,1840.0
+ORD-00561,2024-05-03,2024-05-07,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Corporate,Diya,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-01177,2024-05-04,2024-05-06,Coffee Maker,Home & Kitchen,Central,Indore,Online,Consumer,Ananya,3,5600,0.05,5320.0,16800,15960.0,3100,9300,6660.0
+ORD-00197,2024-05-05,2024-05-09,Coffee Maker,Home & Kitchen,South,Chennai,Online,Consumer,Rohan,1,5600,0.15,4760.0,5600,4760.0,3100,3100,1660.0
+ORD-00179,2024-05-05,2024-05-08,Cotton T-Shirt,Fashion,West,Mumbai,Retail Store,Small Business,Ishaan,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00983,2024-05-06,2024-05-10,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Small Business,Sana,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-01097,2024-05-06,2024-05-08,Air Fryer,Home & Kitchen,West,Mumbai,Distributor,Small Business,Diya,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00097,2024-05-06,2024-05-08,Cotton T-Shirt,Fashion,West,Mumbai,Online,Small Business,Aarav,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-00941,2024-05-06,2024-05-10,Coffee Maker,Home & Kitchen,North,Chandigarh,Retail Store,Small Business,Kabir,4,5600,0.15,4760.0,22400,19040.0,3100,12400,6640.0
+ORD-01171,2024-05-07,2024-05-14,Smartphone X,Electronics,North,Jaipur,Distributor,Small Business,Sana,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00519,2024-05-07,2024-05-13,Water Bottle,Home & Kitchen,West,Pune,Online,Corporate,Sana,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00372,2024-05-09,2024-05-12,Coffee Maker,Home & Kitchen,West,Mumbai,Online,Corporate,Ananya,4,5600,0.0,5600.0,22400,22400.0,3100,12400,10000.0
+ORD-00010,2024-05-10,2024-05-11,Travel Backpack,Fashion,East,Guwahati,Distributor,Corporate,Meera,4,2800,0.1,2520.0,11200,10080.0,1200,4800,5280.0
+ORD-00619,2024-05-10,2024-05-11,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Small Business,Aarav,3,78000,0.0,78000.0,234000,234000.0,56000,168000,66000.0
+ORD-00138,2024-05-11,2024-05-14,Office Chair,Furniture,West,Ahmedabad,Online,Corporate,Ananya,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-00427,2024-05-12,2024-05-13,Office Chair,Furniture,South,Bengaluru,Online,Corporate,Ananya,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00245,2024-05-12,2024-05-14,Desk Lamp,Furniture,East,Bhubaneswar,Online,Small Business,Sana,5,2400,0.1,2160.0,12000,10800.0,1100,5500,5300.0
+ORD-01129,2024-05-16,2024-05-23,Standing Desk,Furniture,East,Guwahati,Distributor,Corporate,Aarav,1,28000,0.1,25200.0,28000,25200.0,18000,18000,7200.0
+ORD-00937,2024-05-16,2024-05-20,Coffee Maker,Home & Kitchen,South,Chennai,Distributor,Corporate,Sana,2,5600,0.2,4480.0,11200,8960.0,3100,6200,2760.0
+ORD-00797,2024-05-16,2024-05-20,Running Shoes,Fashion,South,Bengaluru,Online,Small Business,Ananya,4,4200,0.0,4200.0,16800,16800.0,1900,7600,9200.0
+ORD-00206,2024-05-16,2024-05-21,Coffee Maker,Home & Kitchen,West,Pune,Online,Small Business,Ananya,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00600,2024-05-17,2024-05-18,Standing Desk,Furniture,West,Ahmedabad,Online,Consumer,Meera,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00177,2024-05-17,2024-05-21,Wireless Headphones,Electronics,West,Mumbai,Distributor,Consumer,Sana,5,6500,0.05,6175.0,32500,30875.0,3200,16000,14875.0
+ORD-00214,2024-05-18,2024-05-21,Travel Backpack,Fashion,East,Kolkata,Retail Store,Consumer,Kabir,5,2800,0.0,2800.0,14000,14000.0,1200,6000,8000.0
+ORD-01115,2024-05-18,2024-05-19,Smartphone X,Electronics,East,Guwahati,Distributor,Small Business,Ishaan,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00329,2024-05-19,2024-05-24,Air Fryer,Home & Kitchen,South,Bengaluru,Retail Store,Consumer,Ananya,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-00260,2024-05-20,2024-05-23,Air Fryer,Home & Kitchen,West,Pune,Distributor,Corporate,Rohan,2,8900,0.05,8455.0,17800,16910.0,5200,10400,6510.0
+ORD-00473,2024-05-20,2024-05-26,Travel Backpack,Fashion,North,Jaipur,Online,Consumer,Aarav,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00798,2024-05-20,2024-05-24,Wireless Headphones,Electronics,West,Mumbai,Distributor,Small Business,Diya,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-01109,2024-05-22,2024-05-29,Coffee Maker,Home & Kitchen,West,Mumbai,Online,Small Business,Sana,5,5600,0.05,5320.0,28000,26600.0,3100,15500,11100.0
+ORD-00664,2024-05-22,2024-05-27,Air Fryer,Home & Kitchen,Central,Bhopal,Retail Store,Corporate,Kabir,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00396,2024-05-22,2024-05-23,Travel Backpack,Fashion,East,Guwahati,Retail Store,Small Business,Rohan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00454,2024-05-22,2024-05-23,Standing Desk,Furniture,West,Mumbai,Distributor,Corporate,Meera,3,28000,0.05,26600.0,84000,79800.0,18000,54000,25800.0
+ORD-00832,2024-05-22,2024-05-23,Travel Backpack,Fashion,East,Kolkata,Distributor,Corporate,Sana,2,2800,0.1,2520.0,5600,5040.0,1200,2400,2640.0
+ORD-00057,2024-05-23,2024-05-27,Standing Desk,Furniture,South,Hyderabad,Distributor,Corporate,Meera,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-00422,2024-05-24,2024-05-26,Standing Desk,Furniture,West,Mumbai,Retail Store,Corporate,Ananya,2,28000,0.2,22400.0,56000,44800.0,18000,36000,8800.0
+ORD-00158,2024-05-25,2024-05-30,Wireless Headphones,Electronics,South,Bengaluru,Distributor,Small Business,Meera,6,6500,0.0,6500.0,39000,39000.0,3200,19200,19800.0
+ORD-00199,2024-05-25,2024-05-27,Cotton T-Shirt,Fashion,East,Bhubaneswar,Retail Store,Small Business,Aarav,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00286,2024-05-25,2024-05-26,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Consumer,Aarav,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00275,2024-05-26,2024-05-31,Desk Lamp,Furniture,East,Guwahati,Distributor,Consumer,Meera,1,2400,0.15,2040.0,2400,2040.0,1100,1100,940.0
+ORD-00405,2024-05-26,2024-05-31,Office Chair,Furniture,South,Hyderabad,Retail Store,Small Business,Kabir,6,12500,0.0,12500.0,75000,75000.0,7600,45600,29400.0
+ORD-00757,2024-05-26,2024-05-30,Travel Backpack,Fashion,East,Bhubaneswar,Distributor,Consumer,Meera,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-00929,2024-05-27,2024-06-03,Air Fryer,Home & Kitchen,East,Kolkata,Distributor,Consumer,Sana,3,8900,0.1,8010.0,26700,24030.0,5200,15600,8430.0
+ORD-00616,2024-05-27,2024-06-01,Laptop Pro 14,Electronics,East,Kolkata,Retail Store,Small Business,Kabir,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-00298,2024-05-27,2024-05-28,Smartphone X,Electronics,North,Chandigarh,Online,Small Business,Aarav,1,52000,0.15,44200.0,52000,44200.0,38000,38000,6200.0
+ORD-00145,2024-05-28,2024-06-01,Laptop Pro 14,Electronics,North,Jaipur,Retail Store,Small Business,Ishaan,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-00811,2024-05-28,2024-05-29,Laptop Pro 14,Electronics,West,Mumbai,Online,Small Business,Aarav,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-00089,2024-05-29,2024-06-02,Air Fryer,Home & Kitchen,South,Hyderabad,Distributor,Corporate,Rohan,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-01188,2024-05-29,2024-06-01,Smartphone X,Electronics,West,Pune,Distributor,Small Business,Rohan,4,52000,0.0,52000.0,208000,208000.0,38000,152000,56000.0
+ORD-01058,2024-05-29,2024-05-31,Water Bottle,Home & Kitchen,Central,Bhopal,Online,Small Business,Kabir,3,750,0.0,750.0,2250,2250.0,220,660,1590.0
+ORD-00056,2024-05-30,2024-06-06,Coffee Maker,Home & Kitchen,North,Chandigarh,Distributor,Small Business,Ananya,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00910,2024-05-30,2024-05-31,Smartphone X,Electronics,West,Ahmedabad,Online,Consumer,Ishaan,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00061,2024-05-31,2024-06-04,Desk Lamp,Furniture,North,Delhi,Retail Store,Corporate,Ishaan,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00413,2024-05-31,2024-06-01,Running Shoes,Fashion,West,Mumbai,Distributor,Corporate,Aarav,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00894,2024-06-01,2024-06-02,Coffee Maker,Home & Kitchen,North,Delhi,Retail Store,Small Business,Aarav,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00064,2024-06-01,2024-06-03,Standing Desk,Furniture,North,Delhi,Distributor,Small Business,Ishaan,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00631,2024-06-02,2024-06-08,Cotton T-Shirt,Fashion,East,Kolkata,Online,Consumer,Kabir,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00476,2024-06-02,2024-06-05,Desk Lamp,Furniture,North,Jaipur,Distributor,Small Business,Sana,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00672,2024-06-02,2024-06-03,Running Shoes,Fashion,West,Ahmedabad,Retail Store,Consumer,Rohan,6,4200,0.0,4200.0,25200,25200.0,1900,11400,13800.0
+ORD-00850,2024-06-02,2024-06-07,Standing Desk,Furniture,South,Hyderabad,Distributor,Small Business,Ananya,1,28000,0.15,23800.0,28000,23800.0,18000,18000,5800.0
+ORD-00873,2024-06-02,2024-06-06,Air Fryer,Home & Kitchen,South,Hyderabad,Retail Store,Corporate,Sana,5,8900,0.05,8455.0,44500,42275.0,5200,26000,16275.0
+ORD-00081,2024-06-03,2024-06-04,Smartphone X,Electronics,Central,Indore,Online,Consumer,Rohan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00725,2024-06-04,2024-06-11,Cotton T-Shirt,Fashion,North,Chandigarh,Retail Store,Small Business,Ananya,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-01056,2024-06-04,2024-06-09,Coffee Maker,Home & Kitchen,South,Bengaluru,Online,Corporate,Diya,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00510,2024-06-06,2024-06-12,Standing Desk,Furniture,North,Chandigarh,Retail Store,Small Business,Rohan,4,28000,0.15,23800.0,112000,95200.0,18000,72000,23200.0
+ORD-00281,2024-06-06,2024-06-07,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Corporate,Aarav,2,2800,0.15,2380.0,5600,4760.0,1200,2400,2360.0
+ORD-00236,2024-06-07,2024-06-11,Coffee Maker,Home & Kitchen,North,Jaipur,Distributor,Small Business,Kabir,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00411,2024-06-07,2024-06-12,Desk Lamp,Furniture,East,Guwahati,Online,Consumer,Meera,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00315,2024-06-07,2024-06-12,Wireless Headphones,Electronics,East,Kolkata,Retail Store,Consumer,Aarav,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00110,2024-06-08,2024-06-10,Running Shoes,Fashion,West,Ahmedabad,Distributor,Small Business,Meera,5,4200,0.05,3990.0,21000,19950.0,1900,9500,10450.0
+ORD-00339,2024-06-08,2024-06-13,Laptop Pro 14,Electronics,South,Hyderabad,Distributor,Corporate,Aarav,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-00319,2024-06-09,2024-06-15,Office Chair,Furniture,Central,Indore,Online,Small Business,Diya,5,12500,0.1,11250.0,62500,56250.0,7600,38000,18250.0
+ORD-00078,2024-06-09,2024-06-10,Office Chair,Furniture,South,Chennai,Distributor,Consumer,Rohan,2,12500,0.0,12500.0,25000,25000.0,7600,15200,9800.0
+ORD-00267,2024-06-10,2024-06-14,Travel Backpack,Fashion,Central,Nagpur,Retail Store,Consumer,Rohan,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-01159,2024-06-11,2024-06-16,Cotton T-Shirt,Fashion,Central,Bhopal,Online,Small Business,Sana,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00377,2024-06-11,2024-06-15,Standing Desk,Furniture,Central,Bhopal,Online,Corporate,Ishaan,1,28000,0.1,25200.0,28000,25200.0,18000,18000,7200.0
+ORD-00610,2024-06-11,2024-06-13,Laptop Pro 14,Electronics,West,Pune,Retail Store,Consumer,Ishaan,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-00065,2024-06-11,2024-06-12,Standing Desk,Furniture,East,Guwahati,Online,Small Business,Ananya,3,28000,0.0,28000.0,84000,84000.0,18000,54000,30000.0
+ORD-00423,2024-06-11,2024-06-15,Standing Desk,Furniture,Central,Nagpur,Distributor,Consumer,Kabir,3,28000,0.0,28000.0,84000,84000.0,18000,54000,30000.0
+ORD-00515,2024-06-12,2024-06-18,Desk Lamp,Furniture,North,Jaipur,Online,Small Business,Ishaan,3,2400,0.0,2400.0,7200,7200.0,1100,3300,3900.0
+ORD-00751,2024-06-13,2024-06-18,Running Shoes,Fashion,South,Bengaluru,Retail Store,Corporate,Meera,3,4200,0.0,4200.0,12600,12600.0,1900,5700,6900.0
+ORD-00743,2024-06-13,2024-06-18,Smartphone X,Electronics,Central,Bhopal,Retail Store,Consumer,Ishaan,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00395,2024-06-14,2024-06-16,Water Bottle,Home & Kitchen,North,Jaipur,Online,Small Business,Meera,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00011,2024-06-15,2024-06-21,Water Bottle,Home & Kitchen,North,Delhi,Distributor,Consumer,Kabir,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-00485,2024-06-15,2024-06-19,Laptop Pro 14,Electronics,North,Jaipur,Online,Consumer,Sana,3,78000,0.0,78000.0,234000,234000.0,56000,168000,66000.0
+ORD-00113,2024-06-16,2024-06-21,Cotton T-Shirt,Fashion,South,Hyderabad,Distributor,Consumer,Rohan,5,900,0.0,900.0,4500,4500.0,350,1750,2750.0
+ORD-00906,2024-06-16,2024-06-19,Smartphone X,Electronics,East,Guwahati,Distributor,Corporate,Kabir,1,52000,0.05,49400.0,52000,49400.0,38000,38000,11400.0
+ORD-00858,2024-06-18,2024-06-21,Water Bottle,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Ananya,2,750,0.15,637.5,1500,1275.0,220,440,835.0
+ORD-00343,2024-06-18,2024-06-23,Travel Backpack,Fashion,East,Bhubaneswar,Retail Store,Small Business,Kabir,4,2800,0.1,2520.0,11200,10080.0,1200,4800,5280.0
+ORD-00944,2024-06-18,2024-06-25,Office Chair,Furniture,West,Ahmedabad,Retail Store,Corporate,Rohan,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00818,2024-06-19,2024-06-21,Coffee Maker,Home & Kitchen,West,Mumbai,Distributor,Small Business,Ananya,4,5600,0.0,5600.0,22400,22400.0,3100,12400,10000.0
+ORD-01175,2024-06-19,2024-06-21,Wireless Headphones,Electronics,South,Chennai,Distributor,Small Business,Aarav,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00493,2024-06-20,2024-06-22,Laptop Pro 14,Electronics,North,Chandigarh,Online,Consumer,Ananya,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-00074,2024-06-20,2024-06-25,Office Chair,Furniture,South,Chennai,Retail Store,Consumer,Ishaan,5,12500,0.2,10000.0,62500,50000.0,7600,38000,12000.0
+ORD-00211,2024-06-21,2024-06-27,Office Chair,Furniture,South,Hyderabad,Retail Store,Small Business,Kabir,4,12500,0.0,12500.0,50000,50000.0,7600,30400,19600.0
+ORD-00545,2024-06-21,2024-06-22,Water Bottle,Home & Kitchen,South,Hyderabad,Retail Store,Corporate,Ishaan,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00688,2024-06-22,2024-06-24,Laptop Pro 14,Electronics,East,Bhubaneswar,Retail Store,Corporate,Meera,4,78000,0.1,70200.0,312000,280800.0,56000,224000,56800.0
+ORD-00986,2024-06-23,2024-06-25,Water Bottle,Home & Kitchen,North,Delhi,Online,Consumer,Aarav,3,750,0.0,750.0,2250,2250.0,220,660,1590.0
+ORD-00939,2024-06-24,2024-06-27,Cotton T-Shirt,Fashion,North,Jaipur,Distributor,Corporate,Ananya,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-00970,2024-06-25,2024-06-26,Travel Backpack,Fashion,West,Mumbai,Distributor,Small Business,Ishaan,2,2800,0.15,2380.0,5600,4760.0,1200,2400,2360.0
+ORD-00268,2024-06-26,2024-06-27,Water Bottle,Home & Kitchen,North,Chandigarh,Online,Corporate,Diya,4,750,0.05,712.5,3000,2850.0,220,880,1970.0
+ORD-00152,2024-06-26,2024-06-30,Travel Backpack,Fashion,West,Pune,Retail Store,Corporate,Rohan,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-01062,2024-06-27,2024-07-04,Laptop Pro 14,Electronics,West,Ahmedabad,Online,Consumer,Rohan,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-00255,2024-06-27,2024-07-01,Wireless Headphones,Electronics,South,Hyderabad,Distributor,Consumer,Diya,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00506,2024-06-28,2024-06-30,Smartphone X,Electronics,East,Bhubaneswar,Retail Store,Corporate,Ishaan,1,52000,0.15,44200.0,52000,44200.0,38000,38000,6200.0
+ORD-00107,2024-06-28,2024-06-30,Running Shoes,Fashion,East,Guwahati,Retail Store,Corporate,Aarav,2,4200,0.1,3780.0,8400,7560.0,1900,3800,3760.0
+ORD-01061,2024-06-29,2024-06-30,Smartphone X,Electronics,North,Chandigarh,Online,Small Business,Kabir,4,52000,0.15,44200.0,208000,176800.0,38000,152000,24800.0
+ORD-00607,2024-06-30,2024-07-01,Travel Backpack,Fashion,East,Kolkata,Retail Store,Small Business,Ishaan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-01033,2024-06-30,2024-07-03,Water Bottle,Home & Kitchen,East,Guwahati,Distributor,Small Business,Ishaan,3,750,0.2,600.0,2250,1800.0,220,660,1140.0
+ORD-01051,2024-06-30,2024-07-07,Wireless Headphones,Electronics,West,Pune,Retail Store,Corporate,Meera,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00532,2024-07-01,2024-07-07,Laptop Pro 14,Electronics,East,Guwahati,Online,Small Business,Ishaan,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00560,2024-07-01,2024-07-07,Coffee Maker,Home & Kitchen,East,Guwahati,Retail Store,Small Business,Ishaan,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00594,2024-07-01,2024-07-02,Cotton T-Shirt,Fashion,North,Delhi,Distributor,Consumer,Aarav,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00317,2024-07-01,2024-07-02,Wireless Headphones,Electronics,West,Ahmedabad,Distributor,Consumer,Meera,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00438,2024-07-02,2024-07-06,Running Shoes,Fashion,South,Chennai,Distributor,Small Business,Rohan,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-01126,2024-07-04,2024-07-07,Water Bottle,Home & Kitchen,South,Hyderabad,Retail Store,Corporate,Aarav,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00575,2024-07-04,2024-07-09,Standing Desk,Furniture,North,Chandigarh,Distributor,Small Business,Ishaan,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00052,2024-07-05,2024-07-09,Water Bottle,Home & Kitchen,East,Kolkata,Online,Small Business,Sana,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-01172,2024-07-05,2024-07-09,Wireless Headphones,Electronics,Central,Nagpur,Retail Store,Corporate,Diya,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-01087,2024-07-05,2024-07-10,Laptop Pro 14,Electronics,East,Bhubaneswar,Online,Small Business,Meera,4,78000,0.0,78000.0,312000,312000.0,56000,224000,88000.0
+ORD-00590,2024-07-06,2024-07-12,Water Bottle,Home & Kitchen,West,Pune,Distributor,Consumer,Meera,4,750,0.05,712.5,3000,2850.0,220,880,1970.0
+ORD-00021,2024-07-06,2024-07-13,Water Bottle,Home & Kitchen,Central,Indore,Distributor,Corporate,Ananya,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00773,2024-07-06,2024-07-10,Cotton T-Shirt,Fashion,East,Bhubaneswar,Distributor,Corporate,Rohan,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00724,2024-07-06,2024-07-09,Travel Backpack,Fashion,Central,Nagpur,Retail Store,Corporate,Diya,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00780,2024-07-06,2024-07-13,Air Fryer,Home & Kitchen,East,Guwahati,Distributor,Small Business,Diya,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00556,2024-07-08,2024-07-12,Water Bottle,Home & Kitchen,South,Bengaluru,Online,Corporate,Kabir,5,750,0.0,750.0,3750,3750.0,220,1100,2650.0
+ORD-01114,2024-07-08,2024-07-10,Desk Lamp,Furniture,North,Delhi,Online,Corporate,Ishaan,3,2400,0.1,2160.0,7200,6480.0,1100,3300,3180.0
+ORD-00143,2024-07-08,2024-07-09,Wireless Headphones,Electronics,South,Bengaluru,Online,Corporate,Ishaan,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00039,2024-07-08,2024-07-14,Office Chair,Furniture,North,Delhi,Retail Store,Consumer,Meera,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00699,2024-07-08,2024-07-09,Wireless Headphones,Electronics,West,Mumbai,Online,Small Business,Diya,4,6500,0.15,5525.0,26000,22100.0,3200,12800,9300.0
+ORD-01155,2024-07-09,2024-07-16,Smartphone X,Electronics,North,Chandigarh,Distributor,Consumer,Diya,3,52000,0.15,44200.0,156000,132600.0,38000,114000,18600.0
+ORD-00895,2024-07-09,2024-07-10,Travel Backpack,Fashion,Central,Bhopal,Online,Corporate,Ishaan,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-01091,2024-07-09,2024-07-15,Running Shoes,Fashion,Central,Nagpur,Distributor,Small Business,Aarav,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00902,2024-07-10,2024-07-17,Running Shoes,Fashion,South,Hyderabad,Retail Store,Corporate,Ananya,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00443,2024-07-11,2024-07-13,Travel Backpack,Fashion,West,Mumbai,Online,Corporate,Ananya,4,2800,0.15,2380.0,11200,9520.0,1200,4800,4720.0
+ORD-00210,2024-07-12,2024-07-15,Wireless Headphones,Electronics,East,Bhubaneswar,Distributor,Corporate,Ishaan,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00614,2024-07-14,2024-07-20,Smartphone X,Electronics,South,Hyderabad,Online,Corporate,Diya,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00966,2024-07-14,2024-07-16,Wireless Headphones,Electronics,East,Guwahati,Online,Consumer,Rohan,5,6500,0.05,6175.0,32500,30875.0,3200,16000,14875.0
+ORD-00117,2024-07-14,2024-07-17,Standing Desk,Furniture,West,Pune,Online,Corporate,Aarav,3,28000,0.0,28000.0,84000,84000.0,18000,54000,30000.0
+ORD-01148,2024-07-15,2024-07-16,Laptop Pro 14,Electronics,Central,Indore,Distributor,Consumer,Ananya,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00917,2024-07-15,2024-07-22,Air Fryer,Home & Kitchen,North,Delhi,Online,Corporate,Rohan,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00897,2024-07-16,2024-07-23,Travel Backpack,Fashion,West,Pune,Online,Small Business,Rohan,5,2800,0.1,2520.0,14000,12600.0,1200,6000,6600.0
+ORD-00997,2024-07-17,2024-07-19,Desk Lamp,Furniture,North,Delhi,Retail Store,Small Business,Diya,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00308,2024-07-18,2024-07-25,Standing Desk,Furniture,West,Ahmedabad,Online,Corporate,Diya,1,28000,0.05,26600.0,28000,26600.0,18000,18000,8600.0
+ORD-00544,2024-07-18,2024-07-25,Wireless Headphones,Electronics,South,Bengaluru,Online,Consumer,Ananya,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-00685,2024-07-19,2024-07-20,Wireless Headphones,Electronics,West,Mumbai,Retail Store,Corporate,Sana,5,6500,0.1,5850.0,32500,29250.0,3200,16000,13250.0
+ORD-00026,2024-07-19,2024-07-26,Air Fryer,Home & Kitchen,Central,Indore,Distributor,Corporate,Diya,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-00891,2024-07-20,2024-07-26,Smartphone X,Electronics,East,Bhubaneswar,Distributor,Small Business,Diya,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00922,2024-07-20,2024-07-25,Travel Backpack,Fashion,North,Jaipur,Online,Small Business,Kabir,1,2800,0.2,2240.0,2800,2240.0,1200,1200,1040.0
+ORD-00768,2024-07-22,2024-07-28,Laptop Pro 14,Electronics,North,Delhi,Online,Corporate,Ananya,4,78000,0.0,78000.0,312000,312000.0,56000,224000,88000.0
+ORD-00790,2024-07-23,2024-07-27,Air Fryer,Home & Kitchen,West,Pune,Retail Store,Consumer,Meera,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-00383,2024-07-24,2024-07-28,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Consumer,Aarav,3,5600,0.1,5040.0,16800,15120.0,3100,9300,5820.0
+ORD-00926,2024-07-26,2024-08-01,Cotton T-Shirt,Fashion,North,Chandigarh,Online,Corporate,Meera,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-01156,2024-07-27,2024-08-02,Running Shoes,Fashion,North,Delhi,Retail Store,Corporate,Ishaan,1,4200,0.15,3570.0,4200,3570.0,1900,1900,1670.0
+ORD-00667,2024-07-28,2024-07-31,Air Fryer,Home & Kitchen,Central,Bhopal,Retail Store,Consumer,Ananya,3,8900,0.15,7565.0,26700,22695.0,5200,15600,7095.0
+ORD-00243,2024-07-28,2024-08-01,Running Shoes,Fashion,West,Mumbai,Retail Store,Corporate,Sana,3,4200,0.0,4200.0,12600,12600.0,1900,5700,6900.0
+ORD-01127,2024-07-28,2024-08-01,Desk Lamp,Furniture,East,Guwahati,Distributor,Consumer,Aarav,6,2400,0.05,2280.0,14400,13680.0,1100,6600,7080.0
+ORD-00591,2024-07-29,2024-08-04,Cotton T-Shirt,Fashion,West,Mumbai,Online,Corporate,Diya,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-01133,2024-07-29,2024-07-31,Air Fryer,Home & Kitchen,West,Ahmedabad,Retail Store,Corporate,Rohan,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-01012,2024-07-29,2024-08-05,Travel Backpack,Fashion,West,Ahmedabad,Online,Small Business,Kabir,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00535,2024-07-31,2024-08-04,Air Fryer,Home & Kitchen,South,Chennai,Distributor,Small Business,Rohan,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00971,2024-07-31,2024-08-05,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Small Business,Rohan,5,5600,0.0,5600.0,28000,28000.0,3100,15500,12500.0
+ORD-00960,2024-08-01,2024-08-07,Water Bottle,Home & Kitchen,East,Guwahati,Distributor,Corporate,Kabir,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00350,2024-08-03,2024-08-04,Smartphone X,Electronics,South,Bengaluru,Distributor,Consumer,Diya,4,52000,0.1,46800.0,208000,187200.0,38000,152000,35200.0
+ORD-00437,2024-08-04,2024-08-11,Travel Backpack,Fashion,North,Delhi,Retail Store,Consumer,Kabir,3,2800,0.15,2380.0,8400,7140.0,1200,3600,3540.0
+ORD-01084,2024-08-05,2024-08-06,Wireless Headphones,Electronics,West,Mumbai,Distributor,Small Business,Sana,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00830,2024-08-05,2024-08-12,Wireless Headphones,Electronics,East,Bhubaneswar,Online,Small Business,Meera,3,6500,0.2,5200.0,19500,15600.0,3200,9600,6000.0
+ORD-00141,2024-08-07,2024-08-12,Wireless Headphones,Electronics,South,Bengaluru,Online,Small Business,Ishaan,2,6500,0.1,5850.0,13000,11700.0,3200,6400,5300.0
+ORD-00474,2024-08-07,2024-08-09,Laptop Pro 14,Electronics,West,Mumbai,Distributor,Consumer,Diya,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-00528,2024-08-08,2024-08-15,Wireless Headphones,Electronics,North,Jaipur,Online,Corporate,Kabir,3,6500,0.05,6175.0,19500,18525.0,3200,9600,8925.0
+ORD-01063,2024-08-10,2024-08-17,Air Fryer,Home & Kitchen,East,Guwahati,Distributor,Corporate,Diya,6,8900,0.05,8455.0,53400,50730.0,5200,31200,19530.0
+ORD-00553,2024-08-10,2024-08-11,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Small Business,Diya,4,900,0.0,900.0,3600,3600.0,350,1400,2200.0
+ORD-01190,2024-08-12,2024-08-13,Running Shoes,Fashion,East,Kolkata,Online,Corporate,Aarav,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00047,2024-08-12,2024-08-17,Travel Backpack,Fashion,North,Delhi,Distributor,Small Business,Aarav,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00212,2024-08-12,2024-08-13,Smartphone X,Electronics,East,Bhubaneswar,Retail Store,Small Business,Ananya,3,52000,0.05,49400.0,156000,148200.0,38000,114000,34200.0
+ORD-00228,2024-08-12,2024-08-17,Laptop Pro 14,Electronics,East,Kolkata,Online,Small Business,Meera,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00829,2024-08-13,2024-08-20,Standing Desk,Furniture,South,Hyderabad,Distributor,Corporate,Aarav,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-00655,2024-08-13,2024-08-19,Coffee Maker,Home & Kitchen,South,Bengaluru,Distributor,Corporate,Ishaan,4,5600,0.15,4760.0,22400,19040.0,3100,12400,6640.0
+ORD-00559,2024-08-13,2024-08-15,Smartphone X,Electronics,Central,Bhopal,Online,Consumer,Aarav,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00584,2024-08-14,2024-08-20,Cotton T-Shirt,Fashion,East,Guwahati,Online,Small Business,Ishaan,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00806,2024-08-14,2024-08-15,Water Bottle,Home & Kitchen,Central,Indore,Distributor,Small Business,Meera,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-01119,2024-08-14,2024-08-19,Desk Lamp,Furniture,Central,Indore,Distributor,Consumer,Meera,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00146,2024-08-16,2024-08-17,Air Fryer,Home & Kitchen,West,Mumbai,Online,Small Business,Kabir,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-01088,2024-08-16,2024-08-20,Office Chair,Furniture,North,Delhi,Retail Store,Small Business,Sana,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-00171,2024-08-16,2024-08-19,Running Shoes,Fashion,Central,Bhopal,Distributor,Small Business,Sana,3,4200,0.1,3780.0,12600,11340.0,1900,5700,5640.0
+ORD-01178,2024-08-17,2024-08-22,Standing Desk,Furniture,Central,Nagpur,Retail Store,Corporate,Ananya,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-00819,2024-08-17,2024-08-24,Coffee Maker,Home & Kitchen,Central,Nagpur,Distributor,Consumer,Meera,4,5600,0.05,5320.0,22400,21280.0,3100,12400,8880.0
+ORD-00491,2024-08-17,2024-08-21,Coffee Maker,Home & Kitchen,West,Ahmedabad,Distributor,Corporate,Rohan,3,5600,0.1,5040.0,16800,15120.0,3100,9300,5820.0
+ORD-00070,2024-08-17,2024-08-20,Travel Backpack,Fashion,North,Chandigarh,Distributor,Small Business,Ishaan,2,2800,0.15,2380.0,5600,4760.0,1200,2400,2360.0
+ORD-00578,2024-08-18,2024-08-23,Cotton T-Shirt,Fashion,North,Delhi,Distributor,Consumer,Sana,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00783,2024-08-18,2024-08-19,Travel Backpack,Fashion,West,Pune,Online,Consumer,Sana,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-00543,2024-08-19,2024-08-21,Coffee Maker,Home & Kitchen,Central,Bhopal,Distributor,Consumer,Ananya,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00565,2024-08-20,2024-08-26,Air Fryer,Home & Kitchen,West,Pune,Retail Store,Consumer,Diya,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00042,2024-08-21,2024-08-27,Air Fryer,Home & Kitchen,West,Pune,Retail Store,Corporate,Sana,2,8900,0.15,7565.0,17800,15130.0,5200,10400,4730.0
+ORD-00284,2024-08-22,2024-08-27,Cotton T-Shirt,Fashion,Central,Nagpur,Online,Corporate,Sana,2,900,0.0,900.0,1800,1800.0,350,700,1100.0
+ORD-00801,2024-08-22,2024-08-26,Coffee Maker,Home & Kitchen,West,Ahmedabad,Online,Small Business,Ishaan,3,5600,0.2,4480.0,16800,13440.0,3100,9300,4140.0
+ORD-01007,2024-08-22,2024-08-23,Desk Lamp,Furniture,West,Pune,Distributor,Small Business,Ishaan,4,2400,0.15,2040.0,9600,8160.0,1100,4400,3760.0
+ORD-00499,2024-08-24,2024-08-30,Water Bottle,Home & Kitchen,West,Pune,Retail Store,Consumer,Diya,1,750,0.2,600.0,750,600.0,220,220,380.0
+ORD-01193,2024-08-24,2024-08-26,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Consumer,Sana,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00283,2024-08-24,2024-08-30,Coffee Maker,Home & Kitchen,Central,Nagpur,Retail Store,Corporate,Aarav,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00417,2024-08-24,2024-08-25,Desk Lamp,Furniture,South,Hyderabad,Retail Store,Small Business,Kabir,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00516,2024-08-25,2024-08-26,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Corporate,Meera,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00975,2024-08-26,2024-09-01,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Consumer,Sana,3,2400,0.0,2400.0,7200,7200.0,1100,3300,3900.0
+ORD-00988,2024-08-26,2024-08-31,Desk Lamp,Furniture,West,Ahmedabad,Online,Corporate,Diya,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00509,2024-08-26,2024-08-31,Coffee Maker,Home & Kitchen,Central,Bhopal,Retail Store,Consumer,Ishaan,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00324,2024-08-26,2024-09-02,Laptop Pro 14,Electronics,East,Guwahati,Retail Store,Small Business,Ishaan,2,78000,0.0,78000.0,156000,156000.0,56000,112000,44000.0
+ORD-00270,2024-08-26,2024-08-30,Standing Desk,Furniture,North,Chandigarh,Online,Corporate,Ishaan,2,28000,0.15,23800.0,56000,47600.0,18000,36000,11600.0
+ORD-00188,2024-08-26,2024-08-31,Wireless Headphones,Electronics,West,Mumbai,Distributor,Corporate,Aarav,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00032,2024-08-28,2024-09-03,Laptop Pro 14,Electronics,South,Hyderabad,Online,Consumer,Sana,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00012,2024-08-29,2024-08-31,Wireless Headphones,Electronics,South,Chennai,Retail Store,Corporate,Sana,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00436,2024-08-29,2024-08-31,Coffee Maker,Home & Kitchen,North,Delhi,Retail Store,Corporate,Diya,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-00035,2024-08-30,2024-09-04,Office Chair,Furniture,Central,Nagpur,Distributor,Consumer,Kabir,1,12500,0.15,10625.0,12500,10625.0,7600,7600,3025.0
+ORD-01123,2024-08-31,2024-09-03,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Small Business,Sana,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00852,2024-09-01,2024-09-06,Smartphone X,Electronics,South,Hyderabad,Retail Store,Consumer,Diya,5,52000,0.2,41600.0,260000,208000.0,38000,190000,18000.0
+ORD-00738,2024-09-01,2024-09-06,Cotton T-Shirt,Fashion,South,Hyderabad,Online,Small Business,Rohan,1,900,0.15,765.0,900,765.0,350,350,415.0
+ORD-00977,2024-09-03,2024-09-09,Laptop Pro 14,Electronics,Central,Indore,Online,Corporate,Rohan,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-00101,2024-09-03,2024-09-06,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Corporate,Ishaan,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-01079,2024-09-03,2024-09-10,Desk Lamp,Furniture,South,Hyderabad,Online,Corporate,Rohan,6,2400,0.05,2280.0,14400,13680.0,1100,6600,7080.0
+ORD-00861,2024-09-03,2024-09-04,Cotton T-Shirt,Fashion,West,Pune,Retail Store,Corporate,Sana,5,900,0.2,720.0,4500,3600.0,350,1750,1850.0
+ORD-00943,2024-09-04,2024-09-05,Coffee Maker,Home & Kitchen,East,Bhubaneswar,Online,Corporate,Rohan,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00935,2024-09-04,2024-09-05,Cotton T-Shirt,Fashion,East,Guwahati,Retail Store,Corporate,Kabir,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-01141,2024-09-06,2024-09-07,Smartphone X,Electronics,North,Chandigarh,Online,Consumer,Diya,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00708,2024-09-06,2024-09-12,Cotton T-Shirt,Fashion,South,Bengaluru,Distributor,Corporate,Ananya,3,900,0.15,765.0,2700,2295.0,350,1050,1245.0
+ORD-00321,2024-09-07,2024-09-10,Running Shoes,Fashion,West,Mumbai,Distributor,Corporate,Ananya,4,4200,0.05,3990.0,16800,15960.0,1900,7600,8360.0
+ORD-00019,2024-09-08,2024-09-13,Office Chair,Furniture,West,Pune,Distributor,Corporate,Ishaan,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00190,2024-09-09,2024-09-15,Cotton T-Shirt,Fashion,East,Bhubaneswar,Distributor,Small Business,Rohan,6,900,0.05,855.0,5400,5130.0,350,2100,3030.0
+ORD-00601,2024-09-10,2024-09-13,Wireless Headphones,Electronics,West,Mumbai,Retail Store,Small Business,Aarav,3,6500,0.1,5850.0,19500,17550.0,3200,9600,7950.0
+ORD-00063,2024-09-10,2024-09-13,Air Fryer,Home & Kitchen,Central,Indore,Distributor,Consumer,Ishaan,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00483,2024-09-10,2024-09-17,Water Bottle,Home & Kitchen,South,Bengaluru,Distributor,Consumer,Aarav,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-01192,2024-09-12,2024-09-14,Running Shoes,Fashion,Central,Nagpur,Retail Store,Consumer,Aarav,5,4200,0.1,3780.0,21000,18900.0,1900,9500,9400.0
+ORD-00279,2024-09-12,2024-09-16,Air Fryer,Home & Kitchen,East,Kolkata,Retail Store,Consumer,Sana,2,8900,0.05,8455.0,17800,16910.0,5200,10400,6510.0
+ORD-00605,2024-09-16,2024-09-19,Laptop Pro 14,Electronics,East,Bhubaneswar,Retail Store,Small Business,Diya,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-01052,2024-09-16,2024-09-22,Desk Lamp,Furniture,East,Guwahati,Distributor,Consumer,Kabir,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00551,2024-09-17,2024-09-19,Smartphone X,Electronics,North,Jaipur,Online,Consumer,Kabir,2,52000,0.15,44200.0,104000,88400.0,38000,76000,12400.0
+ORD-00694,2024-09-18,2024-09-23,Wireless Headphones,Electronics,West,Mumbai,Online,Consumer,Meera,5,6500,0.0,6500.0,32500,32500.0,3200,16000,16500.0
+ORD-00695,2024-09-18,2024-09-22,Smartphone X,Electronics,North,Chandigarh,Online,Small Business,Rohan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00526,2024-09-19,2024-09-23,Cotton T-Shirt,Fashion,East,Bhubaneswar,Retail Store,Small Business,Ishaan,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00810,2024-09-19,2024-09-25,Air Fryer,Home & Kitchen,Central,Indore,Retail Store,Consumer,Diya,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00271,2024-09-20,2024-09-26,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Consumer,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00399,2024-09-20,2024-09-24,Standing Desk,Furniture,Central,Indore,Online,Corporate,Kabir,5,28000,0.1,25200.0,140000,126000.0,18000,90000,36000.0
+ORD-00770,2024-09-20,2024-09-26,Laptop Pro 14,Electronics,North,Delhi,Distributor,Small Business,Ishaan,6,78000,0.0,78000.0,468000,468000.0,56000,336000,132000.0
+ORD-00715,2024-09-22,2024-09-23,Desk Lamp,Furniture,South,Bengaluru,Distributor,Small Business,Diya,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00835,2024-09-23,2024-09-27,Air Fryer,Home & Kitchen,North,Delhi,Distributor,Small Business,Meera,6,8900,0.05,8455.0,53400,50730.0,5200,31200,19530.0
+ORD-00341,2024-09-23,2024-09-27,Running Shoes,Fashion,Central,Bhopal,Distributor,Consumer,Sana,4,4200,0.0,4200.0,16800,16800.0,1900,7600,9200.0
+ORD-00719,2024-09-24,2024-09-29,Air Fryer,Home & Kitchen,South,Hyderabad,Online,Consumer,Kabir,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-01065,2024-09-24,2024-09-30,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Small Business,Diya,4,2800,0.15,2380.0,11200,9520.0,1200,4800,4720.0
+ORD-00290,2024-09-24,2024-09-26,Wireless Headphones,Electronics,East,Kolkata,Distributor,Small Business,Rohan,3,6500,0.05,6175.0,19500,18525.0,3200,9600,8925.0
+ORD-00990,2024-09-25,2024-10-02,Smartphone X,Electronics,South,Bengaluru,Retail Store,Consumer,Diya,2,52000,0.15,44200.0,104000,88400.0,38000,76000,12400.0
+ORD-01017,2024-09-25,2024-09-28,Laptop Pro 14,Electronics,East,Kolkata,Distributor,Small Business,Diya,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-01089,2024-09-26,2024-10-03,Water Bottle,Home & Kitchen,East,Bhubaneswar,Online,Corporate,Rohan,3,750,0.0,750.0,2250,2250.0,220,660,1590.0
+ORD-00905,2024-09-26,2024-09-29,Air Fryer,Home & Kitchen,West,Mumbai,Retail Store,Small Business,Sana,4,8900,0.0,8900.0,35600,35600.0,5200,20800,14800.0
+ORD-00018,2024-09-26,2024-10-02,Running Shoes,Fashion,East,Kolkata,Online,Small Business,Ananya,3,4200,0.0,4200.0,12600,12600.0,1900,5700,6900.0
+ORD-00378,2024-09-27,2024-10-01,Standing Desk,Furniture,East,Bhubaneswar,Retail Store,Consumer,Rohan,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00100,2024-09-28,2024-10-03,Cotton T-Shirt,Fashion,Central,Nagpur,Distributor,Corporate,Sana,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00659,2024-09-29,2024-10-06,Laptop Pro 14,Electronics,South,Hyderabad,Distributor,Consumer,Diya,4,78000,0.05,74100.0,312000,296400.0,56000,224000,72400.0
+ORD-00123,2024-09-29,2024-09-30,Smartphone X,Electronics,East,Kolkata,Distributor,Consumer,Kabir,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-01101,2024-09-29,2024-10-02,Water Bottle,Home & Kitchen,South,Hyderabad,Distributor,Consumer,Diya,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-01034,2024-10-02,2024-10-05,Wireless Headphones,Electronics,North,Chandigarh,Retail Store,Consumer,Ishaan,5,6500,0.15,5525.0,32500,27625.0,3200,16000,11625.0
+ORD-00656,2024-10-03,2024-10-04,Cotton T-Shirt,Fashion,North,Delhi,Online,Consumer,Meera,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00362,2024-10-04,2024-10-06,Coffee Maker,Home & Kitchen,Central,Bhopal,Online,Small Business,Ananya,5,5600,0.1,5040.0,28000,25200.0,3100,15500,9700.0
+ORD-00869,2024-10-04,2024-10-09,Desk Lamp,Furniture,Central,Bhopal,Distributor,Consumer,Ishaan,4,2400,0.0,2400.0,9600,9600.0,1100,4400,5200.0
+ORD-00452,2024-10-05,2024-10-11,Travel Backpack,Fashion,West,Mumbai,Retail Store,Small Business,Rohan,2,2800,0.1,2520.0,5600,5040.0,1200,2400,2640.0
+ORD-00721,2024-10-05,2024-10-10,Running Shoes,Fashion,West,Pune,Retail Store,Corporate,Meera,4,4200,0.0,4200.0,16800,16800.0,1900,7600,9200.0
+ORD-00574,2024-10-07,2024-10-09,Air Fryer,Home & Kitchen,East,Kolkata,Retail Store,Consumer,Ananya,4,8900,0.0,8900.0,35600,35600.0,5200,20800,14800.0
+ORD-00433,2024-10-08,2024-10-14,Travel Backpack,Fashion,West,Mumbai,Retail Store,Consumer,Rohan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00159,2024-10-08,2024-10-11,Running Shoes,Fashion,North,Jaipur,Online,Small Business,Ishaan,2,4200,0.2,3360.0,8400,6720.0,1900,3800,2920.0
+ORD-00570,2024-10-09,2024-10-16,Cotton T-Shirt,Fashion,East,Bhubaneswar,Retail Store,Corporate,Ishaan,6,900,0.05,855.0,5400,5130.0,350,2100,3030.0
+ORD-00914,2024-10-09,2024-10-14,Smartphone X,Electronics,West,Pune,Online,Consumer,Kabir,2,52000,0.15,44200.0,104000,88400.0,38000,76000,12400.0
+ORD-00931,2024-10-09,2024-10-15,Water Bottle,Home & Kitchen,South,Bengaluru,Distributor,Consumer,Meera,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-01134,2024-10-09,2024-10-13,Water Bottle,Home & Kitchen,North,Jaipur,Retail Store,Small Business,Ananya,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00240,2024-10-09,2024-10-11,Standing Desk,Furniture,Central,Nagpur,Distributor,Small Business,Ananya,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00936,2024-10-10,2024-10-17,Cotton T-Shirt,Fashion,South,Hyderabad,Retail Store,Corporate,Meera,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-00674,2024-10-10,2024-10-17,Cotton T-Shirt,Fashion,Central,Nagpur,Distributor,Consumer,Ishaan,1,900,0.2,720.0,900,720.0,350,350,370.0
+ORD-00370,2024-10-11,2024-10-12,Desk Lamp,Furniture,South,Bengaluru,Online,Corporate,Sana,5,2400,0.0,2400.0,12000,12000.0,1100,5500,6500.0
+ORD-00366,2024-10-11,2024-10-15,Office Chair,Furniture,West,Pune,Retail Store,Consumer,Aarav,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-01174,2024-10-13,2024-10-20,Air Fryer,Home & Kitchen,Central,Indore,Retail Store,Corporate,Aarav,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-01048,2024-10-14,2024-10-21,Smartphone X,Electronics,West,Ahmedabad,Online,Corporate,Rohan,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-01182,2024-10-14,2024-10-16,Office Chair,Furniture,West,Ahmedabad,Distributor,Corporate,Ananya,2,12500,0.0,12500.0,25000,25000.0,7600,15200,9800.0
+ORD-00080,2024-10-14,2024-10-21,Air Fryer,Home & Kitchen,Central,Indore,Online,Consumer,Kabir,3,8900,0.05,8455.0,26700,25365.0,5200,15600,9765.0
+ORD-00310,2024-10-14,2024-10-21,Running Shoes,Fashion,Central,Indore,Online,Corporate,Diya,3,4200,0.15,3570.0,12600,10710.0,1900,5700,5010.0
+ORD-00272,2024-10-14,2024-10-18,Wireless Headphones,Electronics,South,Bengaluru,Distributor,Corporate,Diya,4,6500,0.15,5525.0,26000,22100.0,3200,12800,9300.0
+ORD-00487,2024-10-14,2024-10-19,Office Chair,Furniture,South,Hyderabad,Distributor,Corporate,Kabir,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00660,2024-10-15,2024-10-17,Travel Backpack,Fashion,East,Kolkata,Retail Store,Small Business,Rohan,1,2800,0.1,2520.0,2800,2520.0,1200,1200,1320.0
+ORD-00985,2024-10-15,2024-10-17,Smartphone X,Electronics,North,Chandigarh,Retail Store,Consumer,Sana,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00234,2024-10-15,2024-10-17,Travel Backpack,Fashion,North,Jaipur,Online,Corporate,Sana,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00728,2024-10-16,2024-10-20,Air Fryer,Home & Kitchen,East,Guwahati,Online,Small Business,Aarav,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00223,2024-10-17,2024-10-20,Coffee Maker,Home & Kitchen,West,Pune,Online,Small Business,Ananya,1,5600,0.1,5040.0,5600,5040.0,3100,3100,1940.0
+ORD-01001,2024-10-18,2024-10-19,Air Fryer,Home & Kitchen,North,Delhi,Retail Store,Small Business,Ishaan,4,8900,0.05,8455.0,35600,33820.0,5200,20800,13020.0
+ORD-00050,2024-10-20,2024-10-26,Running Shoes,Fashion,East,Bhubaneswar,Retail Store,Corporate,Sana,2,4200,0.1,3780.0,8400,7560.0,1900,3800,3760.0
+ORD-00439,2024-10-20,2024-10-25,Desk Lamp,Furniture,West,Pune,Retail Store,Corporate,Diya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00842,2024-10-20,2024-10-26,Travel Backpack,Fashion,North,Jaipur,Distributor,Small Business,Diya,5,2800,0.1,2520.0,14000,12600.0,1200,6000,6600.0
+ORD-00989,2024-10-21,2024-10-28,Smartphone X,Electronics,North,Chandigarh,Retail Store,Consumer,Sana,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-01055,2024-10-22,2024-10-25,Smartphone X,Electronics,North,Delhi,Distributor,Consumer,Meera,4,52000,0.2,41600.0,208000,166400.0,38000,152000,14400.0
+ORD-00460,2024-10-26,2024-11-02,Wireless Headphones,Electronics,South,Hyderabad,Distributor,Small Business,Meera,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00843,2024-10-28,2024-11-03,Water Bottle,Home & Kitchen,Central,Bhopal,Distributor,Consumer,Ananya,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00665,2024-10-28,2024-10-29,Smartphone X,Electronics,South,Hyderabad,Online,Small Business,Rohan,3,52000,0.15,44200.0,156000,132600.0,38000,114000,18600.0
+ORD-00242,2024-10-28,2024-11-03,Wireless Headphones,Electronics,North,Jaipur,Distributor,Small Business,Meera,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-00486,2024-10-28,2024-10-30,Running Shoes,Fashion,East,Guwahati,Online,Small Business,Aarav,1,4200,0.1,3780.0,4200,3780.0,1900,1900,1880.0
+ORD-00496,2024-10-29,2024-11-04,Travel Backpack,Fashion,West,Pune,Online,Small Business,Rohan,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00447,2024-10-30,2024-11-03,Office Chair,Furniture,North,Chandigarh,Retail Store,Consumer,Meera,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00430,2024-10-31,2024-11-04,Wireless Headphones,Electronics,Central,Bhopal,Online,Small Business,Meera,4,6500,0.1,5850.0,26000,23400.0,3200,12800,10600.0
+ORD-00173,2024-11-01,2024-11-04,Air Fryer,Home & Kitchen,West,Mumbai,Online,Corporate,Ishaan,3,8900,0.05,8455.0,26700,25365.0,5200,15600,9765.0
+ORD-00638,2024-11-02,2024-11-06,Coffee Maker,Home & Kitchen,Central,Indore,Online,Consumer,Diya,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00537,2024-11-03,2024-11-09,Coffee Maker,Home & Kitchen,West,Pune,Online,Small Business,Meera,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00440,2024-11-03,2024-11-10,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Corporate,Diya,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-01111,2024-11-03,2024-11-07,Office Chair,Furniture,Central,Indore,Distributor,Small Business,Meera,5,12500,0.2,10000.0,62500,50000.0,7600,38000,12000.0
+ORD-00251,2024-11-04,2024-11-09,Office Chair,Furniture,North,Chandigarh,Distributor,Corporate,Diya,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-00507,2024-11-06,2024-11-13,Wireless Headphones,Electronics,South,Bengaluru,Retail Store,Corporate,Kabir,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-01147,2024-11-06,2024-11-12,Desk Lamp,Furniture,West,Mumbai,Online,Small Business,Kabir,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00813,2024-11-08,2024-11-13,Smartphone X,Electronics,North,Jaipur,Retail Store,Consumer,Aarav,4,52000,0.1,46800.0,208000,187200.0,38000,152000,35200.0
+ORD-00618,2024-11-08,2024-11-13,Office Chair,Furniture,Central,Bhopal,Online,Consumer,Rohan,2,12500,0.2,10000.0,25000,20000.0,7600,15200,4800.0
+ORD-00428,2024-11-08,2024-11-09,Running Shoes,Fashion,Central,Indore,Distributor,Small Business,Meera,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-00785,2024-11-08,2024-11-15,Travel Backpack,Fashion,West,Pune,Online,Consumer,Sana,3,2800,0.0,2800.0,8400,8400.0,1200,3600,4800.0
+ORD-01010,2024-11-09,2024-11-16,Water Bottle,Home & Kitchen,South,Chennai,Distributor,Corporate,Meera,4,750,0.1,675.0,3000,2700.0,220,880,1820.0
+ORD-00580,2024-11-09,2024-11-15,Water Bottle,Home & Kitchen,South,Bengaluru,Online,Consumer,Rohan,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00991,2024-11-09,2024-11-10,Water Bottle,Home & Kitchen,South,Bengaluru,Retail Store,Consumer,Aarav,2,750,0.05,712.5,1500,1425.0,220,440,985.0
+ORD-00006,2024-11-09,2024-11-10,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Corporate,Kabir,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00592,2024-11-09,2024-11-12,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Consumer,Rohan,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-01046,2024-11-10,2024-11-12,Cotton T-Shirt,Fashion,Central,Nagpur,Online,Small Business,Rohan,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00884,2024-11-12,2024-11-18,Air Fryer,Home & Kitchen,West,Mumbai,Online,Consumer,Ishaan,2,8900,0.15,7565.0,17800,15130.0,5200,10400,4730.0
+ORD-00397,2024-11-12,2024-11-18,Desk Lamp,Furniture,South,Bengaluru,Distributor,Corporate,Ananya,3,2400,0.0,2400.0,7200,7200.0,1100,3300,3900.0
+ORD-00400,2024-11-13,2024-11-16,Water Bottle,Home & Kitchen,South,Hyderabad,Distributor,Corporate,Ananya,3,750,0.05,712.5,2250,2137.5,220,660,1477.5
+ORD-00261,2024-11-13,2024-11-18,Standing Desk,Furniture,South,Hyderabad,Online,Corporate,Rohan,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00202,2024-11-15,2024-11-20,Water Bottle,Home & Kitchen,East,Bhubaneswar,Retail Store,Consumer,Rohan,2,750,0.05,712.5,1500,1425.0,220,440,985.0
+ORD-00387,2024-11-15,2024-11-21,Travel Backpack,Fashion,Central,Nagpur,Retail Store,Small Business,Kabir,2,2800,0.2,2240.0,5600,4480.0,1200,2400,2080.0
+ORD-01004,2024-11-18,2024-11-21,Laptop Pro 14,Electronics,West,Pune,Distributor,Consumer,Kabir,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00363,2024-11-19,2024-11-25,Coffee Maker,Home & Kitchen,North,Delhi,Online,Consumer,Kabir,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00327,2024-11-19,2024-11-20,Office Chair,Furniture,North,Delhi,Online,Corporate,Kabir,3,12500,0.05,11875.0,37500,35625.0,7600,22800,12825.0
+ORD-00450,2024-11-19,2024-11-23,Smartphone X,Electronics,Central,Bhopal,Retail Store,Corporate,Kabir,3,52000,0.1,46800.0,156000,140400.0,38000,114000,26400.0
+ORD-00866,2024-11-19,2024-11-21,Travel Backpack,Fashion,East,Guwahati,Distributor,Corporate,Ishaan,4,2800,0.15,2380.0,11200,9520.0,1200,4800,4720.0
+ORD-00684,2024-11-20,2024-11-24,Office Chair,Furniture,North,Delhi,Online,Consumer,Kabir,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00461,2024-11-21,2024-11-24,Cotton T-Shirt,Fashion,South,Bengaluru,Retail Store,Consumer,Meera,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-01086,2024-11-22,2024-11-29,Smartphone X,Electronics,South,Chennai,Online,Consumer,Rohan,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00334,2024-11-25,2024-11-26,Desk Lamp,Furniture,North,Delhi,Retail Store,Small Business,Kabir,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00949,2024-11-26,2024-12-03,Cotton T-Shirt,Fashion,East,Bhubaneswar,Distributor,Small Business,Aarav,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-00465,2024-11-29,2024-12-03,Desk Lamp,Furniture,Central,Indore,Retail Store,Consumer,Sana,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00679,2024-11-29,2024-12-03,Smartphone X,Electronics,North,Delhi,Retail Store,Consumer,Meera,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00432,2024-11-29,2024-12-03,Wireless Headphones,Electronics,South,Hyderabad,Distributor,Corporate,Diya,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-01003,2024-11-30,2024-12-02,Desk Lamp,Furniture,Central,Nagpur,Retail Store,Corporate,Meera,1,2400,0.15,2040.0,2400,2040.0,1100,1100,940.0
+ORD-00958,2024-11-30,2024-12-06,Air Fryer,Home & Kitchen,Central,Nagpur,Retail Store,Consumer,Diya,1,8900,0.15,7565.0,8900,7565.0,5200,5200,2365.0
+ORD-00907,2024-12-01,2024-12-07,Standing Desk,Furniture,Central,Indore,Distributor,Corporate,Ishaan,4,28000,0.0,28000.0,112000,112000.0,18000,72000,40000.0
+ORD-00588,2024-12-01,2024-12-07,Air Fryer,Home & Kitchen,North,Delhi,Distributor,Small Business,Kabir,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00996,2024-12-01,2024-12-07,Laptop Pro 14,Electronics,South,Chennai,Online,Small Business,Rohan,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-00763,2024-12-02,2024-12-05,Standing Desk,Furniture,South,Chennai,Distributor,Corporate,Meera,4,28000,0.15,23800.0,112000,95200.0,18000,72000,23200.0
+ORD-00189,2024-12-02,2024-12-03,Water Bottle,Home & Kitchen,South,Bengaluru,Distributor,Consumer,Diya,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00658,2024-12-03,2024-12-09,Smartphone X,Electronics,East,Guwahati,Online,Corporate,Aarav,3,52000,0.1,46800.0,156000,140400.0,38000,114000,26400.0
+ORD-00020,2024-12-03,2024-12-04,Standing Desk,Furniture,South,Chennai,Distributor,Small Business,Kabir,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-01107,2024-12-03,2024-12-08,Wireless Headphones,Electronics,South,Chennai,Online,Small Business,Kabir,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-01042,2024-12-04,2024-12-11,Desk Lamp,Furniture,Central,Nagpur,Online,Corporate,Meera,3,2400,0.2,1920.0,7200,5760.0,1100,3300,2460.0
+ORD-00136,2024-12-04,2024-12-10,Water Bottle,Home & Kitchen,West,Pune,Distributor,Consumer,Sana,3,750,0.15,637.5,2250,1912.5,220,660,1252.5
+ORD-00013,2024-12-05,2024-12-09,Air Fryer,Home & Kitchen,East,Kolkata,Retail Store,Corporate,Meera,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-01027,2024-12-05,2024-12-06,Desk Lamp,Furniture,East,Guwahati,Retail Store,Corporate,Rohan,2,2400,0.05,2280.0,4800,4560.0,1100,2200,2360.0
+ORD-00900,2024-12-05,2024-12-12,Standing Desk,Furniture,Central,Nagpur,Retail Store,Corporate,Meera,6,28000,0.15,23800.0,168000,142800.0,18000,108000,34800.0
+ORD-00505,2024-12-06,2024-12-07,Coffee Maker,Home & Kitchen,Central,Bhopal,Distributor,Corporate,Ishaan,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00124,2024-12-07,2024-12-11,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Consumer,Diya,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00508,2024-12-07,2024-12-11,Cotton T-Shirt,Fashion,North,Chandigarh,Retail Store,Consumer,Sana,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00687,2024-12-08,2024-12-12,Smartphone X,Electronics,East,Bhubaneswar,Retail Store,Consumer,Sana,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00886,2024-12-08,2024-12-13,Coffee Maker,Home & Kitchen,South,Chennai,Online,Corporate,Ishaan,3,5600,0.15,4760.0,16800,14280.0,3100,9300,4980.0
+ORD-00709,2024-12-08,2024-12-09,Laptop Pro 14,Electronics,Central,Bhopal,Online,Corporate,Rohan,3,78000,0.15,66300.0,234000,198900.0,56000,168000,30900.0
+ORD-00331,2024-12-09,2024-12-10,Running Shoes,Fashion,East,Kolkata,Retail Store,Small Business,Sana,2,4200,0.1,3780.0,8400,7560.0,1900,3800,3760.0
+ORD-00702,2024-12-09,2024-12-14,Laptop Pro 14,Electronics,South,Bengaluru,Retail Store,Consumer,Rohan,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-01145,2024-12-10,2024-12-13,Office Chair,Furniture,North,Chandigarh,Retail Store,Small Business,Diya,5,12500,0.0,12500.0,62500,62500.0,7600,38000,24500.0
+ORD-00523,2024-12-10,2024-12-15,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Rohan,1,8900,0.2,7120.0,8900,7120.0,5200,5200,1920.0
+ORD-00693,2024-12-12,2024-12-19,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Small Business,Ishaan,3,750,0.05,712.5,2250,2137.5,220,660,1477.5
+ORD-00151,2024-12-13,2024-12-17,Travel Backpack,Fashion,West,Ahmedabad,Distributor,Small Business,Meera,3,2800,0.05,2660.0,8400,7980.0,1200,3600,4380.0
+ORD-00691,2024-12-13,2024-12-18,Travel Backpack,Fashion,North,Chandigarh,Distributor,Corporate,Sana,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-01008,2024-12-13,2024-12-20,Wireless Headphones,Electronics,Central,Bhopal,Retail Store,Corporate,Kabir,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-00348,2024-12-14,2024-12-16,Water Bottle,Home & Kitchen,West,Mumbai,Distributor,Corporate,Ananya,5,750,0.05,712.5,3750,3562.5,220,1100,2462.5
+ORD-00222,2024-12-14,2024-12-20,Coffee Maker,Home & Kitchen,South,Bengaluru,Distributor,Consumer,Sana,1,5600,0.1,5040.0,5600,5040.0,3100,3100,1940.0
+ORD-00381,2024-12-14,2024-12-18,Coffee Maker,Home & Kitchen,Central,Bhopal,Online,Consumer,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-01096,2024-12-14,2024-12-15,Coffee Maker,Home & Kitchen,North,Jaipur,Distributor,Consumer,Sana,4,5600,0.0,5600.0,22400,22400.0,3100,12400,10000.0
+ORD-00093,2024-12-15,2024-12-19,Air Fryer,Home & Kitchen,North,Chandigarh,Distributor,Small Business,Ananya,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00718,2024-12-15,2024-12-21,Travel Backpack,Fashion,North,Jaipur,Online,Corporate,Ishaan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00469,2024-12-15,2024-12-17,Smartphone X,Electronics,South,Bengaluru,Online,Corporate,Meera,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-01136,2024-12-16,2024-12-20,Desk Lamp,Furniture,North,Delhi,Retail Store,Consumer,Ananya,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00442,2024-12-17,2024-12-24,Laptop Pro 14,Electronics,North,Chandigarh,Retail Store,Small Business,Rohan,1,78000,0.2,62400.0,78000,62400.0,56000,56000,6400.0
+ORD-00408,2024-12-17,2024-12-21,Laptop Pro 14,Electronics,North,Chandigarh,Retail Store,Small Business,Sana,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00410,2024-12-18,2024-12-23,Air Fryer,Home & Kitchen,West,Pune,Distributor,Consumer,Kabir,4,8900,0.0,8900.0,35600,35600.0,5200,20800,14800.0
+ORD-00488,2024-12-18,2024-12-19,Laptop Pro 14,Electronics,North,Jaipur,Retail Store,Small Business,Aarav,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-00572,2024-12-18,2024-12-21,Wireless Headphones,Electronics,West,Mumbai,Online,Consumer,Sana,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00776,2024-12-20,2024-12-25,Smartphone X,Electronics,Central,Indore,Retail Store,Small Business,Aarav,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00805,2024-12-20,2024-12-26,Smartphone X,Electronics,West,Ahmedabad,Distributor,Small Business,Kabir,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-01170,2024-12-20,2024-12-22,Running Shoes,Fashion,Central,Indore,Distributor,Small Business,Meera,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00812,2024-12-21,2024-12-26,Office Chair,Furniture,East,Kolkata,Retail Store,Small Business,Kabir,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00720,2024-12-22,2024-12-29,Coffee Maker,Home & Kitchen,East,Guwahati,Distributor,Small Business,Kabir,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00150,2024-12-23,2024-12-25,Smartphone X,Electronics,Central,Indore,Online,Consumer,Diya,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00325,2024-12-24,2024-12-25,Air Fryer,Home & Kitchen,West,Ahmedabad,Retail Store,Small Business,Ishaan,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00726,2024-12-25,2024-12-28,Standing Desk,Furniture,East,Guwahati,Distributor,Small Business,Kabir,5,28000,0.0,28000.0,140000,140000.0,18000,90000,50000.0
+ORD-01149,2024-12-25,2024-12-29,Office Chair,Furniture,South,Bengaluru,Retail Store,Small Business,Ananya,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00142,2024-12-26,2024-12-30,Office Chair,Furniture,South,Hyderabad,Retail Store,Corporate,Kabir,3,12500,0.1,11250.0,37500,33750.0,7600,22800,10950.0
+ORD-00921,2024-12-26,2024-12-31,Running Shoes,Fashion,Central,Bhopal,Retail Store,Consumer,Rohan,6,4200,0.0,4200.0,25200,25200.0,1900,11400,13800.0
+ORD-00696,2024-12-27,2024-12-28,Office Chair,Furniture,South,Hyderabad,Retail Store,Corporate,Diya,6,12500,0.0,12500.0,75000,75000.0,7600,45600,29400.0
+ORD-00853,2024-12-27,2025-01-03,Smartphone X,Electronics,Central,Bhopal,Distributor,Corporate,Diya,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00293,2024-12-28,2024-12-31,Standing Desk,Furniture,West,Mumbai,Distributor,Small Business,Diya,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00192,2024-12-30,2025-01-02,Desk Lamp,Furniture,West,Ahmedabad,Online,Small Business,Diya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00762,2024-12-30,2025-01-03,Standing Desk,Furniture,Central,Bhopal,Retail Store,Small Business,Rohan,2,28000,0.2,22400.0,56000,44800.0,18000,36000,8800.0
+ORD-01064,2024-12-31,2025-01-07,Laptop Pro 14,Electronics,East,Guwahati,Retail Store,Consumer,Rohan,2,78000,0.0,78000.0,156000,156000.0,56000,112000,44000.0
+ORD-00549,2024-12-31,2025-01-03,Cotton T-Shirt,Fashion,South,Chennai,Retail Store,Small Business,Sana,6,900,0.2,720.0,5400,4320.0,350,2100,2220.0
+ORD-00431,2025-01-01,2025-01-06,Coffee Maker,Home & Kitchen,Central,Bhopal,Online,Corporate,Sana,4,5600,0.0,5600.0,22400,22400.0,3100,12400,10000.0
+ORD-00904,2025-01-03,2025-01-09,Standing Desk,Furniture,Central,Indore,Distributor,Corporate,Kabir,1,28000,0.15,23800.0,28000,23800.0,18000,18000,5800.0
+ORD-00122,2025-01-03,2025-01-06,Smartphone X,Electronics,Central,Nagpur,Distributor,Small Business,Diya,3,52000,0.1,46800.0,156000,140400.0,38000,114000,26400.0
+ORD-00945,2025-01-03,2025-01-07,Standing Desk,Furniture,West,Mumbai,Distributor,Consumer,Meera,4,28000,0.0,28000.0,112000,112000.0,18000,72000,40000.0
+ORD-00954,2025-01-03,2025-01-08,Coffee Maker,Home & Kitchen,Central,Nagpur,Distributor,Small Business,Ishaan,4,5600,0.15,4760.0,22400,19040.0,3100,12400,6640.0
+ORD-00416,2025-01-05,2025-01-08,Smartphone X,Electronics,Central,Indore,Retail Store,Consumer,Diya,1,52000,0.05,49400.0,52000,49400.0,38000,38000,11400.0
+ORD-00620,2025-01-05,2025-01-06,Desk Lamp,Furniture,North,Jaipur,Retail Store,Small Business,Kabir,6,2400,0.1,2160.0,14400,12960.0,1100,6600,6360.0
+ORD-00976,2025-01-06,2025-01-07,Cotton T-Shirt,Fashion,East,Kolkata,Retail Store,Corporate,Meera,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00181,2025-01-08,2025-01-12,Wireless Headphones,Electronics,East,Bhubaneswar,Retail Store,Small Business,Kabir,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-00779,2025-01-09,2025-01-15,Laptop Pro 14,Electronics,Central,Nagpur,Distributor,Small Business,Meera,4,78000,0.0,78000.0,312000,312000.0,56000,224000,88000.0
+ORD-00723,2025-01-09,2025-01-15,Coffee Maker,Home & Kitchen,North,Delhi,Distributor,Small Business,Ananya,2,5600,0.15,4760.0,11200,9520.0,3100,6200,3320.0
+ORD-00220,2025-01-10,2025-01-13,Standing Desk,Furniture,West,Mumbai,Online,Consumer,Ishaan,6,28000,0.0,28000.0,168000,168000.0,18000,108000,60000.0
+ORD-00716,2025-01-11,2025-01-17,Standing Desk,Furniture,North,Chandigarh,Online,Consumer,Meera,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00203,2025-01-11,2025-01-17,Cotton T-Shirt,Fashion,North,Delhi,Retail Store,Small Business,Ananya,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00475,2025-01-12,2025-01-13,Water Bottle,Home & Kitchen,South,Chennai,Online,Small Business,Sana,2,750,0.15,637.5,1500,1275.0,220,440,835.0
+ORD-00382,2025-01-12,2025-01-13,Desk Lamp,Furniture,East,Guwahati,Retail Store,Consumer,Meera,3,2400,0.1,2160.0,7200,6480.0,1100,3300,3180.0
+ORD-01024,2025-01-12,2025-01-19,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Corporate,Sana,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00713,2025-01-12,2025-01-14,Air Fryer,Home & Kitchen,North,Jaipur,Online,Consumer,Ananya,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00744,2025-01-13,2025-01-15,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Corporate,Rohan,4,5600,0.05,5320.0,22400,21280.0,3100,12400,8880.0
+ORD-00330,2025-01-14,2025-01-20,Standing Desk,Furniture,North,Chandigarh,Retail Store,Corporate,Sana,2,28000,0.15,23800.0,56000,47600.0,18000,36000,11600.0
+ORD-00994,2025-01-14,2025-01-15,Air Fryer,Home & Kitchen,North,Jaipur,Distributor,Small Business,Diya,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-01169,2025-01-15,2025-01-16,Running Shoes,Fashion,North,Chandigarh,Online,Small Business,Rohan,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00492,2025-01-15,2025-01-17,Water Bottle,Home & Kitchen,South,Hyderabad,Distributor,Consumer,Ananya,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00367,2025-01-15,2025-01-16,Smartphone X,Electronics,West,Pune,Retail Store,Corporate,Meera,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00888,2025-01-16,2025-01-20,Water Bottle,Home & Kitchen,East,Kolkata,Online,Corporate,Sana,2,750,0.2,600.0,1500,1200.0,220,440,760.0
+ORD-01074,2025-01-17,2025-01-23,Coffee Maker,Home & Kitchen,East,Bhubaneswar,Distributor,Consumer,Meera,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-00746,2025-01-17,2025-01-24,Water Bottle,Home & Kitchen,East,Kolkata,Retail Store,Small Business,Meera,1,750,0.2,600.0,750,600.0,220,220,380.0
+ORD-00775,2025-01-18,2025-01-21,Smartphone X,Electronics,North,Chandigarh,Distributor,Corporate,Sana,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00472,2025-01-19,2025-01-26,Smartphone X,Electronics,South,Hyderabad,Distributor,Corporate,Ishaan,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00005,2025-01-20,2025-01-24,Water Bottle,Home & Kitchen,Central,Indore,Online,Corporate,Kabir,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00045,2025-01-20,2025-01-21,Office Chair,Furniture,South,Hyderabad,Retail Store,Consumer,Rohan,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00993,2025-01-21,2025-01-23,Cotton T-Shirt,Fashion,West,Ahmedabad,Retail Store,Corporate,Ishaan,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-01095,2025-01-21,2025-01-24,Standing Desk,Furniture,East,Bhubaneswar,Online,Corporate,Kabir,5,28000,0.0,28000.0,140000,140000.0,18000,90000,50000.0
+ORD-00642,2025-01-21,2025-01-24,Smartphone X,Electronics,East,Kolkata,Online,Corporate,Kabir,2,52000,0.15,44200.0,104000,88400.0,38000,76000,12400.0
+ORD-00795,2025-01-24,2025-01-29,Smartphone X,Electronics,West,Mumbai,Distributor,Small Business,Rohan,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00550,2025-01-25,2025-01-27,Running Shoes,Fashion,West,Pune,Distributor,Corporate,Sana,4,4200,0.05,3990.0,16800,15960.0,1900,7600,8360.0
+ORD-00024,2025-01-26,2025-01-31,Coffee Maker,Home & Kitchen,North,Chandigarh,Retail Store,Small Business,Sana,3,5600,0.1,5040.0,16800,15120.0,3100,9300,5820.0
+ORD-00082,2025-01-27,2025-02-01,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Small Business,Diya,3,2400,0.05,2280.0,7200,6840.0,1100,3300,3540.0
+ORD-00579,2025-01-27,2025-01-29,Laptop Pro 14,Electronics,North,Jaipur,Retail Store,Consumer,Rohan,2,78000,0.0,78000.0,156000,156000.0,56000,112000,44000.0
+ORD-00344,2025-01-29,2025-02-05,Office Chair,Furniture,North,Delhi,Distributor,Consumer,Sana,1,12500,0.05,11875.0,12500,11875.0,7600,7600,4275.0
+ORD-00755,2025-01-29,2025-02-02,Coffee Maker,Home & Kitchen,North,Jaipur,Online,Small Business,Aarav,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00128,2025-01-30,2025-02-03,Cotton T-Shirt,Fashion,North,Chandigarh,Retail Store,Small Business,Sana,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00125,2025-01-30,2025-01-31,Coffee Maker,Home & Kitchen,South,Chennai,Distributor,Corporate,Diya,5,5600,0.15,4760.0,28000,23800.0,3100,15500,8300.0
+ORD-00540,2025-01-31,2025-02-01,Wireless Headphones,Electronics,East,Guwahati,Retail Store,Small Business,Ananya,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00676,2025-02-01,2025-02-05,Standing Desk,Furniture,North,Delhi,Retail Store,Consumer,Rohan,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00030,2025-02-01,2025-02-08,Smartphone X,Electronics,Central,Nagpur,Online,Small Business,Ananya,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00816,2025-02-01,2025-02-08,Water Bottle,Home & Kitchen,North,Chandigarh,Retail Store,Corporate,Ananya,2,750,0.05,712.5,1500,1425.0,220,440,985.0
+ORD-01166,2025-02-02,2025-02-06,Running Shoes,Fashion,North,Chandigarh,Distributor,Small Business,Diya,3,4200,0.15,3570.0,12600,10710.0,1900,5700,5010.0
+ORD-01082,2025-02-02,2025-02-09,Coffee Maker,Home & Kitchen,Central,Indore,Distributor,Small Business,Meera,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00512,2025-02-02,2025-02-04,Standing Desk,Furniture,East,Guwahati,Distributor,Consumer,Sana,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00611,2025-02-03,2025-02-08,Laptop Pro 14,Electronics,Central,Nagpur,Distributor,Small Business,Rohan,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-00086,2025-02-03,2025-02-10,Air Fryer,Home & Kitchen,North,Jaipur,Retail Store,Small Business,Kabir,1,8900,0.15,7565.0,8900,7565.0,5200,5200,2365.0
+ORD-00498,2025-02-03,2025-02-09,Wireless Headphones,Electronics,East,Kolkata,Retail Store,Small Business,Ishaan,3,6500,0.1,5850.0,19500,17550.0,3200,9600,7950.0
+ORD-00170,2025-02-04,2025-02-11,Cotton T-Shirt,Fashion,North,Chandigarh,Retail Store,Corporate,Diya,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00364,2025-02-04,2025-02-06,Air Fryer,Home & Kitchen,South,Hyderabad,Retail Store,Small Business,Aarav,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-00314,2025-02-05,2025-02-11,Laptop Pro 14,Electronics,East,Kolkata,Online,Small Business,Rohan,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-00017,2025-02-05,2025-02-11,Air Fryer,Home & Kitchen,East,Kolkata,Online,Consumer,Ananya,4,8900,0.15,7565.0,35600,30260.0,5200,20800,9460.0
+ORD-00147,2025-02-05,2025-02-12,Cotton T-Shirt,Fashion,West,Pune,Retail Store,Consumer,Aarav,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00184,2025-02-06,2025-02-08,Travel Backpack,Fashion,Central,Indore,Retail Store,Corporate,Meera,4,2800,0.0,2800.0,11200,11200.0,1200,4800,6400.0
+ORD-00053,2025-02-06,2025-02-10,Travel Backpack,Fashion,Central,Bhopal,Online,Small Business,Diya,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00867,2025-02-07,2025-02-10,Desk Lamp,Furniture,West,Mumbai,Distributor,Small Business,Kabir,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00585,2025-02-08,2025-02-12,Running Shoes,Fashion,Central,Nagpur,Retail Store,Consumer,Diya,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-01093,2025-02-09,2025-02-16,Travel Backpack,Fashion,Central,Indore,Distributor,Consumer,Rohan,3,2800,0.05,2660.0,8400,7980.0,1200,3600,4380.0
+ORD-00248,2025-02-10,2025-02-12,Air Fryer,Home & Kitchen,North,Chandigarh,Retail Store,Small Business,Rohan,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00668,2025-02-10,2025-02-16,Water Bottle,Home & Kitchen,North,Delhi,Retail Store,Corporate,Ishaan,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00027,2025-02-10,2025-02-14,Standing Desk,Furniture,West,Mumbai,Retail Store,Consumer,Kabir,3,28000,0.1,25200.0,84000,75600.0,18000,54000,21600.0
+ORD-00084,2025-02-11,2025-02-12,Laptop Pro 14,Electronics,Central,Nagpur,Distributor,Small Business,Meera,5,78000,0.05,74100.0,390000,370500.0,56000,280000,90500.0
+ORD-00609,2025-02-11,2025-02-15,Office Chair,Furniture,Central,Bhopal,Online,Consumer,Meera,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00789,2025-02-11,2025-02-15,Wireless Headphones,Electronics,Central,Nagpur,Distributor,Corporate,Meera,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00402,2025-02-13,2025-02-17,Wireless Headphones,Electronics,Central,Nagpur,Distributor,Corporate,Rohan,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00712,2025-02-15,2025-02-19,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Corporate,Rohan,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00836,2025-02-15,2025-02-22,Air Fryer,Home & Kitchen,West,Mumbai,Online,Small Business,Rohan,3,8900,0.1,8010.0,26700,24030.0,5200,15600,8430.0
+ORD-00923,2025-02-15,2025-02-17,Desk Lamp,Furniture,North,Jaipur,Retail Store,Small Business,Kabir,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00361,2025-02-15,2025-02-20,Coffee Maker,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Ishaan,3,5600,0.15,4760.0,16800,14280.0,3100,9300,4980.0
+ORD-00118,2025-02-16,2025-02-21,Water Bottle,Home & Kitchen,Central,Bhopal,Retail Store,Consumer,Diya,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00444,2025-02-17,2025-02-24,Smartphone X,Electronics,East,Kolkata,Distributor,Consumer,Aarav,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00974,2025-02-17,2025-02-22,Smartphone X,Electronics,East,Kolkata,Online,Small Business,Ishaan,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00979,2025-02-17,2025-02-19,Running Shoes,Fashion,South,Bengaluru,Online,Corporate,Meera,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-00562,2025-02-17,2025-02-20,Smartphone X,Electronics,West,Mumbai,Retail Store,Small Business,Ishaan,5,52000,0.1,46800.0,260000,234000.0,38000,190000,44000.0
+ORD-00930,2025-02-17,2025-02-23,Desk Lamp,Furniture,East,Kolkata,Distributor,Corporate,Ishaan,3,2400,0.1,2160.0,7200,6480.0,1100,3300,3180.0
+ORD-00148,2025-02-18,2025-02-21,Standing Desk,Furniture,West,Mumbai,Online,Corporate,Sana,6,28000,0.1,25200.0,168000,151200.0,18000,108000,43200.0
+ORD-01161,2025-02-18,2025-02-24,Cotton T-Shirt,Fashion,South,Chennai,Online,Small Business,Kabir,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-01039,2025-02-18,2025-02-22,Laptop Pro 14,Electronics,Central,Indore,Online,Consumer,Ananya,4,78000,0.1,70200.0,312000,280800.0,56000,224000,56800.0
+ORD-01116,2025-02-19,2025-02-26,Cotton T-Shirt,Fashion,Central,Indore,Online,Consumer,Kabir,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-00745,2025-02-19,2025-02-24,Cotton T-Shirt,Fashion,West,Mumbai,Online,Small Business,Meera,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00455,2025-02-20,2025-02-24,Office Chair,Furniture,East,Guwahati,Online,Corporate,Aarav,1,12500,0.05,11875.0,12500,11875.0,7600,7600,4275.0
+ORD-01167,2025-02-22,2025-02-26,Standing Desk,Furniture,Central,Indore,Retail Store,Small Business,Rohan,1,28000,0.05,26600.0,28000,26600.0,18000,18000,8600.0
+ORD-00338,2025-02-22,2025-02-25,Air Fryer,Home & Kitchen,West,Pune,Distributor,Small Business,Ishaan,3,8900,0.1,8010.0,26700,24030.0,5200,15600,8430.0
+ORD-01072,2025-02-23,2025-02-28,Wireless Headphones,Electronics,West,Ahmedabad,Distributor,Small Business,Meera,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-00414,2025-02-23,2025-02-27,Laptop Pro 14,Electronics,East,Guwahati,Distributor,Consumer,Ananya,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00729,2025-02-24,2025-02-28,Air Fryer,Home & Kitchen,West,Pune,Retail Store,Corporate,Rohan,5,8900,0.0,8900.0,44500,44500.0,5200,26000,18500.0
+ORD-00877,2025-02-24,2025-02-27,Desk Lamp,Furniture,Central,Nagpur,Online,Small Business,Kabir,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-01179,2025-02-26,2025-03-03,Wireless Headphones,Electronics,Central,Bhopal,Distributor,Small Business,Rohan,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-01077,2025-02-27,2025-03-03,Running Shoes,Fashion,South,Hyderabad,Distributor,Consumer,Ananya,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00697,2025-02-27,2025-03-03,Wireless Headphones,Electronics,West,Ahmedabad,Retail Store,Small Business,Ananya,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00541,2025-02-28,2025-03-05,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Small Business,Diya,3,5600,0.05,5320.0,16800,15960.0,3100,9300,6660.0
+ORD-00617,2025-03-01,2025-03-07,Water Bottle,Home & Kitchen,Central,Bhopal,Retail Store,Corporate,Sana,4,750,0.1,675.0,3000,2700.0,220,880,1820.0
+ORD-00355,2025-03-01,2025-03-07,Desk Lamp,Furniture,North,Chandigarh,Retail Store,Small Business,Ananya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00973,2025-03-01,2025-03-04,Wireless Headphones,Electronics,West,Pune,Retail Store,Corporate,Kabir,5,6500,0.0,6500.0,32500,32500.0,3200,16000,16500.0
+ORD-00112,2025-03-02,2025-03-03,Running Shoes,Fashion,East,Guwahati,Distributor,Corporate,Ishaan,5,4200,0.05,3990.0,21000,19950.0,1900,9500,10450.0
+ORD-00731,2025-03-02,2025-03-05,Desk Lamp,Furniture,South,Hyderabad,Distributor,Small Business,Sana,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00998,2025-03-04,2025-03-10,Running Shoes,Fashion,South,Chennai,Online,Small Business,Sana,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-01173,2025-03-04,2025-03-06,Cotton T-Shirt,Fashion,South,Bengaluru,Retail Store,Consumer,Diya,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00736,2025-03-05,2025-03-07,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Corporate,Sana,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00379,2025-03-05,2025-03-12,Laptop Pro 14,Electronics,Central,Nagpur,Online,Corporate,Kabir,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-00593,2025-03-07,2025-03-08,Coffee Maker,Home & Kitchen,West,Pune,Distributor,Small Business,Ishaan,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-01139,2025-03-08,2025-03-13,Water Bottle,Home & Kitchen,North,Chandigarh,Retail Store,Consumer,Sana,4,750,0.0,750.0,3000,3000.0,220,880,2120.0
+ORD-00880,2025-03-08,2025-03-15,Cotton T-Shirt,Fashion,South,Chennai,Online,Small Business,Kabir,2,900,0.0,900.0,1800,1800.0,350,700,1100.0
+ORD-00174,2025-03-10,2025-03-16,Standing Desk,Furniture,West,Ahmedabad,Retail Store,Consumer,Aarav,5,28000,0.0,28000.0,140000,140000.0,18000,90000,50000.0
+ORD-00749,2025-03-10,2025-03-12,Travel Backpack,Fashion,Central,Indore,Online,Consumer,Aarav,4,2800,0.1,2520.0,11200,10080.0,1200,4800,5280.0
+ORD-00539,2025-03-11,2025-03-13,Travel Backpack,Fashion,South,Bengaluru,Retail Store,Consumer,Sana,4,2800,0.05,2660.0,11200,10640.0,1200,4800,5840.0
+ORD-00637,2025-03-11,2025-03-14,Office Chair,Furniture,South,Chennai,Retail Store,Corporate,Diya,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-00163,2025-03-12,2025-03-14,Cotton T-Shirt,Fashion,North,Jaipur,Online,Corporate,Ananya,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-01057,2025-03-13,2025-03-16,Standing Desk,Furniture,West,Pune,Online,Corporate,Meera,3,28000,0.05,26600.0,84000,79800.0,18000,54000,25800.0
+ORD-00168,2025-03-13,2025-03-17,Desk Lamp,Furniture,East,Guwahati,Online,Consumer,Ananya,4,2400,0.05,2280.0,9600,9120.0,1100,4400,4720.0
+ORD-00722,2025-03-13,2025-03-18,Cotton T-Shirt,Fashion,East,Guwahati,Distributor,Small Business,Rohan,4,900,0.05,855.0,3600,3420.0,350,1400,2020.0
+ORD-01154,2025-03-14,2025-03-15,Standing Desk,Furniture,Central,Indore,Distributor,Corporate,Aarav,1,28000,0.2,22400.0,28000,22400.0,18000,18000,4400.0
+ORD-00049,2025-03-14,2025-03-21,Office Chair,Furniture,West,Mumbai,Online,Corporate,Aarav,4,12500,0.0,12500.0,50000,50000.0,7600,30400,19600.0
+ORD-00733,2025-03-15,2025-03-19,Standing Desk,Furniture,North,Chandigarh,Online,Small Business,Kabir,6,28000,0.05,26600.0,168000,159600.0,18000,108000,51600.0
+ORD-00793,2025-03-16,2025-03-18,Air Fryer,Home & Kitchen,South,Chennai,Retail Store,Corporate,Kabir,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00233,2025-03-16,2025-03-23,Laptop Pro 14,Electronics,South,Bengaluru,Online,Consumer,Rohan,2,78000,0.0,78000.0,156000,156000.0,56000,112000,44000.0
+ORD-00495,2025-03-17,2025-03-24,Air Fryer,Home & Kitchen,East,Bhubaneswar,Retail Store,Consumer,Ananya,5,8900,0.0,8900.0,44500,44500.0,5200,26000,18500.0
+ORD-01014,2025-03-17,2025-03-20,Travel Backpack,Fashion,North,Delhi,Online,Consumer,Aarav,5,2800,0.1,2520.0,14000,12600.0,1200,6000,6600.0
+ORD-00951,2025-03-18,2025-03-21,Standing Desk,Furniture,West,Ahmedabad,Online,Corporate,Ananya,1,28000,0.1,25200.0,28000,25200.0,18000,18000,7200.0
+ORD-00932,2025-03-18,2025-03-23,Water Bottle,Home & Kitchen,South,Bengaluru,Online,Consumer,Meera,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00269,2025-03-18,2025-03-19,Desk Lamp,Furniture,Central,Indore,Distributor,Corporate,Rohan,2,2400,0.05,2280.0,4800,4560.0,1100,2200,2360.0
+ORD-01151,2025-03-20,2025-03-26,Wireless Headphones,Electronics,North,Jaipur,Distributor,Small Business,Diya,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00956,2025-03-20,2025-03-26,Water Bottle,Home & Kitchen,West,Mumbai,Retail Store,Small Business,Kabir,4,750,0.1,675.0,3000,2700.0,220,880,1820.0
+ORD-00139,2025-03-20,2025-03-22,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Corporate,Ananya,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00707,2025-03-20,2025-03-27,Standing Desk,Furniture,West,Ahmedabad,Distributor,Consumer,Meera,2,28000,0.15,23800.0,56000,47600.0,18000,36000,11600.0
+ORD-00621,2025-03-20,2025-03-24,Wireless Headphones,Electronics,South,Hyderabad,Online,Corporate,Sana,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00471,2025-03-20,2025-03-24,Cotton T-Shirt,Fashion,West,Pune,Online,Small Business,Ananya,1,900,0.2,720.0,900,720.0,350,350,370.0
+ORD-00205,2025-03-21,2025-03-28,Standing Desk,Furniture,North,Jaipur,Distributor,Small Business,Aarav,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-01085,2025-03-22,2025-03-26,Water Bottle,Home & Kitchen,East,Kolkata,Retail Store,Corporate,Sana,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-01164,2025-03-23,2025-03-24,Wireless Headphones,Electronics,East,Bhubaneswar,Retail Store,Consumer,Kabir,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-01198,2025-03-23,2025-03-24,Desk Lamp,Furniture,Central,Bhopal,Retail Store,Corporate,Sana,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00231,2025-03-23,2025-03-24,Smartphone X,Electronics,Central,Indore,Online,Consumer,Aarav,1,52000,0.15,44200.0,52000,44200.0,38000,38000,6200.0
+ORD-00166,2025-03-24,2025-03-28,Travel Backpack,Fashion,West,Pune,Online,Small Business,Rohan,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00156,2025-03-25,2025-03-28,Running Shoes,Fashion,West,Ahmedabad,Distributor,Corporate,Kabir,1,4200,0.15,3570.0,4200,3570.0,1900,1900,1670.0
+ORD-00300,2025-03-25,2025-03-26,Smartphone X,Electronics,South,Chennai,Distributor,Small Business,Ishaan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00320,2025-03-25,2025-03-31,Travel Backpack,Fashion,East,Kolkata,Distributor,Small Business,Aarav,1,2800,0.15,2380.0,2800,2380.0,1200,1200,1180.0
+ORD-00654,2025-03-25,2025-03-30,Coffee Maker,Home & Kitchen,North,Jaipur,Distributor,Corporate,Ishaan,4,5600,0.05,5320.0,22400,21280.0,3100,12400,8880.0
+ORD-01092,2025-03-26,2025-03-28,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Consumer,Meera,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00918,2025-03-27,2025-04-03,Desk Lamp,Furniture,West,Pune,Distributor,Consumer,Aarav,6,2400,0.1,2160.0,14400,12960.0,1100,6600,6360.0
+ORD-00933,2025-03-27,2025-03-29,Office Chair,Furniture,Central,Indore,Online,Consumer,Diya,5,12500,0.0,12500.0,62500,62500.0,7600,38000,24500.0
+ORD-01186,2025-03-27,2025-04-02,Smartphone X,Electronics,North,Delhi,Distributor,Consumer,Ishaan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00104,2025-03-28,2025-04-02,Wireless Headphones,Electronics,East,Kolkata,Retail Store,Corporate,Ananya,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00346,2025-03-29,2025-04-02,Water Bottle,Home & Kitchen,West,Mumbai,Distributor,Corporate,Sana,6,750,0.0,750.0,4500,4500.0,220,1320,3180.0
+ORD-00458,2025-03-29,2025-03-30,Cotton T-Shirt,Fashion,East,Kolkata,Distributor,Small Business,Meera,5,900,0.1,810.0,4500,4050.0,350,1750,2300.0
+ORD-00662,2025-03-29,2025-04-05,Smartphone X,Electronics,West,Ahmedabad,Retail Store,Small Business,Ananya,4,52000,0.0,52000.0,208000,208000.0,38000,152000,56000.0
+ORD-00126,2025-03-30,2025-04-03,Coffee Maker,Home & Kitchen,North,Chandigarh,Distributor,Corporate,Ananya,5,5600,0.1,5040.0,28000,25200.0,3100,15500,9700.0
+ORD-00453,2025-03-30,2025-04-03,Travel Backpack,Fashion,East,Guwahati,Retail Store,Corporate,Ishaan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00531,2025-03-30,2025-04-05,Desk Lamp,Furniture,North,Chandigarh,Online,Small Business,Diya,3,2400,0.1,2160.0,7200,6480.0,1100,3300,3180.0
+ORD-00787,2025-03-31,2025-04-02,Desk Lamp,Furniture,North,Chandigarh,Distributor,Small Business,Aarav,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00502,2025-03-31,2025-04-04,Wireless Headphones,Electronics,North,Delhi,Retail Store,Small Business,Diya,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-00041,2025-03-31,2025-04-01,Office Chair,Furniture,West,Pune,Online,Consumer,Diya,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-01152,2025-04-01,2025-04-08,Office Chair,Furniture,Central,Indore,Distributor,Corporate,Kabir,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00826,2025-04-01,2025-04-08,Travel Backpack,Fashion,South,Chennai,Distributor,Consumer,Ishaan,2,2800,0.15,2380.0,5600,4760.0,1200,2400,2360.0
+ORD-00909,2025-04-02,2025-04-06,Wireless Headphones,Electronics,South,Hyderabad,Retail Store,Corporate,Aarav,4,6500,0.1,5850.0,26000,23400.0,3200,12800,10600.0
+ORD-00164,2025-04-02,2025-04-03,Coffee Maker,Home & Kitchen,East,Kolkata,Online,Consumer,Aarav,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00003,2025-04-03,2025-04-06,Coffee Maker,Home & Kitchen,West,Mumbai,Online,Consumer,Meera,4,5600,0.1,5040.0,22400,20160.0,3100,12400,7760.0
+ORD-01037,2025-04-03,2025-04-06,Water Bottle,Home & Kitchen,North,Jaipur,Retail Store,Corporate,Ishaan,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00154,2025-04-05,2025-04-11,Office Chair,Furniture,South,Bengaluru,Distributor,Consumer,Ishaan,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00554,2025-04-07,2025-04-13,Coffee Maker,Home & Kitchen,North,Chandigarh,Distributor,Corporate,Aarav,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00677,2025-04-09,2025-04-13,Smartphone X,Electronics,North,Jaipur,Online,Corporate,Sana,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00536,2025-04-09,2025-04-16,Running Shoes,Fashion,North,Jaipur,Distributor,Consumer,Sana,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-00820,2025-04-09,2025-04-12,Standing Desk,Furniture,West,Mumbai,Distributor,Consumer,Ishaan,2,28000,0.2,22400.0,56000,44800.0,18000,36000,8800.0
+ORD-00569,2025-04-10,2025-04-14,Wireless Headphones,Electronics,Central,Indore,Online,Corporate,Meera,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-00513,2025-04-10,2025-04-12,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Corporate,Sana,5,2400,0.05,2280.0,12000,11400.0,1100,5500,5900.0
+ORD-00360,2025-04-11,2025-04-13,Air Fryer,Home & Kitchen,Central,Indore,Online,Small Business,Kabir,4,8900,0.05,8455.0,35600,33820.0,5200,20800,13020.0
+ORD-00924,2025-04-12,2025-04-16,Water Bottle,Home & Kitchen,West,Pune,Distributor,Corporate,Meera,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-00069,2025-04-14,2025-04-20,Travel Backpack,Fashion,North,Delhi,Online,Small Business,Ishaan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-01016,2025-04-14,2025-04-19,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Small Business,Kabir,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-01143,2025-04-15,2025-04-19,Office Chair,Furniture,East,Bhubaneswar,Distributor,Small Business,Kabir,3,12500,0.15,10625.0,37500,31875.0,7600,22800,9075.0
+ORD-00494,2025-04-15,2025-04-19,Coffee Maker,Home & Kitchen,Central,Nagpur,Retail Store,Corporate,Aarav,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-01130,2025-04-16,2025-04-23,Wireless Headphones,Electronics,East,Bhubaneswar,Retail Store,Small Business,Aarav,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-01128,2025-04-16,2025-04-20,Air Fryer,Home & Kitchen,South,Hyderabad,Retail Store,Corporate,Diya,2,8900,0.15,7565.0,17800,15130.0,5200,10400,4730.0
+ORD-01103,2025-04-18,2025-04-23,Water Bottle,Home & Kitchen,Central,Nagpur,Online,Corporate,Rohan,4,750,0.05,712.5,3000,2850.0,220,880,1970.0
+ORD-00254,2025-04-19,2025-04-22,Desk Lamp,Furniture,East,Kolkata,Online,Consumer,Rohan,3,2400,0.05,2280.0,7200,6840.0,1100,3300,3540.0
+ORD-00007,2025-04-19,2025-04-23,Smartphone X,Electronics,South,Bengaluru,Online,Consumer,Rohan,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00259,2025-04-20,2025-04-27,Coffee Maker,Home & Kitchen,North,Jaipur,Online,Corporate,Sana,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00639,2025-04-20,2025-04-27,Office Chair,Furniture,West,Mumbai,Online,Corporate,Diya,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00652,2025-04-20,2025-04-22,Travel Backpack,Fashion,North,Delhi,Distributor,Corporate,Ananya,4,2800,0.1,2520.0,11200,10080.0,1200,4800,5280.0
+ORD-00595,2025-04-20,2025-04-24,Standing Desk,Furniture,South,Chennai,Online,Corporate,Kabir,3,28000,0.2,22400.0,84000,67200.0,18000,54000,13200.0
+ORD-00162,2025-04-20,2025-04-26,Water Bottle,Home & Kitchen,East,Guwahati,Retail Store,Corporate,Sana,4,750,0.2,600.0,3000,2400.0,220,880,1520.0
+ORD-00313,2025-04-21,2025-04-28,Water Bottle,Home & Kitchen,West,Pune,Distributor,Consumer,Diya,2,750,0.15,637.5,1500,1275.0,220,440,835.0
+ORD-00920,2025-04-21,2025-04-23,Desk Lamp,Furniture,East,Kolkata,Distributor,Consumer,Sana,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00262,2025-04-21,2025-04-23,Wireless Headphones,Electronics,East,Guwahati,Distributor,Small Business,Sana,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00323,2025-04-21,2025-04-25,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Corporate,Ishaan,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00232,2025-04-22,2025-04-28,Smartphone X,Electronics,North,Chandigarh,Online,Small Business,Ananya,5,52000,0.1,46800.0,260000,234000.0,38000,190000,44000.0
+ORD-01035,2025-04-24,2025-04-27,Standing Desk,Furniture,East,Guwahati,Online,Consumer,Kabir,3,28000,0.0,28000.0,84000,84000.0,18000,54000,30000.0
+ORD-01026,2025-04-24,2025-04-28,Travel Backpack,Fashion,East,Guwahati,Online,Small Business,Sana,4,2800,0.0,2800.0,11200,11200.0,1200,4800,6400.0
+ORD-01011,2025-04-24,2025-04-29,Desk Lamp,Furniture,North,Jaipur,Distributor,Corporate,Meera,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00766,2025-04-24,2025-04-27,Smartphone X,Electronics,North,Jaipur,Online,Small Business,Diya,5,52000,0.0,52000.0,260000,260000.0,38000,190000,70000.0
+ORD-00072,2025-04-25,2025-04-28,Desk Lamp,Furniture,South,Hyderabad,Online,Small Business,Diya,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00504,2025-04-25,2025-04-26,Running Shoes,Fashion,West,Mumbai,Distributor,Small Business,Meera,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-00175,2025-04-25,2025-05-02,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Consumer,Kabir,4,8900,0.05,8455.0,35600,33820.0,5200,20800,13020.0
+ORD-01140,2025-04-25,2025-04-27,Office Chair,Furniture,East,Bhubaneswar,Retail Store,Consumer,Kabir,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-01113,2025-04-25,2025-04-28,Laptop Pro 14,Electronics,South,Chennai,Distributor,Small Business,Kabir,4,78000,0.15,66300.0,312000,265200.0,56000,224000,41200.0
+ORD-00686,2025-04-26,2025-05-01,Cotton T-Shirt,Fashion,East,Kolkata,Distributor,Small Business,Rohan,4,900,0.05,855.0,3600,3420.0,350,1400,2020.0
+ORD-00748,2025-04-27,2025-05-01,Water Bottle,Home & Kitchen,East,Bhubaneswar,Online,Consumer,Rohan,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00661,2025-04-27,2025-05-04,Coffee Maker,Home & Kitchen,North,Chandigarh,Retail Store,Corporate,Ishaan,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00530,2025-04-27,2025-05-03,Cotton T-Shirt,Fashion,North,Chandigarh,Distributor,Small Business,Sana,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00908,2025-04-27,2025-04-30,Air Fryer,Home & Kitchen,North,Jaipur,Online,Corporate,Ishaan,5,8900,0.0,8900.0,44500,44500.0,5200,26000,18500.0
+ORD-00825,2025-04-28,2025-05-01,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Consumer,Ananya,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-00434,2025-04-29,2025-04-30,Cotton T-Shirt,Fashion,Central,Bhopal,Distributor,Corporate,Kabir,5,900,0.0,900.0,4500,4500.0,350,1750,2750.0
+ORD-00033,2025-04-29,2025-05-02,Wireless Headphones,Electronics,Central,Bhopal,Online,Small Business,Sana,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00054,2025-05-03,2025-05-05,Smartphone X,Electronics,North,Jaipur,Online,Small Business,Meera,3,52000,0.05,49400.0,156000,148200.0,38000,114000,34200.0
+ORD-00025,2025-05-04,2025-05-11,Travel Backpack,Fashion,East,Guwahati,Online,Small Business,Diya,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-01194,2025-05-04,2025-05-11,Water Bottle,Home & Kitchen,North,Delhi,Distributor,Small Business,Kabir,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00622,2025-05-04,2025-05-05,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Consumer,Aarav,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-00577,2025-05-05,2025-05-11,Running Shoes,Fashion,North,Jaipur,Online,Consumer,Meera,2,4200,0.1,3780.0,8400,7560.0,1900,3800,3760.0
+ORD-00133,2025-05-06,2025-05-12,Laptop Pro 14,Electronics,West,Pune,Online,Corporate,Meera,4,78000,0.15,66300.0,312000,265200.0,56000,224000,41200.0
+ORD-01118,2025-05-07,2025-05-08,Standing Desk,Furniture,West,Mumbai,Online,Small Business,Kabir,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-00704,2025-05-08,2025-05-14,Water Bottle,Home & Kitchen,West,Pune,Retail Store,Consumer,Ananya,6,750,0.0,750.0,4500,4500.0,220,1320,3180.0
+ORD-01181,2025-05-08,2025-05-14,Laptop Pro 14,Electronics,Central,Indore,Online,Corporate,Aarav,1,78000,0.1,70200.0,78000,70200.0,56000,56000,14200.0
+ORD-00765,2025-05-08,2025-05-10,Air Fryer,Home & Kitchen,North,Delhi,Distributor,Small Business,Sana,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00466,2025-05-08,2025-05-11,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Corporate,Aarav,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-01066,2025-05-08,2025-05-12,Smartphone X,Electronics,South,Hyderabad,Retail Store,Small Business,Aarav,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00876,2025-05-08,2025-05-15,Coffee Maker,Home & Kitchen,Central,Nagpur,Online,Corporate,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00076,2025-05-11,2025-05-15,Standing Desk,Furniture,South,Hyderabad,Online,Corporate,Aarav,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00044,2025-05-11,2025-05-18,Laptop Pro 14,Electronics,West,Ahmedabad,Retail Store,Consumer,Meera,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-01104,2025-05-11,2025-05-18,Laptop Pro 14,Electronics,South,Bengaluru,Distributor,Small Business,Ishaan,4,78000,0.1,70200.0,312000,280800.0,56000,224000,56800.0
+ORD-00747,2025-05-13,2025-05-18,Laptop Pro 14,Electronics,North,Jaipur,Distributor,Consumer,Meera,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00760,2025-05-13,2025-05-19,Running Shoes,Fashion,North,Jaipur,Distributor,Small Business,Diya,2,4200,0.15,3570.0,8400,7140.0,1900,3800,3340.0
+ORD-00987,2025-05-13,2025-05-18,Cotton T-Shirt,Fashion,South,Bengaluru,Retail Store,Corporate,Sana,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-00980,2025-05-13,2025-05-17,Travel Backpack,Fashion,Central,Nagpur,Distributor,Corporate,Kabir,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00137,2025-05-14,2025-05-19,Air Fryer,Home & Kitchen,West,Pune,Online,Consumer,Kabir,1,8900,0.15,7565.0,8900,7565.0,5200,5200,2365.0
+ORD-01100,2025-05-14,2025-05-15,Coffee Maker,Home & Kitchen,South,Bengaluru,Online,Corporate,Ananya,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00280,2025-05-14,2025-05-15,Cotton T-Shirt,Fashion,East,Bhubaneswar,Distributor,Consumer,Ananya,6,900,0.1,810.0,5400,4860.0,350,2100,2760.0
+ORD-00273,2025-05-14,2025-05-21,Running Shoes,Fashion,East,Guwahati,Retail Store,Consumer,Ananya,3,4200,0.0,4200.0,12600,12600.0,1900,5700,6900.0
+ORD-00385,2025-05-15,2025-05-18,Smartphone X,Electronics,Central,Nagpur,Online,Corporate,Ananya,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00256,2025-05-15,2025-05-22,Water Bottle,Home & Kitchen,Central,Bhopal,Retail Store,Corporate,Sana,5,750,0.05,712.5,3750,3562.5,220,1100,2462.5
+ORD-00821,2025-05-16,2025-05-22,Smartphone X,Electronics,Central,Bhopal,Retail Store,Consumer,Rohan,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00153,2025-05-16,2025-05-21,Standing Desk,Furniture,Central,Nagpur,Online,Small Business,Diya,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-01187,2025-05-18,2025-05-22,Water Bottle,Home & Kitchen,West,Ahmedabad,Retail Store,Consumer,Diya,4,750,0.15,637.5,3000,2550.0,220,880,1670.0
+ORD-00827,2025-05-18,2025-05-22,Running Shoes,Fashion,Central,Nagpur,Retail Store,Consumer,Ananya,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00067,2025-05-18,2025-05-19,Wireless Headphones,Electronics,West,Pune,Online,Consumer,Ananya,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-01022,2025-05-19,2025-05-25,Wireless Headphones,Electronics,South,Hyderabad,Retail Store,Consumer,Meera,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-00690,2025-05-19,2025-05-26,Wireless Headphones,Electronics,East,Guwahati,Retail Store,Small Business,Meera,3,6500,0.0,6500.0,19500,19500.0,3200,9600,9900.0
+ORD-00893,2025-05-19,2025-05-26,Office Chair,Furniture,Central,Nagpur,Distributor,Corporate,Ishaan,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-00127,2025-05-20,2025-05-23,Wireless Headphones,Electronics,Central,Nagpur,Retail Store,Consumer,Rohan,3,6500,0.05,6175.0,19500,18525.0,3200,9600,8925.0
+ORD-00335,2025-05-20,2025-05-25,Standing Desk,Furniture,West,Ahmedabad,Distributor,Corporate,Ishaan,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-00299,2025-05-21,2025-05-23,Air Fryer,Home & Kitchen,East,Guwahati,Online,Small Business,Rohan,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-01038,2025-05-22,2025-05-28,Cotton T-Shirt,Fashion,Central,Bhopal,Distributor,Small Business,Kabir,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00194,2025-05-22,2025-05-25,Wireless Headphones,Electronics,North,Chandigarh,Online,Small Business,Kabir,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00781,2025-05-22,2025-05-29,Running Shoes,Fashion,South,Bengaluru,Retail Store,Small Business,Rohan,4,4200,0.05,3990.0,16800,15960.0,1900,7600,8360.0
+ORD-00898,2025-05-23,2025-05-26,Office Chair,Furniture,West,Pune,Retail Store,Small Business,Diya,4,12500,0.0,12500.0,50000,50000.0,7600,30400,19600.0
+ORD-00014,2025-05-23,2025-05-24,Air Fryer,Home & Kitchen,East,Guwahati,Distributor,Small Business,Diya,4,8900,0.0,8900.0,35600,35600.0,5200,20800,14800.0
+ORD-00882,2025-05-23,2025-05-28,Air Fryer,Home & Kitchen,South,Bengaluru,Retail Store,Small Business,Diya,2,8900,0.05,8455.0,17800,16910.0,5200,10400,6510.0
+ORD-00161,2025-05-25,2025-05-31,Coffee Maker,Home & Kitchen,Central,Indore,Retail Store,Consumer,Sana,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00051,2025-05-25,2025-05-29,Smartphone X,Electronics,South,Bengaluru,Online,Consumer,Aarav,1,52000,0.15,44200.0,52000,44200.0,38000,38000,6200.0
+ORD-00857,2025-05-26,2025-05-31,Cotton T-Shirt,Fashion,West,Pune,Distributor,Small Business,Kabir,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00959,2025-05-26,2025-05-30,Smartphone X,Electronics,East,Kolkata,Retail Store,Corporate,Kabir,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-01020,2025-05-28,2025-06-04,Desk Lamp,Furniture,North,Jaipur,Retail Store,Small Business,Aarav,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00680,2025-05-28,2025-05-29,Running Shoes,Fashion,Central,Nagpur,Distributor,Small Business,Kabir,3,4200,0.05,3990.0,12600,11970.0,1900,5700,6270.0
+ORD-00576,2025-05-29,2025-05-31,Laptop Pro 14,Electronics,West,Ahmedabad,Retail Store,Small Business,Meera,6,78000,0.0,78000.0,468000,468000.0,56000,336000,132000.0
+ORD-01041,2025-05-29,2025-05-31,Air Fryer,Home & Kitchen,West,Mumbai,Retail Store,Small Business,Aarav,3,8900,0.15,7565.0,26700,22695.0,5200,15600,7095.0
+ORD-01189,2025-05-29,2025-06-04,Coffee Maker,Home & Kitchen,South,Bengaluru,Distributor,Corporate,Sana,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-00318,2025-05-30,2025-06-01,Water Bottle,Home & Kitchen,South,Bengaluru,Retail Store,Consumer,Ananya,4,750,0.0,750.0,3000,3000.0,220,880,2120.0
+ORD-00587,2025-05-30,2025-06-04,Desk Lamp,Furniture,West,Pune,Online,Consumer,Kabir,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00073,2025-05-30,2025-05-31,Desk Lamp,Furniture,Central,Indore,Distributor,Small Business,Ishaan,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00412,2025-05-30,2025-06-03,Travel Backpack,Fashion,North,Delhi,Retail Store,Consumer,Aarav,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00500,2025-05-31,2025-06-01,Laptop Pro 14,Electronics,East,Bhubaneswar,Retail Store,Corporate,Diya,3,78000,0.1,70200.0,234000,210600.0,56000,168000,42600.0
+ORD-00235,2025-05-31,2025-06-06,Desk Lamp,Furniture,Central,Nagpur,Online,Corporate,Meera,4,2400,0.0,2400.0,9600,9600.0,1100,4400,5200.0
+ORD-00626,2025-05-31,2025-06-02,Running Shoes,Fashion,South,Chennai,Retail Store,Corporate,Ananya,5,4200,0.15,3570.0,21000,17850.0,1900,9500,8350.0
+ORD-00844,2025-06-01,2025-06-04,Travel Backpack,Fashion,North,Chandigarh,Distributor,Corporate,Diya,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-00075,2025-06-01,2025-06-06,Water Bottle,Home & Kitchen,East,Bhubaneswar,Distributor,Small Business,Meera,2,750,0.0,750.0,1500,1500.0,220,440,1060.0
+ORD-01060,2025-06-02,2025-06-05,Running Shoes,Fashion,Central,Nagpur,Distributor,Consumer,Kabir,2,4200,0.2,3360.0,8400,6720.0,1900,3800,2920.0
+ORD-00911,2025-06-02,2025-06-04,Cotton T-Shirt,Fashion,Central,Indore,Online,Consumer,Kabir,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-00312,2025-06-02,2025-06-04,Smartphone X,Electronics,South,Chennai,Retail Store,Corporate,Ishaan,1,52000,0.15,44200.0,52000,44200.0,38000,38000,6200.0
+ORD-00418,2025-06-03,2025-06-05,Water Bottle,Home & Kitchen,South,Chennai,Distributor,Corporate,Kabir,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00644,2025-06-03,2025-06-06,Air Fryer,Home & Kitchen,East,Bhubaneswar,Retail Store,Small Business,Sana,5,8900,0.1,8010.0,44500,40050.0,5200,26000,14050.0
+ORD-00892,2025-06-04,2025-06-10,Office Chair,Furniture,West,Pune,Online,Consumer,Aarav,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00384,2025-06-04,2025-06-11,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Corporate,Sana,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00277,2025-06-06,2025-06-13,Air Fryer,Home & Kitchen,North,Delhi,Distributor,Corporate,Sana,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00802,2025-06-06,2025-06-12,Water Bottle,Home & Kitchen,South,Chennai,Retail Store,Small Business,Ananya,5,750,0.1,675.0,3750,3375.0,220,1100,2275.0
+ORD-00186,2025-06-07,2025-06-13,Laptop Pro 14,Electronics,East,Guwahati,Retail Store,Small Business,Rohan,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00404,2025-06-07,2025-06-09,Desk Lamp,Furniture,West,Ahmedabad,Retail Store,Small Business,Sana,1,2400,0.15,2040.0,2400,2040.0,1100,1100,940.0
+ORD-00304,2025-06-07,2025-06-10,Air Fryer,Home & Kitchen,Central,Indore,Retail Store,Corporate,Rohan,2,8900,0.0,8900.0,17800,17800.0,5200,10400,7400.0
+ORD-00419,2025-06-09,2025-06-14,Coffee Maker,Home & Kitchen,South,Chennai,Distributor,Small Business,Rohan,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-01165,2025-06-09,2025-06-13,Desk Lamp,Furniture,Central,Nagpur,Online,Small Business,Diya,4,2400,0.0,2400.0,9600,9600.0,1100,4400,5200.0
+ORD-00191,2025-06-09,2025-06-11,Air Fryer,Home & Kitchen,North,Chandigarh,Distributor,Small Business,Rohan,3,8900,0.05,8455.0,26700,25365.0,5200,15600,9765.0
+ORD-00808,2025-06-11,2025-06-17,Air Fryer,Home & Kitchen,South,Hyderabad,Distributor,Consumer,Ananya,2,8900,0.15,7565.0,17800,15130.0,5200,10400,4730.0
+ORD-01200,2025-06-13,2025-06-19,Smartphone X,Electronics,North,Jaipur,Distributor,Small Business,Kabir,4,52000,0.1,46800.0,208000,187200.0,38000,152000,35200.0
+ORD-00140,2025-06-14,2025-06-19,Desk Lamp,Furniture,West,Pune,Retail Store,Corporate,Meera,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00520,2025-06-15,2025-06-21,Coffee Maker,Home & Kitchen,West,Ahmedabad,Distributor,Small Business,Rohan,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00648,2025-06-16,2025-06-20,Coffee Maker,Home & Kitchen,Central,Indore,Retail Store,Corporate,Ishaan,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00803,2025-06-16,2025-06-21,Travel Backpack,Fashion,West,Pune,Distributor,Small Business,Meera,2,2800,0.1,2520.0,5600,5040.0,1200,2400,2640.0
+ORD-00185,2025-06-17,2025-06-18,Water Bottle,Home & Kitchen,South,Hyderabad,Retail Store,Consumer,Rohan,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00967,2025-06-18,2025-06-20,Standing Desk,Furniture,South,Chennai,Distributor,Corporate,Sana,1,28000,0.1,25200.0,28000,25200.0,18000,18000,7200.0
+ORD-00589,2025-06-19,2025-06-26,Water Bottle,Home & Kitchen,North,Jaipur,Retail Store,Consumer,Meera,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-00879,2025-06-19,2025-06-21,Cotton T-Shirt,Fashion,West,Ahmedabad,Online,Small Business,Ishaan,2,900,0.15,765.0,1800,1530.0,350,700,830.0
+ORD-00518,2025-06-20,2025-06-24,Smartphone X,Electronics,East,Kolkata,Retail Store,Small Business,Ishaan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00650,2025-06-20,2025-06-24,Laptop Pro 14,Electronics,West,Ahmedabad,Retail Store,Small Business,Meera,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-00887,2025-06-20,2025-06-21,Travel Backpack,Fashion,West,Ahmedabad,Distributor,Small Business,Aarav,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00514,2025-06-20,2025-06-21,Coffee Maker,Home & Kitchen,South,Bengaluru,Retail Store,Corporate,Rohan,2,5600,0.05,5320.0,11200,10640.0,3100,6200,4440.0
+ORD-00373,2025-06-22,2025-06-26,Office Chair,Furniture,South,Bengaluru,Distributor,Corporate,Sana,4,12500,0.2,10000.0,50000,40000.0,7600,30400,9600.0
+ORD-00034,2025-06-24,2025-06-27,Travel Backpack,Fashion,South,Bengaluru,Distributor,Small Business,Rohan,1,2800,0.0,2800.0,2800,2800.0,1200,1200,1600.0
+ORD-00342,2025-06-24,2025-06-28,Desk Lamp,Furniture,East,Bhubaneswar,Online,Small Business,Ishaan,5,2400,0.2,1920.0,12000,9600.0,1100,5500,4100.0
+ORD-00999,2025-06-25,2025-06-27,Water Bottle,Home & Kitchen,Central,Bhopal,Retail Store,Consumer,Meera,3,750,0.0,750.0,2250,2250.0,220,660,1590.0
+ORD-00608,2025-06-26,2025-07-01,Desk Lamp,Furniture,South,Bengaluru,Online,Small Business,Diya,5,2400,0.05,2280.0,12000,11400.0,1100,5500,5900.0
+ORD-00646,2025-06-27,2025-07-04,Office Chair,Furniture,Central,Bhopal,Distributor,Small Business,Aarav,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00969,2025-06-27,2025-07-03,Laptop Pro 14,Electronics,East,Bhubaneswar,Retail Store,Corporate,Kabir,4,78000,0.1,70200.0,312000,280800.0,56000,224000,56800.0
+ORD-00564,2025-06-27,2025-07-01,Office Chair,Furniture,West,Pune,Online,Small Business,Kabir,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-00388,2025-06-27,2025-07-01,Cotton T-Shirt,Fashion,North,Chandigarh,Retail Store,Small Business,Diya,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00538,2025-06-29,2025-07-02,Office Chair,Furniture,East,Guwahati,Online,Small Business,Diya,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-00972,2025-06-30,2025-07-05,Travel Backpack,Fashion,Central,Indore,Retail Store,Corporate,Meera,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-00670,2025-06-30,2025-07-03,Cotton T-Shirt,Fashion,North,Chandigarh,Online,Consumer,Diya,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00221,2025-06-30,2025-07-04,Running Shoes,Fashion,West,Pune,Distributor,Small Business,Rohan,5,4200,0.1,3780.0,21000,18900.0,1900,9500,9400.0
+ORD-00774,2025-06-30,2025-07-01,Air Fryer,Home & Kitchen,South,Chennai,Online,Small Business,Aarav,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-00028,2025-06-30,2025-07-06,Travel Backpack,Fashion,South,Hyderabad,Online,Small Business,Kabir,2,2800,0.0,2800.0,5600,5600.0,1200,2400,3200.0
+ORD-00155,2025-06-30,2025-07-05,Office Chair,Furniture,South,Hyderabad,Online,Consumer,Aarav,4,12500,0.15,10625.0,50000,42500.0,7600,30400,12100.0
+ORD-00207,2025-07-01,2025-07-05,Office Chair,Furniture,South,Hyderabad,Retail Store,Small Business,Ishaan,6,12500,0.15,10625.0,75000,63750.0,7600,45600,18150.0
+ORD-00739,2025-07-02,2025-07-09,Travel Backpack,Fashion,East,Bhubaneswar,Online,Consumer,Ishaan,5,2800,0.0,2800.0,14000,14000.0,1200,6000,8000.0
+ORD-00218,2025-07-03,2025-07-04,Air Fryer,Home & Kitchen,North,Jaipur,Retail Store,Small Business,Kabir,2,8900,0.0,8900.0,17800,17800.0,5200,10400,7400.0
+ORD-00503,2025-07-03,2025-07-07,Coffee Maker,Home & Kitchen,Central,Indore,Retail Store,Consumer,Kabir,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00669,2025-07-03,2025-07-09,Air Fryer,Home & Kitchen,North,Jaipur,Distributor,Small Business,Ananya,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00241,2025-07-03,2025-07-05,Running Shoes,Fashion,Central,Nagpur,Retail Store,Corporate,Rohan,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-00552,2025-07-03,2025-07-04,Laptop Pro 14,Electronics,East,Kolkata,Distributor,Corporate,Ishaan,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00889,2025-07-04,2025-07-10,Cotton T-Shirt,Fashion,South,Chennai,Retail Store,Small Business,Ishaan,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00666,2025-07-04,2025-07-11,Coffee Maker,Home & Kitchen,North,Delhi,Distributor,Corporate,Meera,4,5600,0.0,5600.0,22400,22400.0,3100,12400,10000.0
+ORD-00356,2025-07-04,2025-07-10,Smartphone X,Electronics,Central,Nagpur,Distributor,Consumer,Ishaan,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00105,2025-07-04,2025-07-09,Travel Backpack,Fashion,North,Delhi,Online,Consumer,Rohan,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-00420,2025-07-06,2025-07-13,Running Shoes,Fashion,Central,Indore,Online,Corporate,Diya,1,4200,0.15,3570.0,4200,3570.0,1900,1900,1670.0
+ORD-00875,2025-07-06,2025-07-12,Water Bottle,Home & Kitchen,Central,Nagpur,Retail Store,Small Business,Kabir,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00641,2025-07-07,2025-07-09,Water Bottle,Home & Kitchen,West,Pune,Online,Corporate,Rohan,2,750,0.05,712.5,1500,1425.0,220,440,985.0
+ORD-00201,2025-07-07,2025-07-09,Cotton T-Shirt,Fashion,East,Guwahati,Retail Store,Small Business,Rohan,1,900,0.05,855.0,900,855.0,350,350,505.0
+ORD-00031,2025-07-07,2025-07-14,Cotton T-Shirt,Fashion,North,Delhi,Retail Store,Corporate,Meera,2,900,0.0,900.0,1800,1800.0,350,700,1100.0
+ORD-00354,2025-07-10,2025-07-17,Travel Backpack,Fashion,West,Pune,Distributor,Consumer,Ishaan,4,2800,0.0,2800.0,11200,11200.0,1200,4800,6400.0
+ORD-01099,2025-07-10,2025-07-14,Running Shoes,Fashion,East,Bhubaneswar,Online,Consumer,Sana,4,4200,0.1,3780.0,16800,15120.0,1900,7600,7520.0
+ORD-00352,2025-07-10,2025-07-17,Travel Backpack,Fashion,Central,Indore,Retail Store,Small Business,Ishaan,3,2800,0.1,2520.0,8400,7560.0,1200,3600,3960.0
+ORD-00705,2025-07-10,2025-07-14,Standing Desk,Furniture,East,Bhubaneswar,Retail Store,Small Business,Diya,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00756,2025-07-11,2025-07-14,Laptop Pro 14,Electronics,North,Chandigarh,Retail Store,Corporate,Diya,1,78000,0.2,62400.0,78000,62400.0,56000,56000,6400.0
+ORD-00598,2025-07-12,2025-07-13,Wireless Headphones,Electronics,East,Kolkata,Distributor,Consumer,Ishaan,4,6500,0.05,6175.0,26000,24700.0,3200,12800,11900.0
+ORD-00838,2025-07-12,2025-07-14,Cotton T-Shirt,Fashion,East,Kolkata,Online,Consumer,Aarav,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00640,2025-07-12,2025-07-14,Laptop Pro 14,Electronics,West,Mumbai,Online,Small Business,Rohan,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-00901,2025-07-14,2025-07-21,Laptop Pro 14,Electronics,North,Jaipur,Distributor,Consumer,Aarav,3,78000,0.05,74100.0,234000,222300.0,56000,168000,54300.0
+ORD-00630,2025-07-14,2025-07-18,Wireless Headphones,Electronics,Central,Indore,Online,Corporate,Kabir,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00015,2025-07-15,2025-07-21,Coffee Maker,Home & Kitchen,South,Hyderabad,Distributor,Consumer,Ishaan,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00602,2025-07-16,2025-07-22,Standing Desk,Furniture,South,Chennai,Online,Small Business,Ishaan,5,28000,0.0,28000.0,140000,140000.0,18000,90000,50000.0
+ORD-00737,2025-07-16,2025-07-23,Wireless Headphones,Electronics,West,Mumbai,Distributor,Small Business,Diya,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-00009,2025-07-16,2025-07-17,Water Bottle,Home & Kitchen,West,Ahmedabad,Online,Corporate,Diya,2,750,0.2,600.0,1500,1200.0,220,440,760.0
+ORD-00837,2025-07-17,2025-07-18,Air Fryer,Home & Kitchen,North,Jaipur,Distributor,Consumer,Aarav,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-01068,2025-07-17,2025-07-22,Running Shoes,Fashion,South,Chennai,Retail Store,Small Business,Ananya,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00332,2025-07-17,2025-07-22,Desk Lamp,Furniture,Central,Indore,Online,Small Business,Rohan,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-01110,2025-07-18,2025-07-19,Cotton T-Shirt,Fashion,West,Pune,Online,Small Business,Aarav,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00129,2025-07-18,2025-07-23,Water Bottle,Home & Kitchen,South,Bengaluru,Online,Small Business,Kabir,4,750,0.1,675.0,3000,2700.0,220,880,1820.0
+ORD-00079,2025-07-19,2025-07-21,Desk Lamp,Furniture,East,Kolkata,Retail Store,Corporate,Rohan,3,2400,0.05,2280.0,7200,6840.0,1100,3300,3540.0
+ORD-00016,2025-07-19,2025-07-26,Cotton T-Shirt,Fashion,West,Pune,Distributor,Small Business,Meera,2,900,0.0,900.0,1800,1800.0,350,700,1100.0
+ORD-00767,2025-07-19,2025-07-24,Standing Desk,Furniture,South,Bengaluru,Retail Store,Corporate,Sana,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-00250,2025-07-20,2025-07-27,Wireless Headphones,Electronics,Central,Nagpur,Online,Consumer,Sana,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-01117,2025-07-21,2025-07-26,Desk Lamp,Furniture,East,Bhubaneswar,Online,Corporate,Diya,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-01071,2025-07-21,2025-07-22,Office Chair,Furniture,South,Bengaluru,Retail Store,Small Business,Ishaan,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00915,2025-07-22,2025-07-25,Office Chair,Furniture,North,Jaipur,Distributor,Small Business,Meera,4,12500,0.1,11250.0,50000,45000.0,7600,30400,14600.0
+ORD-01067,2025-07-23,2025-07-29,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Corporate,Sana,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-00369,2025-07-23,2025-07-25,Water Bottle,Home & Kitchen,East,Bhubaneswar,Online,Corporate,Diya,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00376,2025-07-23,2025-07-28,Standing Desk,Furniture,West,Ahmedabad,Distributor,Small Business,Sana,5,28000,0.0,28000.0,140000,140000.0,18000,90000,50000.0
+ORD-01162,2025-07-23,2025-07-25,Desk Lamp,Furniture,West,Mumbai,Distributor,Small Business,Ananya,3,2400,0.05,2280.0,7200,6840.0,1100,3300,3540.0
+ORD-00703,2025-07-24,2025-07-29,Laptop Pro 14,Electronics,West,Pune,Distributor,Consumer,Aarav,2,78000,0.15,66300.0,156000,132600.0,56000,112000,20600.0
+ORD-00309,2025-07-24,2025-07-31,Office Chair,Furniture,West,Pune,Online,Corporate,Aarav,6,12500,0.15,10625.0,75000,63750.0,7600,45600,18150.0
+ORD-00629,2025-07-24,2025-07-31,Wireless Headphones,Electronics,South,Bengaluru,Retail Store,Corporate,Rohan,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00833,2025-07-24,2025-07-25,Cotton T-Shirt,Fashion,North,Chandigarh,Distributor,Consumer,Ananya,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00351,2025-07-24,2025-07-27,Office Chair,Furniture,South,Chennai,Retail Store,Consumer,Ananya,4,12500,0.1,11250.0,50000,45000.0,7600,30400,14600.0
+ORD-00851,2025-07-24,2025-07-27,Office Chair,Furniture,West,Ahmedabad,Distributor,Consumer,Ishaan,2,12500,0.1,11250.0,25000,22500.0,7600,15200,7300.0
+ORD-01146,2025-07-26,2025-07-31,Laptop Pro 14,Electronics,East,Kolkata,Distributor,Small Business,Diya,4,78000,0.0,78000.0,312000,312000.0,56000,224000,88000.0
+ORD-00841,2025-07-26,2025-08-01,Running Shoes,Fashion,East,Kolkata,Retail Store,Small Business,Diya,5,4200,0.2,3360.0,21000,16800.0,1900,9500,7300.0
+ORD-01005,2025-07-27,2025-07-30,Laptop Pro 14,Electronics,West,Ahmedabad,Retail Store,Small Business,Kabir,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00992,2025-07-27,2025-08-01,Office Chair,Furniture,West,Ahmedabad,Online,Small Business,Meera,4,12500,0.0,12500.0,50000,50000.0,7600,30400,19600.0
+ORD-00036,2025-07-27,2025-07-31,Running Shoes,Fashion,East,Bhubaneswar,Distributor,Corporate,Diya,3,4200,0.15,3570.0,12600,10710.0,1900,5700,5010.0
+ORD-00333,2025-07-28,2025-08-03,Wireless Headphones,Electronics,West,Ahmedabad,Online,Small Business,Kabir,1,6500,0.15,5525.0,6500,5525.0,3200,3200,2325.0
+ORD-00448,2025-07-28,2025-08-02,Laptop Pro 14,Electronics,South,Hyderabad,Retail Store,Consumer,Ananya,6,78000,0.05,74100.0,468000,444600.0,56000,336000,108600.0
+ORD-00764,2025-07-28,2025-08-02,Water Bottle,Home & Kitchen,West,Pune,Online,Consumer,Aarav,5,750,0.05,712.5,3750,3562.5,220,1100,2462.5
+ORD-00732,2025-07-29,2025-08-02,Air Fryer,Home & Kitchen,East,Guwahati,Retail Store,Consumer,Ishaan,3,8900,0.05,8455.0,26700,25365.0,5200,15600,9765.0
+ORD-00683,2025-07-29,2025-08-03,Desk Lamp,Furniture,North,Chandigarh,Online,Corporate,Sana,4,2400,0.05,2280.0,9600,9120.0,1100,4400,4720.0
+ORD-01015,2025-07-29,2025-08-03,Office Chair,Furniture,North,Chandigarh,Online,Consumer,Aarav,4,12500,0.15,10625.0,50000,42500.0,7600,30400,12100.0
+ORD-00415,2025-07-31,2025-08-07,Standing Desk,Furniture,West,Ahmedabad,Distributor,Small Business,Sana,3,28000,0.1,25200.0,84000,75600.0,18000,54000,21600.0
+ORD-01131,2025-08-01,2025-08-03,Smartphone X,Electronics,South,Bengaluru,Retail Store,Small Business,Sana,1,52000,0.05,49400.0,52000,49400.0,38000,38000,11400.0
+ORD-00735,2025-08-01,2025-08-04,Office Chair,Furniture,East,Kolkata,Distributor,Corporate,Rohan,6,12500,0.05,11875.0,75000,71250.0,7600,45600,25650.0
+ORD-00692,2025-08-01,2025-08-03,Coffee Maker,Home & Kitchen,South,Bengaluru,Retail Store,Consumer,Rohan,3,5600,0.2,4480.0,16800,13440.0,3100,9300,4140.0
+ORD-00066,2025-08-02,2025-08-06,Office Chair,Furniture,East,Guwahati,Retail Store,Corporate,Aarav,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00870,2025-08-02,2025-08-05,Travel Backpack,Fashion,South,Bengaluru,Online,Consumer,Ishaan,3,2800,0.05,2660.0,8400,7980.0,1200,3600,4380.0
+ORD-00603,2025-08-03,2025-08-04,Water Bottle,Home & Kitchen,North,Delhi,Retail Store,Corporate,Kabir,4,750,0.0,750.0,3000,3000.0,220,880,2120.0
+ORD-00881,2025-08-03,2025-08-04,Office Chair,Furniture,South,Chennai,Online,Corporate,Diya,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-00219,2025-08-03,2025-08-09,Air Fryer,Home & Kitchen,West,Mumbai,Online,Consumer,Aarav,4,8900,0.2,7120.0,35600,28480.0,5200,20800,7680.0
+ORD-00758,2025-08-04,2025-08-10,Water Bottle,Home & Kitchen,North,Chandigarh,Retail Store,Small Business,Diya,3,750,0.05,712.5,2250,2137.5,220,660,1477.5
+ORD-00612,2025-08-04,2025-08-07,Office Chair,Furniture,East,Kolkata,Retail Store,Small Business,Ananya,1,12500,0.05,11875.0,12500,11875.0,7600,7600,4275.0
+ORD-00204,2025-08-04,2025-08-07,Coffee Maker,Home & Kitchen,East,Guwahati,Retail Store,Consumer,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00925,2025-08-05,2025-08-06,Desk Lamp,Furniture,West,Ahmedabad,Retail Store,Small Business,Aarav,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-01176,2025-08-05,2025-08-07,Smartphone X,Electronics,South,Bengaluru,Distributor,Corporate,Rohan,5,52000,0.15,44200.0,260000,221000.0,38000,190000,31000.0
+ORD-00706,2025-08-06,2025-08-10,Office Chair,Furniture,South,Bengaluru,Distributor,Corporate,Ananya,5,12500,0.1,11250.0,62500,56250.0,7600,38000,18250.0
+ORD-00449,2025-08-07,2025-08-10,Coffee Maker,Home & Kitchen,Central,Nagpur,Retail Store,Consumer,Kabir,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00328,2025-08-07,2025-08-11,Travel Backpack,Fashion,West,Ahmedabad,Retail Store,Corporate,Aarav,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-01025,2025-08-08,2025-08-12,Water Bottle,Home & Kitchen,West,Mumbai,Online,Consumer,Rohan,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-00759,2025-08-09,2025-08-16,Air Fryer,Home & Kitchen,Central,Indore,Distributor,Small Business,Ishaan,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00062,2025-08-09,2025-08-13,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Small Business,Aarav,5,900,0.1,810.0,4500,4050.0,350,1750,2300.0
+ORD-00445,2025-08-10,2025-08-14,Air Fryer,Home & Kitchen,West,Ahmedabad,Online,Consumer,Meera,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00288,2025-08-10,2025-08-15,Desk Lamp,Furniture,East,Bhubaneswar,Retail Store,Corporate,Ananya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00394,2025-08-11,2025-08-13,Running Shoes,Fashion,South,Bengaluru,Distributor,Small Business,Sana,1,4200,0.05,3990.0,4200,3990.0,1900,1900,2090.0
+ORD-00357,2025-08-11,2025-08-16,Running Shoes,Fashion,Central,Bhopal,Online,Small Business,Ishaan,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00555,2025-08-12,2025-08-19,Water Bottle,Home & Kitchen,West,Ahmedabad,Online,Corporate,Diya,1,750,0.2,600.0,750,600.0,220,220,380.0
+ORD-00263,2025-08-12,2025-08-18,Travel Backpack,Fashion,East,Kolkata,Online,Corporate,Aarav,3,2800,0.05,2660.0,8400,7980.0,1200,3600,4380.0
+ORD-00919,2025-08-13,2025-08-19,Water Bottle,Home & Kitchen,North,Delhi,Distributor,Corporate,Ananya,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00533,2025-08-13,2025-08-20,Water Bottle,Home & Kitchen,South,Hyderabad,Online,Small Business,Ishaan,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-00347,2025-08-15,2025-08-21,Office Chair,Furniture,North,Delhi,Online,Corporate,Ishaan,1,12500,0.15,10625.0,12500,10625.0,7600,7600,3025.0
+ORD-00623,2025-08-15,2025-08-19,Office Chair,Furniture,Central,Indore,Distributor,Corporate,Sana,6,12500,0.0,12500.0,75000,75000.0,7600,45600,29400.0
+ORD-00407,2025-08-16,2025-08-21,Office Chair,Furniture,North,Jaipur,Distributor,Consumer,Meera,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00912,2025-08-17,2025-08-21,Office Chair,Furniture,East,Kolkata,Distributor,Consumer,Rohan,3,12500,0.0,12500.0,37500,37500.0,7600,22800,14700.0
+ORD-00613,2025-08-18,2025-08-23,Standing Desk,Furniture,North,Jaipur,Retail Store,Consumer,Aarav,3,28000,0.05,26600.0,84000,79800.0,18000,54000,25800.0
+ORD-01098,2025-08-18,2025-08-23,Smartphone X,Electronics,Central,Nagpur,Distributor,Consumer,Rohan,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00965,2025-08-18,2025-08-19,Cotton T-Shirt,Fashion,Central,Bhopal,Online,Corporate,Diya,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00855,2025-08-18,2025-08-24,Desk Lamp,Furniture,East,Kolkata,Distributor,Small Business,Meera,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00217,2025-08-18,2025-08-19,Cotton T-Shirt,Fashion,North,Jaipur,Distributor,Corporate,Meera,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00671,2025-08-18,2025-08-24,Desk Lamp,Furniture,East,Kolkata,Distributor,Consumer,Aarav,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00484,2025-08-19,2025-08-24,Wireless Headphones,Electronics,West,Pune,Retail Store,Small Business,Sana,3,6500,0.05,6175.0,19500,18525.0,3200,9600,8925.0
+ORD-01197,2025-08-19,2025-08-26,Air Fryer,Home & Kitchen,Central,Nagpur,Retail Store,Small Business,Aarav,4,8900,0.2,7120.0,35600,28480.0,5200,20800,7680.0
+ORD-00849,2025-08-23,2025-08-29,Laptop Pro 14,Electronics,Central,Nagpur,Retail Store,Small Business,Diya,5,78000,0.0,78000.0,390000,390000.0,56000,280000,110000.0
+ORD-01138,2025-08-23,2025-08-28,Smartphone X,Electronics,Central,Bhopal,Retail Store,Small Business,Ananya,3,52000,0.15,44200.0,156000,132600.0,38000,114000,18600.0
+ORD-00599,2025-08-24,2025-08-29,Travel Backpack,Fashion,East,Bhubaneswar,Distributor,Small Business,Diya,3,2800,0.0,2800.0,8400,8400.0,1200,3600,4800.0
+ORD-00116,2025-08-24,2025-08-31,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Corporate,Rohan,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00253,2025-08-24,2025-08-26,Coffee Maker,Home & Kitchen,East,Kolkata,Online,Corporate,Kabir,5,5600,0.0,5600.0,28000,28000.0,3100,15500,12500.0
+ORD-00700,2025-08-24,2025-08-30,Wireless Headphones,Electronics,Central,Bhopal,Retail Store,Small Business,Ananya,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00864,2025-08-25,2025-08-30,Water Bottle,Home & Kitchen,North,Delhi,Distributor,Small Business,Aarav,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-00952,2025-08-25,2025-08-27,Standing Desk,Furniture,East,Bhubaneswar,Distributor,Small Business,Kabir,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00246,2025-08-26,2025-08-29,Wireless Headphones,Electronics,North,Delhi,Online,Corporate,Diya,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00862,2025-08-27,2025-08-31,Travel Backpack,Fashion,North,Delhi,Distributor,Small Business,Diya,2,2800,0.1,2520.0,5600,5040.0,1200,2400,2640.0
+ORD-00689,2025-08-27,2025-09-02,Standing Desk,Furniture,Central,Bhopal,Online,Small Business,Diya,1,28000,0.15,23800.0,28000,23800.0,18000,18000,5800.0
+ORD-00426,2025-08-27,2025-08-28,Water Bottle,Home & Kitchen,North,Jaipur,Retail Store,Corporate,Meera,2,750,0.15,637.5,1500,1275.0,220,440,835.0
+ORD-00942,2025-08-27,2025-08-30,Smartphone X,Electronics,Central,Indore,Online,Corporate,Sana,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-00854,2025-08-28,2025-08-31,Standing Desk,Furniture,North,Chandigarh,Online,Consumer,Sana,3,28000,0.1,25200.0,84000,75600.0,18000,54000,21600.0
+ORD-00209,2025-08-28,2025-08-29,Cotton T-Shirt,Fashion,North,Jaipur,Retail Store,Small Business,Ishaan,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-01183,2025-08-30,2025-09-05,Water Bottle,Home & Kitchen,West,Pune,Retail Store,Corporate,Meera,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-01029,2025-08-30,2025-09-05,Coffee Maker,Home & Kitchen,Central,Bhopal,Retail Store,Small Business,Kabir,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00108,2025-08-30,2025-09-03,Office Chair,Furniture,West,Pune,Distributor,Small Business,Aarav,4,12500,0.1,11250.0,50000,45000.0,7600,30400,14600.0
+ORD-00625,2025-09-01,2025-09-02,Air Fryer,Home & Kitchen,West,Mumbai,Distributor,Small Business,Aarav,1,8900,0.05,8455.0,8900,8455.0,5200,5200,3255.0
+ORD-00477,2025-09-03,2025-09-05,Air Fryer,Home & Kitchen,West,Mumbai,Online,Small Business,Rohan,2,8900,0.1,8010.0,17800,16020.0,5200,10400,5620.0
+ORD-00645,2025-09-04,2025-09-10,Laptop Pro 14,Electronics,North,Chandigarh,Retail Store,Consumer,Rohan,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-00859,2025-09-04,2025-09-08,Desk Lamp,Furniture,West,Mumbai,Online,Corporate,Meera,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00091,2025-09-04,2025-09-08,Coffee Maker,Home & Kitchen,Central,Nagpur,Retail Store,Corporate,Sana,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00963,2025-09-05,2025-09-10,Air Fryer,Home & Kitchen,East,Guwahati,Distributor,Small Business,Diya,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00817,2025-09-05,2025-09-10,Travel Backpack,Fashion,North,Delhi,Distributor,Corporate,Meera,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-00451,2025-09-05,2025-09-10,Laptop Pro 14,Electronics,Central,Nagpur,Distributor,Consumer,Rohan,2,78000,0.15,66300.0,156000,132600.0,56000,112000,20600.0
+ORD-00527,2025-09-06,2025-09-10,Desk Lamp,Furniture,North,Chandigarh,Online,Corporate,Rohan,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00828,2025-09-07,2025-09-09,Office Chair,Furniture,South,Hyderabad,Retail Store,Corporate,Ananya,1,12500,0.0,12500.0,12500,12500.0,7600,7600,4900.0
+ORD-00229,2025-09-07,2025-09-13,Wireless Headphones,Electronics,Central,Bhopal,Distributor,Consumer,Meera,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00226,2025-09-07,2025-09-13,Running Shoes,Fashion,East,Kolkata,Online,Corporate,Diya,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00701,2025-09-09,2025-09-10,Running Shoes,Fashion,East,Bhubaneswar,Distributor,Corporate,Sana,1,4200,0.15,3570.0,4200,3570.0,1900,1900,1670.0
+ORD-00845,2025-09-11,2025-09-16,Standing Desk,Furniture,West,Pune,Retail Store,Small Business,Aarav,4,28000,0.2,22400.0,112000,89600.0,18000,72000,17600.0
+ORD-00037,2025-09-11,2025-09-14,Office Chair,Furniture,South,Chennai,Retail Store,Consumer,Meera,1,12500,0.15,10625.0,12500,10625.0,7600,7600,3025.0
+ORD-00978,2025-09-11,2025-09-12,Running Shoes,Fashion,South,Chennai,Distributor,Small Business,Rohan,2,4200,0.0,4200.0,8400,8400.0,1900,3800,4600.0
+ORD-00092,2025-09-11,2025-09-16,Cotton T-Shirt,Fashion,South,Hyderabad,Retail Store,Small Business,Ishaan,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00249,2025-09-13,2025-09-14,Water Bottle,Home & Kitchen,North,Chandigarh,Distributor,Corporate,Ananya,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-01045,2025-09-13,2025-09-20,Standing Desk,Furniture,West,Mumbai,Online,Corporate,Diya,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-00583,2025-09-14,2025-09-20,Wireless Headphones,Electronics,Central,Nagpur,Online,Small Business,Ishaan,2,6500,0.1,5850.0,13000,11700.0,3200,6400,5300.0
+ORD-00200,2025-09-14,2025-09-17,Cotton T-Shirt,Fashion,East,Guwahati,Distributor,Consumer,Diya,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-01184,2025-09-15,2025-09-17,Air Fryer,Home & Kitchen,South,Bengaluru,Online,Consumer,Rohan,5,8900,0.05,8455.0,44500,42275.0,5200,26000,16275.0
+ORD-01108,2025-09-15,2025-09-19,Laptop Pro 14,Electronics,West,Pune,Retail Store,Small Business,Aarav,2,78000,0.05,74100.0,156000,148200.0,56000,112000,36200.0
+ORD-00734,2025-09-16,2025-09-19,Water Bottle,Home & Kitchen,Central,Bhopal,Distributor,Corporate,Diya,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00633,2025-09-19,2025-09-20,Wireless Headphones,Electronics,South,Bengaluru,Retail Store,Small Business,Aarav,4,6500,0.0,6500.0,26000,26000.0,3200,12800,13200.0
+ORD-00863,2025-09-20,2025-09-27,Standing Desk,Furniture,South,Hyderabad,Online,Corporate,Diya,1,28000,0.0,28000.0,28000,28000.0,18000,18000,10000.0
+ORD-00791,2025-09-22,2025-09-24,Cotton T-Shirt,Fashion,East,Guwahati,Distributor,Small Business,Sana,1,900,0.15,765.0,900,765.0,350,350,415.0
+ORD-00406,2025-09-22,2025-09-26,Smartphone X,Electronics,North,Jaipur,Distributor,Small Business,Meera,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00480,2025-09-22,2025-09-27,Wireless Headphones,Electronics,North,Jaipur,Online,Consumer,Meera,2,6500,0.0,6500.0,13000,13000.0,3200,6400,6600.0
+ORD-00782,2025-09-23,2025-09-28,Smartphone X,Electronics,Central,Nagpur,Online,Consumer,Ishaan,2,52000,0.15,44200.0,104000,88400.0,38000,76000,12400.0
+ORD-00800,2025-09-23,2025-09-28,Cotton T-Shirt,Fashion,North,Jaipur,Distributor,Consumer,Rohan,3,900,0.0,900.0,2700,2700.0,350,1050,1650.0
+ORD-00995,2025-09-23,2025-09-29,Standing Desk,Furniture,West,Ahmedabad,Retail Store,Consumer,Ananya,3,28000,0.05,26600.0,84000,79800.0,18000,54000,25800.0
+ORD-00681,2025-09-23,2025-09-28,Air Fryer,Home & Kitchen,East,Bhubaneswar,Online,Consumer,Aarav,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00040,2025-09-24,2025-10-01,Standing Desk,Furniture,West,Mumbai,Distributor,Consumer,Sana,4,28000,0.15,23800.0,112000,95200.0,18000,72000,23200.0
+ORD-00581,2025-09-24,2025-09-27,Wireless Headphones,Electronics,North,Delhi,Retail Store,Corporate,Kabir,5,6500,0.05,6175.0,32500,30875.0,3200,16000,14875.0
+ORD-00501,2025-09-24,2025-09-30,Smartphone X,Electronics,North,Delhi,Retail Store,Corporate,Rohan,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00135,2025-09-25,2025-10-01,Travel Backpack,Fashion,North,Jaipur,Online,Consumer,Meera,1,2800,0.05,2660.0,2800,2660.0,1200,1200,1460.0
+ORD-00292,2025-09-25,2025-10-01,Desk Lamp,Furniture,North,Jaipur,Distributor,Consumer,Ananya,2,2400,0.05,2280.0,4800,4560.0,1100,2200,2360.0
+ORD-00131,2025-09-25,2025-09-28,Desk Lamp,Furniture,South,Chennai,Retail Store,Corporate,Meera,2,2400,0.15,2040.0,4800,4080.0,1100,2200,1880.0
+ORD-00098,2025-09-25,2025-10-01,Wireless Headphones,Electronics,West,Mumbai,Online,Small Business,Sana,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00824,2025-09-29,2025-10-04,Smartphone X,Electronics,East,Guwahati,Online,Small Business,Kabir,2,52000,0.05,49400.0,104000,98800.0,38000,76000,22800.0
+ORD-01069,2025-09-29,2025-10-03,Desk Lamp,Furniture,East,Kolkata,Distributor,Corporate,Aarav,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00615,2025-09-30,2025-10-03,Cotton T-Shirt,Fashion,East,Bhubaneswar,Retail Store,Consumer,Sana,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00792,2025-09-30,2025-10-07,Water Bottle,Home & Kitchen,East,Guwahati,Retail Store,Consumer,Diya,1,750,0.1,675.0,750,675.0,220,220,455.0
+ORD-01195,2025-09-30,2025-10-04,Cotton T-Shirt,Fashion,Central,Bhopal,Distributor,Small Business,Diya,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00068,2025-10-01,2025-10-04,Smartphone X,Electronics,East,Kolkata,Distributor,Corporate,Rohan,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00663,2025-10-01,2025-10-02,Smartphone X,Electronics,Central,Nagpur,Distributor,Corporate,Meera,3,52000,0.1,46800.0,156000,140400.0,38000,114000,26400.0
+ORD-00038,2025-10-01,2025-10-08,Coffee Maker,Home & Kitchen,South,Chennai,Online,Small Business,Aarav,4,5600,0.15,4760.0,22400,19040.0,3100,12400,6640.0
+ORD-01059,2025-10-01,2025-10-07,Travel Backpack,Fashion,West,Ahmedabad,Distributor,Consumer,Aarav,3,2800,0.0,2800.0,8400,8400.0,1200,3600,4800.0
+ORD-00606,2025-10-02,2025-10-03,Standing Desk,Furniture,Central,Nagpur,Online,Corporate,Sana,4,28000,0.0,28000.0,112000,112000.0,18000,72000,40000.0
+ORD-00301,2025-10-02,2025-10-04,Water Bottle,Home & Kitchen,West,Mumbai,Retail Store,Corporate,Meera,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00055,2025-10-02,2025-10-04,Running Shoes,Fashion,North,Jaipur,Online,Small Business,Aarav,3,4200,0.1,3780.0,12600,11340.0,1900,5700,5640.0
+ORD-01075,2025-10-03,2025-10-09,Air Fryer,Home & Kitchen,South,Hyderabad,Distributor,Small Business,Meera,4,8900,0.1,8010.0,35600,32040.0,5200,20800,11240.0
+ORD-00490,2025-10-03,2025-10-08,Water Bottle,Home & Kitchen,West,Mumbai,Retail Store,Consumer,Meera,3,750,0.0,750.0,2250,2250.0,220,660,1590.0
+ORD-00266,2025-10-04,2025-10-10,Smartphone X,Electronics,South,Bengaluru,Distributor,Small Business,Meera,2,52000,0.0,52000.0,104000,104000.0,38000,76000,28000.0
+ORD-00029,2025-10-04,2025-10-11,Air Fryer,Home & Kitchen,Central,Nagpur,Online,Consumer,Ananya,4,8900,0.05,8455.0,35600,33820.0,5200,20800,13020.0
+ORD-00265,2025-10-05,2025-10-12,Standing Desk,Furniture,East,Kolkata,Online,Corporate,Rohan,1,28000,0.15,23800.0,28000,23800.0,18000,18000,5800.0
+ORD-01050,2025-10-06,2025-10-07,Office Chair,Furniture,North,Chandigarh,Retail Store,Corporate,Diya,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00831,2025-10-06,2025-10-09,Laptop Pro 14,Electronics,East,Bhubaneswar,Online,Corporate,Kabir,2,78000,0.1,70200.0,156000,140400.0,56000,112000,28400.0
+ORD-00230,2025-10-07,2025-10-09,Desk Lamp,Furniture,South,Hyderabad,Online,Corporate,Ishaan,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00740,2025-10-07,2025-10-08,Office Chair,Furniture,East,Bhubaneswar,Distributor,Corporate,Ishaan,3,12500,0.15,10625.0,37500,31875.0,7600,22800,9075.0
+ORD-00653,2025-10-07,2025-10-10,Smartphone X,Electronics,South,Chennai,Distributor,Corporate,Ananya,3,52000,0.0,52000.0,156000,156000.0,38000,114000,42000.0
+ORD-00368,2025-10-07,2025-10-10,Desk Lamp,Furniture,Central,Bhopal,Retail Store,Small Business,Ananya,2,2400,0.1,2160.0,4800,4320.0,1100,2200,2120.0
+ORD-00771,2025-10-08,2025-10-13,Desk Lamp,Furniture,East,Bhubaneswar,Distributor,Corporate,Diya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00567,2025-10-08,2025-10-14,Cotton T-Shirt,Fashion,West,Pune,Distributor,Consumer,Diya,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00467,2025-10-09,2025-10-11,Coffee Maker,Home & Kitchen,South,Hyderabad,Online,Consumer,Kabir,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00023,2025-10-09,2025-10-10,Wireless Headphones,Electronics,South,Hyderabad,Online,Small Business,Rohan,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-01000,2025-10-09,2025-10-10,Smartphone X,Electronics,West,Mumbai,Distributor,Small Business,Ananya,4,52000,0.05,49400.0,208000,197600.0,38000,152000,45600.0
+ORD-00955,2025-10-10,2025-10-12,Standing Desk,Furniture,East,Bhubaneswar,Distributor,Small Business,Sana,1,28000,0.1,25200.0,28000,25200.0,18000,18000,7200.0
+ORD-01019,2025-10-11,2025-10-12,Air Fryer,Home & Kitchen,North,Chandigarh,Distributor,Small Business,Rohan,2,8900,0.0,8900.0,17800,17800.0,5200,10400,7400.0
+ORD-00482,2025-10-11,2025-10-12,Wireless Headphones,Electronics,East,Bhubaneswar,Retail Store,Small Business,Meera,1,6500,0.1,5850.0,6500,5850.0,3200,3200,2650.0
+ORD-00883,2025-10-11,2025-10-16,Cotton T-Shirt,Fashion,West,Pune,Online,Small Business,Ishaan,1,900,0.0,900.0,900,900.0,350,350,550.0
+ORD-00950,2025-10-11,2025-10-15,Running Shoes,Fashion,North,Jaipur,Online,Consumer,Meera,5,4200,0.05,3990.0,21000,19950.0,1900,9500,10450.0
+ORD-00216,2025-10-11,2025-10-13,Coffee Maker,Home & Kitchen,West,Ahmedabad,Retail Store,Consumer,Meera,6,5600,0.0,5600.0,33600,33600.0,3100,18600,15000.0
+ORD-01185,2025-10-12,2025-10-19,Desk Lamp,Furniture,West,Mumbai,Retail Store,Small Business,Ishaan,3,2400,0.1,2160.0,7200,6480.0,1100,3300,3180.0
+ORD-00557,2025-10-13,2025-10-18,Desk Lamp,Furniture,North,Chandigarh,Online,Consumer,Meera,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-00134,2025-10-14,2025-10-17,Desk Lamp,Furniture,East,Bhubaneswar,Retail Store,Small Business,Kabir,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00860,2025-10-14,2025-10-20,Office Chair,Furniture,West,Pune,Retail Store,Consumer,Ananya,1,12500,0.15,10625.0,12500,10625.0,7600,7600,3025.0
+ORD-01160,2025-10-16,2025-10-17,Wireless Headphones,Electronics,West,Pune,Distributor,Small Business,Sana,4,6500,0.05,6175.0,26000,24700.0,3200,12800,11900.0
+ORD-00632,2025-10-16,2025-10-22,Water Bottle,Home & Kitchen,Central,Bhopal,Online,Corporate,Ishaan,1,750,0.15,637.5,750,637.5,220,220,417.5
+ORD-00481,2025-10-16,2025-10-19,Coffee Maker,Home & Kitchen,Central,Indore,Retail Store,Corporate,Rohan,1,5600,0.0,5600.0,5600,5600.0,3100,3100,2500.0
+ORD-00149,2025-10-17,2025-10-19,Wireless Headphones,Electronics,Central,Nagpur,Distributor,Consumer,Ishaan,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-00094,2025-10-17,2025-10-23,Wireless Headphones,Electronics,South,Hyderabad,Retail Store,Consumer,Meera,6,6500,0.05,6175.0,39000,37050.0,3200,19200,17850.0
+ORD-00752,2025-10-18,2025-10-25,Smartphone X,Electronics,West,Mumbai,Online,Consumer,Ishaan,3,52000,0.15,44200.0,156000,132600.0,38000,114000,18600.0
+ORD-01158,2025-10-18,2025-10-23,Coffee Maker,Home & Kitchen,East,Bhubaneswar,Retail Store,Consumer,Diya,4,5600,0.05,5320.0,22400,21280.0,3100,12400,8880.0
+ORD-00132,2025-10-19,2025-10-21,Cotton T-Shirt,Fashion,Central,Nagpur,Distributor,Corporate,Ananya,6,900,0.1,810.0,5400,4860.0,350,2100,2760.0
+ORD-01021,2025-10-19,2025-10-25,Water Bottle,Home & Kitchen,North,Chandigarh,Online,Consumer,Diya,5,750,0.05,712.5,3750,3562.5,220,1100,2462.5
+ORD-00375,2025-10-20,2025-10-21,Office Chair,Furniture,South,Hyderabad,Retail Store,Consumer,Aarav,1,12500,0.2,10000.0,12500,10000.0,7600,7600,2400.0
+ORD-00095,2025-10-20,2025-10-24,Smartphone X,Electronics,North,Delhi,Online,Corporate,Diya,4,52000,0.0,52000.0,208000,208000.0,38000,152000,56000.0
+ORD-00597,2025-10-21,2025-10-27,Wireless Headphones,Electronics,Central,Nagpur,Distributor,Consumer,Kabir,4,6500,0.0,6500.0,26000,26000.0,3200,12800,13200.0
+ORD-00392,2025-10-21,2025-10-23,Smartphone X,Electronics,South,Chennai,Distributor,Small Business,Diya,2,52000,0.1,46800.0,104000,93600.0,38000,76000,17600.0
+ORD-00307,2025-10-22,2025-10-28,Water Bottle,Home & Kitchen,Central,Bhopal,Retail Store,Consumer,Ishaan,3,750,0.1,675.0,2250,2025.0,220,660,1365.0
+ORD-00890,2025-10-22,2025-10-29,Coffee Maker,Home & Kitchen,South,Hyderabad,Distributor,Small Business,Kabir,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00871,2025-10-22,2025-10-25,Water Bottle,Home & Kitchen,West,Pune,Online,Consumer,Sana,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00566,2025-10-22,2025-10-28,Running Shoes,Fashion,Central,Nagpur,Retail Store,Small Business,Ananya,6,4200,0.1,3780.0,25200,22680.0,1900,11400,11280.0
+ORD-00004,2025-10-23,2025-10-29,Office Chair,Furniture,Central,Nagpur,Online,Small Business,Meera,1,12500,0.1,11250.0,12500,11250.0,7600,7600,3650.0
+ORD-00257,2025-10-23,2025-10-24,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Small Business,Ananya,1,2400,0.0,2400.0,2400,2400.0,1100,1100,1300.0
+ORD-00568,2025-10-23,2025-10-28,Water Bottle,Home & Kitchen,West,Ahmedabad,Distributor,Small Business,Ananya,6,750,0.15,637.5,4500,3825.0,220,1320,2505.0
+ORD-01180,2025-10-24,2025-10-26,Smartphone X,Electronics,East,Kolkata,Retail Store,Small Business,Aarav,4,52000,0.05,49400.0,208000,197600.0,38000,152000,45600.0
+ORD-01144,2025-10-24,2025-10-26,Desk Lamp,Furniture,South,Chennai,Distributor,Small Business,Ishaan,3,2400,0.05,2280.0,7200,6840.0,1100,3300,3540.0
+ORD-00522,2025-10-24,2025-10-27,Wireless Headphones,Electronics,South,Hyderabad,Distributor,Corporate,Ishaan,1,6500,0.0,6500.0,6500,6500.0,3200,3200,3300.0
+ORD-00548,2025-10-25,2025-10-27,Desk Lamp,Furniture,West,Ahmedabad,Online,Corporate,Aarav,1,2400,0.05,2280.0,2400,2280.0,1100,1100,1180.0
+ORD-00984,2025-10-25,2025-11-01,Office Chair,Furniture,East,Kolkata,Online,Consumer,Aarav,3,12500,0.05,11875.0,37500,35625.0,7600,22800,12825.0
+ORD-01044,2025-10-26,2025-10-29,Coffee Maker,Home & Kitchen,Central,Nagpur,Online,Consumer,Rohan,1,5600,0.05,5320.0,5600,5320.0,3100,3100,2220.0
+ORD-00823,2025-10-26,2025-10-30,Laptop Pro 14,Electronics,East,Bhubaneswar,Distributor,Consumer,Aarav,4,78000,0.05,74100.0,312000,296400.0,56000,224000,72400.0
+ORD-00651,2025-10-27,2025-11-01,Smartphone X,Electronics,North,Delhi,Distributor,Consumer,Kabir,1,52000,0.1,46800.0,52000,46800.0,38000,38000,8800.0
+ORD-00252,2025-10-27,2025-10-28,Standing Desk,Furniture,Central,Bhopal,Retail Store,Small Business,Aarav,2,28000,0.05,26600.0,56000,53200.0,18000,36000,17200.0
+ORD-00717,2025-10-28,2025-10-31,Office Chair,Furniture,South,Hyderabad,Online,Corporate,Rohan,3,12500,0.05,11875.0,37500,35625.0,7600,22800,12825.0
+ORD-00353,2025-10-28,2025-10-31,Coffee Maker,Home & Kitchen,North,Delhi,Retail Store,Corporate,Sana,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-01121,2025-10-29,2025-11-04,Cotton T-Shirt,Fashion,Central,Nagpur,Retail Store,Corporate,Ananya,3,900,0.1,810.0,2700,2430.0,350,1050,1380.0
+ORD-00796,2025-10-29,2025-11-01,Wireless Headphones,Electronics,East,Guwahati,Online,Consumer,Diya,1,6500,0.05,6175.0,6500,6175.0,3200,3200,2975.0
+ORD-00730,2025-10-30,2025-11-02,Running Shoes,Fashion,North,Jaipur,Distributor,Small Business,Meera,2,4200,0.05,3990.0,8400,7980.0,1900,3800,4180.0
+ORD-00928,2025-10-30,2025-10-31,Water Bottle,Home & Kitchen,East,Kolkata,Retail Store,Consumer,Rohan,5,750,0.0,750.0,3750,3750.0,220,1100,2650.0
+ORD-00784,2025-10-31,2025-11-05,Desk Lamp,Furniture,South,Bengaluru,Retail Store,Consumer,Meera,6,2400,0.1,2160.0,14400,12960.0,1100,6600,6360.0
+ORD-00497,2025-10-31,2025-11-01,Wireless Headphones,Electronics,Central,Indore,Online,Small Business,Diya,2,6500,0.1,5850.0,13000,11700.0,3200,6400,5300.0
+ORD-00521,2025-11-02,2025-11-06,Travel Backpack,Fashion,North,Chandigarh,Distributor,Small Business,Diya,1,2800,0.1,2520.0,2800,2520.0,1200,1200,1320.0
+ORD-00043,2025-11-02,2025-11-03,Water Bottle,Home & Kitchen,North,Jaipur,Distributor,Small Business,Diya,2,750,0.1,675.0,1500,1350.0,220,440,910.0
+ORD-00391,2025-11-02,2025-11-06,Water Bottle,Home & Kitchen,North,Jaipur,Retail Store,Consumer,Rohan,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00840,2025-11-03,2025-11-10,Standing Desk,Furniture,West,Pune,Retail Store,Small Business,Rohan,5,28000,0.05,26600.0,140000,133000.0,18000,90000,43000.0
+ORD-00215,2025-11-03,2025-11-08,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Small Business,Kabir,2,2800,0.05,2660.0,5600,5320.0,1200,2400,2920.0
+ORD-00711,2025-11-03,2025-11-06,Office Chair,Furniture,North,Delhi,Online,Corporate,Aarav,2,12500,0.05,11875.0,25000,23750.0,7600,15200,8550.0
+ORD-00822,2025-11-04,2025-11-09,Standing Desk,Furniture,Central,Indore,Online,Consumer,Kabir,1,28000,0.05,26600.0,28000,26600.0,18000,18000,8600.0
+ORD-01153,2025-11-04,2025-11-08,Smartphone X,Electronics,East,Guwahati,Online,Consumer,Diya,1,52000,0.0,52000.0,52000,52000.0,38000,38000,14000.0
+ORD-00111,2025-11-05,2025-11-08,Cotton T-Shirt,Fashion,South,Bengaluru,Retail Store,Corporate,Aarav,3,900,0.05,855.0,2700,2565.0,350,1050,1515.0
+ORD-00657,2025-11-05,2025-11-12,Laptop Pro 14,Electronics,Central,Indore,Online,Corporate,Meera,1,78000,0.0,78000.0,78000,78000.0,56000,56000,22000.0
+ORD-01036,2025-11-05,2025-11-10,Standing Desk,Furniture,North,Jaipur,Retail Store,Small Business,Meera,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-01168,2025-11-05,2025-11-10,Office Chair,Furniture,Central,Bhopal,Distributor,Consumer,Sana,2,12500,0.15,10625.0,25000,21250.0,7600,15200,6050.0
+ORD-01124,2025-11-06,2025-11-07,Cotton T-Shirt,Fashion,South,Hyderabad,Online,Small Business,Kabir,6,900,0.0,900.0,5400,5400.0,350,2100,3300.0
+ORD-00424,2025-11-06,2025-11-09,Air Fryer,Home & Kitchen,East,Guwahati,Online,Consumer,Diya,6,8900,0.05,8455.0,53400,50730.0,5200,31200,19530.0
+ORD-00119,2025-11-06,2025-11-09,Air Fryer,Home & Kitchen,North,Delhi,Online,Consumer,Aarav,1,8900,0.1,8010.0,8900,8010.0,5200,5200,2810.0
+ORD-00478,2025-11-06,2025-11-11,Laptop Pro 14,Electronics,North,Jaipur,Distributor,Corporate,Kabir,1,78000,0.05,74100.0,78000,74100.0,56000,56000,18100.0
+ORD-01028,2025-11-07,2025-11-12,Air Fryer,Home & Kitchen,West,Ahmedabad,Retail Store,Small Business,Meera,1,8900,0.0,8900.0,8900,8900.0,5200,5200,3700.0
+ORD-00815,2025-11-07,2025-11-08,Water Bottle,Home & Kitchen,Central,Indore,Online,Small Business,Kabir,5,750,0.15,637.5,3750,3187.5,220,1100,2087.5
+ORD-01083,2025-11-09,2025-11-13,Coffee Maker,Home & Kitchen,South,Chennai,Distributor,Consumer,Ananya,2,5600,0.1,5040.0,11200,10080.0,3100,6200,3880.0
+ORD-00957,2025-11-10,2025-11-15,Cotton T-Shirt,Fashion,South,Chennai,Distributor,Corporate,Rohan,2,900,0.1,810.0,1800,1620.0,350,700,920.0
+ORD-00634,2025-11-10,2025-11-17,Air Fryer,Home & Kitchen,East,Bhubaneswar,Online,Consumer,Rohan,6,8900,0.1,8010.0,53400,48060.0,5200,31200,16860.0
+ORD-00847,2025-11-11,2025-11-14,Travel Backpack,Fashion,East,Guwahati,Online,Corporate,Ananya,1,2800,0.2,2240.0,2800,2240.0,1200,1200,1040.0
+ORD-00899,2025-11-11,2025-11-17,Running Shoes,Fashion,South,Bengaluru,Retail Store,Consumer,Diya,1,4200,0.0,4200.0,4200,4200.0,1900,1900,2300.0
+ORD-00090,2025-11-12,2025-11-16,Travel Backpack,Fashion,North,Chandigarh,Retail Store,Consumer,Rohan,4,2800,0.05,2660.0,11200,10640.0,1200,4800,5840.0
+ORD-00083,2025-11-12,2025-11-13,Running Shoes,Fashion,Central,Bhopal,Retail Store,Consumer,Rohan,4,4200,0.1,3780.0,16800,15120.0,1900,7600,7520.0
+ORD-00244,2025-11-13,2025-11-17,Running Shoes,Fashion,West,Ahmedabad,Online,Corporate,Rohan,5,4200,0.05,3990.0,21000,19950.0,1900,9500,10450.0
+ORD-00048,2025-11-14,2025-11-21,Wireless Headphones,Electronics,South,Chennai,Retail Store,Corporate,Sana,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
+ORD-00291,2025-11-15,2025-11-21,Standing Desk,Furniture,East,Guwahati,Distributor,Small Business,Ishaan,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-00754,2025-11-15,2025-11-21,Desk Lamp,Furniture,North,Chandigarh,Distributor,Corporate,Aarav,2,2400,0.0,2400.0,4800,4800.0,1100,2200,2600.0
+ORD-01002,2025-11-15,2025-11-21,Water Bottle,Home & Kitchen,Central,Bhopal,Online,Corporate,Meera,2,750,0.05,712.5,1500,1425.0,220,440,985.0
+ORD-00777,2025-11-15,2025-11-18,Air Fryer,Home & Kitchen,South,Bengaluru,Retail Store,Consumer,Rohan,3,8900,0.0,8900.0,26700,26700.0,5200,15600,11100.0
+ORD-00563,2025-11-16,2025-11-18,Water Bottle,Home & Kitchen,South,Chennai,Online,Small Business,Ananya,1,750,0.2,600.0,750,600.0,220,220,380.0
+ORD-01157,2025-11-17,2025-11-22,Water Bottle,Home & Kitchen,Central,Nagpur,Distributor,Small Business,Sana,1,750,0.05,712.5,750,712.5,220,220,492.5
+ORD-00479,2025-11-17,2025-11-18,Laptop Pro 14,Electronics,Central,Nagpur,Distributor,Corporate,Ishaan,1,78000,0.15,66300.0,78000,66300.0,56000,56000,10300.0
+ORD-00710,2025-11-17,2025-11-21,Smartphone X,Electronics,Central,Nagpur,Online,Consumer,Meera,4,52000,0.0,52000.0,208000,208000.0,38000,152000,56000.0
+ORD-00698,2025-11-19,2025-11-25,Standing Desk,Furniture,Central,Indore,Online,Small Business,Rohan,2,28000,0.0,28000.0,56000,56000.0,18000,36000,20000.0
+ORD-00120,2025-11-19,2025-11-20,Coffee Maker,Home & Kitchen,South,Chennai,Online,Corporate,Diya,3,5600,0.0,5600.0,16800,16800.0,3100,9300,7500.0
+ORD-00160,2025-11-19,2025-11-22,Standing Desk,Furniture,South,Chennai,Online,Consumer,Kabir,4,28000,0.05,26600.0,112000,106400.0,18000,72000,34400.0
+ORD-01030,2025-11-20,2025-11-26,Desk Lamp,Furniture,West,Pune,Retail Store,Consumer,Aarav,4,2400,0.05,2280.0,9600,9120.0,1100,4400,4720.0
+ORD-00529,2025-11-20,2025-11-26,Desk Lamp,Furniture,West,Mumbai,Distributor,Corporate,Ananya,1,2400,0.15,2040.0,2400,2040.0,1100,1100,940.0
+ORD-00799,2025-11-21,2025-11-23,Cotton T-Shirt,Fashion,West,Ahmedabad,Distributor,Small Business,Ishaan,1,900,0.1,810.0,900,810.0,350,350,460.0
+ORD-00435,2025-11-21,2025-11-26,Water Bottle,Home & Kitchen,North,Chandigarh,Retail Store,Consumer,Meera,1,750,0.0,750.0,750,750.0,220,220,530.0
+ORD-00130,2025-11-23,2025-11-30,Coffee Maker,Home & Kitchen,Central,Indore,Retail Store,Corporate,Kabir,2,5600,0.0,5600.0,11200,11200.0,3100,6200,5000.0
+ORD-00558,2025-11-23,2025-11-27,Water Bottle,Home & Kitchen,Central,Nagpur,Retail Store,Small Business,Rohan,5,750,0.05,712.5,3750,3562.5,220,1100,2462.5
+ORD-01049,2025-11-24,2025-11-29,Air Fryer,Home & Kitchen,Central,Bhopal,Distributor,Small Business,Meera,2,8900,0.15,7565.0,17800,15130.0,5200,10400,4730.0
+ORD-01040,2025-11-25,2025-11-28,Desk Lamp,Furniture,West,Pune,Online,Consumer,Aarav,4,2400,0.1,2160.0,9600,8640.0,1100,4400,4240.0
+ORD-00182,2025-11-26,2025-11-29,Laptop Pro 14,Electronics,East,Guwahati,Retail Store,Small Business,Sana,2,78000,0.15,66300.0,156000,132600.0,56000,112000,20600.0
+ORD-00237,2025-11-26,2025-12-01,Cotton T-Shirt,Fashion,North,Delhi,Retail Store,Corporate,Rohan,2,900,0.05,855.0,1800,1710.0,350,700,1010.0
+ORD-01031,2025-11-29,2025-12-06,Standing Desk,Furniture,Central,Bhopal,Distributor,Consumer,Kabir,2,28000,0.1,25200.0,56000,50400.0,18000,36000,14400.0
+ORD-00046,2025-11-29,2025-12-05,Smartphone X,Electronics,East,Bhubaneswar,Online,Consumer,Sana,3,52000,0.05,49400.0,156000,148200.0,38000,114000,34200.0
+ORD-00359,2025-11-30,2025-12-06,Desk Lamp,Furniture,Central,Indore,Online,Corporate,Meera,1,2400,0.1,2160.0,2400,2160.0,1100,1100,1060.0
+ORD-00276,2025-11-30,2025-12-05,Wireless Headphones,Electronics,South,Bengaluru,Online,Consumer,Ishaan,3,6500,0.15,5525.0,19500,16575.0,3200,9600,6975.0
+ORD-00008,2025-11-30,2025-12-07,Wireless Headphones,Electronics,East,Bhubaneswar,Distributor,Corporate,Aarav,2,6500,0.05,6175.0,13000,12350.0,3200,6400,5950.0
